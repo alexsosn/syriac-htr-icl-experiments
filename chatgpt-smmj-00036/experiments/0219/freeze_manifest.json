@@ -1,0 +1,33 @@
+{
+  "spread": "0219_SMMJ_00036__224",
+  "stage": "blind predictions frozen; ground truth not received",
+  "lines": 132,
+  "columns": [
+    33,
+    33,
+    33,
+    33
+  ],
+  "training_lines": 663,
+  "training_spreads": 5,
+  "primary_metrics": "full diplomatic CER/WER",
+  "base_beam": {
+    "width": 32,
+    "top_k": 8
+  },
+  "full_beam": {
+    "width": 16,
+    "top_k": 5
+  },
+  "hybrid": "LLM visual and linguistic revision; advisory CTC scores, no automatic mark rescoring",
+  "hashes": {
+    "ctc_base.json": "1e29833ea291f8aaaf7508f76189c82ffa6d603c84a521053a388d8f5474a7be",
+    "ctc_full.json": "1f3511e932ff118d18dc9c932146a4225587fb19d3e2684f074b7ee88ea3a0b2",
+    "hybrid.json": "9074e5ba3b2ca1b92e8d07da32784412beccd03263cefad79be93a5ee9c83f1b",
+    "segmentation.json": "9accd801558857e722f94124e3d02db56290da96a7f81ff9d82a0ded4e5cd7cb",
+    "visual_scores.json": "b46b8bdb65d4ca5e7187066875e7e34a00608a03c827d0e83b526929e0f87e2b",
+    "full_v4.pt": "de037cd9a0ed62cd8677869988cc3d6a5ce2ca3c0cce30aef63abac97cf3dfd5",
+    "base_v4.pt": "2aec14d2fee5678c20e7373825388fc6bd10949ea1d089416dede3527068d46b",
+    "0219_SMMJ_00036__224.JPG": "4e55aa19101c74ed3b7d0cdaf36bdc4307753b3148091c9183c6cb9a1a511906"
+  }
+}
