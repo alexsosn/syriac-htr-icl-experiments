@@ -1,0 +1,11 @@
+{
+  "id": "114-zero-shot",
+  "target": "0226_00000241",
+  "references": [],
+  "notes": "Original zero-shot transcript from chat; no atlas.",
+  "model": "ChatGPT GPT-6.2 (conversation)",
+  "hypothesis_status": "historical transcript, frozen before reference reveal; migrated from chat",
+  "date": "2026-11-28",
+  "scope": "MainZone only",
+  "exact_prompt_recorded": false
+}

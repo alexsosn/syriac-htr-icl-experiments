@@ -1,0 +1,30 @@
+{
+  "page": {
+    "full": {
+      "char_errors": 97,
+      "chars": 898,
+      "word_errors": 52,
+      "words": 174,
+      "CER": 10.801781737193764,
+      "WER": 29.885057471264368
+    },
+    "no_marks": {
+      "char_errors": 71,
+      "chars": 852,
+      "word_errors": 37,
+      "words": 174,
+      "CER": 8.333333333333334,
+      "WER": 21.264367816091955
+    },
+    "letters": {
+      "char_errors": 61,
+      "chars": 813,
+      "word_errors": 28,
+      "words": 171,
+      "CER": 7.503075030750307,
+      "WER": 16.374269005847953
+    }
+  },
+  "ref_lines": 17,
+  "hyp_lines": 17
+}

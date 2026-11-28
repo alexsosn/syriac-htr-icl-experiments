@@ -1,0 +1,15 @@
+{
+  "id": "68v-v0.3",
+  "target": "0135_00000150",
+  "references": [
+    "0226_00000241",
+    "0085_00000100",
+    "0256_00000271"
+  ],
+  "notes": "Three reference pages; rectification and overlapping RTL tiles.",
+  "model": "ChatGPT GPT-6.2 (conversation)",
+  "hypothesis_status": "historical transcript, frozen before reference reveal; migrated from chat",
+  "date": "2026-11-28",
+  "scope": "MainZone only",
+  "exact_prompt_recorded": false
+}

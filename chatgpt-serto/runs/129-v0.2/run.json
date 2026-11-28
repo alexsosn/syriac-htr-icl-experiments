@@ -1,0 +1,14 @@
+{
+  "id": "129-v0.2",
+  "target": "0256_00000271",
+  "references": [
+    "0226_00000241",
+    "0085_00000100"
+  ],
+  "notes": "Two reference pages; pre-spatial protocol.",
+  "model": "ChatGPT GPT-6.2 (conversation)",
+  "hypothesis_status": "historical transcript, frozen before reference reveal; migrated from chat",
+  "date": "2026-11-28",
+  "scope": "MainZone only",
+  "exact_prompt_recorded": false
+}

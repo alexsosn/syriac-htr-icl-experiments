@@ -1,0 +1,13 @@
+{
+  "id": "43v-v0.1",
+  "target": "0085_00000100",
+  "references": [
+    "0226_00000241"
+  ],
+  "notes": "First atlas; 1 reference page, recognition using Serto correction.",
+  "model": "ChatGPT GPT-6.2 (conversation)",
+  "hypothesis_status": "historical transcript, frozen before reference reveal; migrated from chat",
+  "date": "2026-11-28",
+  "scope": "MainZone only",
+  "exact_prompt_recorded": false
+}
