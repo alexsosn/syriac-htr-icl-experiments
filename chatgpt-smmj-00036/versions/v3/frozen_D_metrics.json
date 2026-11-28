@@ -1,0 +1,114 @@
+{
+  "ctc_raw": {
+    "full": {
+      "CER": 0.29844807003581375,
+      "WER": 0.7793814432989691,
+      "char_errors": 750,
+      "chars": 2513,
+      "word_errors": 378,
+      "words": 485,
+      "char_edit_ops": {
+        "replace": 215,
+        "insert": 38,
+        "delete": 497
+      },
+      "word_edit_ops": {
+        "replace": 307,
+        "insert": 0,
+        "delete": 71
+      }
+    },
+    "no_marks": {
+      "CER": 0.28034327748263177,
+      "WER": 0.7463917525773196,
+      "char_errors": 686,
+      "chars": 2447,
+      "word_errors": 362,
+      "words": 485,
+      "char_edit_ops": {
+        "replace": 211,
+        "insert": 41,
+        "delete": 434
+      },
+      "word_edit_ops": {
+        "replace": 291,
+        "insert": 0,
+        "delete": 71
+      }
+    },
+    "letters": {
+      "CER": 0.2578723404255319,
+      "WER": 0.7100213219616205,
+      "char_errors": 606,
+      "chars": 2350,
+      "word_errors": 333,
+      "words": 469,
+      "char_edit_ops": {
+        "replace": 208,
+        "insert": 51,
+        "delete": 347
+      },
+      "word_edit_ops": {
+        "replace": 278,
+        "insert": 0,
+        "delete": 55
+      }
+    }
+  },
+  "hybrid": {
+    "full": {
+      "CER": 0.10306406685236769,
+      "WER": 0.30927835051546393,
+      "char_errors": 259,
+      "chars": 2513,
+      "word_errors": 150,
+      "words": 485,
+      "char_edit_ops": {
+        "replace": 88,
+        "insert": 95,
+        "delete": 76
+      },
+      "word_edit_ops": {
+        "replace": 136,
+        "insert": 5,
+        "delete": 9
+      }
+    },
+    "no_marks": {
+      "CER": 0.07151614221495708,
+      "WER": 0.19381443298969073,
+      "char_errors": 175,
+      "chars": 2447,
+      "word_errors": 94,
+      "words": 485,
+      "char_edit_ops": {
+        "replace": 77,
+        "insert": 54,
+        "delete": 44
+      },
+      "word_edit_ops": {
+        "replace": 78,
+        "insert": 6,
+        "delete": 10
+      }
+    },
+    "letters": {
+      "CER": 0.05617021276595745,
+      "WER": 0.12153518123667377,
+      "char_errors": 132,
+      "chars": 2350,
+      "word_errors": 57,
+      "words": 469,
+      "char_edit_ops": {
+        "replace": 61,
+        "insert": 37,
+        "delete": 34
+      },
+      "word_edit_ops": {
+        "replace": 45,
+        "insert": 6,
+        "delete": 6
+      }
+    }
+  }
+}
