@@ -1,0 +1,25 @@
+{
+  "status": "local artifacts verified; binaries not yet transferred to GitHub",
+  "files": [
+    {
+      "filename": "syriac_atlas_v4.zip",
+      "sha256": "21344b8cb9e7ed8807384a9e3f2384526597a07e7911bd6ec92b03307d8c0d89",
+      "kind": "full atlas, model and training material; redistribution review required"
+    },
+    {
+      "filename": "syriac_htr_v4_1.zip",
+      "sha256": "edaa33edea4b91cce1ec579fa8f46e611cb3dadd52249bed5b294bddc8dd9f38",
+      "kind": "advisory decoding and replay; redistribution review required"
+    },
+    {
+      "filename": "syriac_test_0093.zip",
+      "sha256": "c012f97e2c78bfb3790bf5888dac8ea4cc0a74e92d9f23a3696f3e1db2ac9820",
+      "kind": "frozen experiment and crops"
+    },
+    {
+      "filename": "full_v4.pt",
+      "sha256": "de037cd9a0ed62cd8677869988cc3d6a5ce2ca3c0cce30aef63abac97cf3dfd5",
+      "kind": "production checkpoint"
+    }
+  ]
+}
