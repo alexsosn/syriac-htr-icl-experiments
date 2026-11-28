@@ -1,0 +1,36 @@
+{
+  "atlas_version": "0.4",
+  "script": "Serto",
+  "reference_lines": 73,
+  "source_provenance": "User-supplied image and PAGE XML pairs; redistribution terms not yet established",
+  "pages": [
+    {
+      "page": "114",
+      "stem": "0226_00000241",
+      "lines": 19,
+      "jpg_sha256": "433e977f114fb93007c849bf8d92ba43030901930f067a4a77f51b840a7f1c3c",
+      "xml_sha256": "7884894bbbc0641d7aefa924d1fb50936e17f56aa8e9986e124b1790d1da1ae4"
+    },
+    {
+      "page": "43v",
+      "stem": "0085_00000100",
+      "lines": 19,
+      "jpg_sha256": "ffde39a208ed43d864355ea9a529d96fb7a0d3634c31626aff40f74700dd5871",
+      "xml_sha256": "ccc9aa586fa607fb81f2e0f7dd181f9c85be37fe97512ff3120636d2c354e3a5"
+    },
+    {
+      "page": "129",
+      "stem": "0256_00000271",
+      "lines": 17,
+      "jpg_sha256": "93844740f1365597463e973c4bb490403bd269e78de3fc9c481d3c6bb8854b61",
+      "xml_sha256": "4a8d50405511cffa5d512005718feecf6f2bf7cc0cf8deab74cdd9d0eef86de4"
+    },
+    {
+      "page": "68v",
+      "stem": "0135_00000150",
+      "lines": 18,
+      "jpg_sha256": "8f70f17091fdc04eb645ffcd6a55fcd204fd7999626e7794ef4392cde6a142b1",
+      "xml_sha256": "46976b7d94c3337f8011f913788dfb0005179b7dfe28b9e10c094694c8b8c820"
+    }
+  ]
+}

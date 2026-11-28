@@ -1,0 +1,28 @@
+# Agent instructions: Serto HTR ICL
+Current method: v0.4. Read this file, README.md, experiments.csv and sources/manifest.json before beginning. The reference set consists of four already evaluated pages, 73 main-zone lines. The script is Serto, not Estrangela.
+
+## Blind protocol
+1. Keep target PAGE XML and any electronic edition of its passage outside the recognition context. Do not identify/reconstruct a biblical passage before visual transcription.
+2. Count main-text lines; estimate line geometry from the image alone, normalized to 0..1. Run prepare_target.py, inspect strips and adjust for clipping and neighboring lines. Retain RGB for marks. Read from right to left through overlapping tiles.
+3. For each token record line, increasing right-origin pixel interval, proposed reading, uncertainty and evidence reference IDs. Inspect glyphs in the atlas by Unicode letter and joining form using retrieve.py. Prefer actual handwritten contexts over printed forms. Printed Serto and Estrangela render the same Unicode; neither is gold handwriting.
+4. Check endings independently of the stem using contrastive families. Check short function words, decorated initials, line edges, and token ordering separately. Reconcile overlaps; avoid adding synonyms or normalizing unusual spellings.
+5. In an independent color-image pass identify dots above/below, seyame, U+0740, U+070F, punctuation. Never infer codepoints just from red ink or syntax. Preserve abbreviated surface forms and XML conventions. Keep uncertainties outside the scored text.
+6. Freeze one UTF-8 line per main line BEFORE target gold is supplied. Save predictions under runs/<run-id>/hypothesis.txt and record atlas version, reference IDs, model, date, preprocessing and exact prompt; never replace frozen hypotheses.
+7. Only then evaluate against target XML with evaluate.py. Save metrics JSON, include counts and report page-global Levenshtein CER and WER for full, no_marks, letters; report per-line results separately. Exclude numbering/marginalia. Record source identifiers and hashes.
+8. Add revealed reference to the next atlas version, not the current run. Keep source readings uncorrected; mark unclear XML annotations as uncertain. Never train on a page still in a held-out test set.
+
+## Observed failure modes
+- 129 L01 and L08: word order changes. Spatial sequence must prevail.
+- 129 L06/L08: lexical replacement ܡܥܝܢܐ → ܡܒܘܥܐ.
+- 129 L09: abbreviated ܏ܬܠܡ̈ܝܕܘ must not be expanded.
+- 129 L10: XML flags ܥܠܘ as unclear; do not treat as high-certainty evidence.
+- 68v L01: omitted ܐܠܗܐ and final ܏ܘ. Inspect both line edges.
+- 68v: compare endings in ܢܦܫܐ / ܢܦܫܗ / ܢܦܫܟ / ܢܦܫܝܟ and ܩܕܡܝ / ܩܕܡܝܐ; do not harmonize by grammar.
+- Distinguish unusual gold readings from conjectural corrections.
+- Coordinates in source XML are line-level only. Unicode joining forms are derived, not expert-labeled handwritten variants.
+
+## Experimental design
+Historical scores are on different pages, not an ablation. For causal comparisons, run independent zero-shot and ICL conditions on the same held-out pages; freeze both before revealing gold. Keep previous references, test pages, and manuscript identity/hand separated; report pooled and per-page counts. Never claim improvements from unequal page difficulty alone.
+
+## Persistence
+Commit code, prompts, frozen predictions, metrics and manifests here after each round. The repo is public; do not commit source facsimiles, source XML, or generated image crops until redistribution permission is established. Use locally supplied files verified by the manifest. Do not bundle fonts.

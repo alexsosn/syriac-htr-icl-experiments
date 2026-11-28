@@ -1,7 +1,13 @@
 # ChatGPT Serto HTR experiments
 
-Dedicated workspace for the iterative Serto manuscript recognition experiments with ChatGPT. Current method: v0.4 (four revealed reference pages, spatially constrained ICL, dual Serto/Estrangela labels, contrastive endings, short tokens and marks).
+Current atlas: v0.4, not yet tested on an unseen page. Dedicated workspace for this series of ChatGPT experiments. Read [AGENTS.md](AGENTS.md) before recognition.
 
-Read `AGENTS.md` before recognizing a new page. Keep frozen predictions separate from revealed references, preserve experiment history, and evaluate only after the reference is supplied. The reference set grows after each evaluated page. Use the same held-out pages for controlled comparisons.
+## Reproduce the atlas locally
+Place the four user-supplied JPG and PAGE XML pairs in sources/ with their original filenames (see [manifest](sources/manifest.json)). The build checks SHA-256. Install Python dependencies with pip install -r requirements.txt. Install Noto Sans Syriac and DejaVu Sans separately; Pillow must have RAQM support. Font paths can be set using SYRIAC_FONT, LATIN_FONT, LATIN_BOLD_FONT. No fonts bundled.
 
-This repository is public. Manuscript facsimiles and source PAGE XML should be added only when their redistribution terms are established. Generated crops inherit the source image restrictions; never assume that a publicly viewable image is freely redistributable. Do not bundle font files.
+Run python build.py then python supplements.py. These regenerate the line images, RTL pixel rulers, glyph/mark index, dual-script sheets, and contrastive supplements. Run python retrieve.py U+0740 or python retrieve.py ܬ final 3 for contextual evidence. The v0.4 reference set has 73 main-text lines, 645 whitespace tokens, 2,572 letter occurrences, 22 letters; 97 selected contexts in the supplements. Printed labels use language tags syr-Syrj and syr-Syre. Coordinates are line-level; handwritten word and letter boundaries are not gold.
+
+For a new page create a geometry JSON with a lines array of objects containing left, right, center_left, center_right and half_height, each normalized 0..1. Run python prepare_target.py target.jpg geometry.json target_dir. Inspect the strips and tiles. Freeze hypothesis.txt before seeing gold. After reveal run python evaluate.py target.xml hypothesis.txt. Results report counts and percentages with NFC, whitespace normalization, with/without marks and punctuation; include spaces in CER. Exclude marginalia/numbering. See [experiments.csv](experiments.csv) for the recomputed historical totals. Different pages were tested in each condition; no causal improvement has been established.
+
+## Data policy
+This repository is public. Original manuscript images, PAGE XML and their generated visual atlas are currently local only pending verification of redistribution terms. Source hashes are stored so exactly the same inputs can be restored. The previous complete v0.4 archive was generated in the conversation; this repository contains the regeneration tools, not that binary archive. Do not confuse generated atlas outputs with manually validated character segmentation.
