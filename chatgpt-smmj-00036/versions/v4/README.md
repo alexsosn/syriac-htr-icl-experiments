@@ -1,0 +1,20 @@
+# SMMJ 00036 — HTR v4
+
+Primary metric: full diplomatic CER and WER, including punctuation, combining marks, abbreviation mark U+070F, and whitespace (NFC, whitespace collapse, U+0724 → U+0723). `no_marks` and `letters` are diagnostic only. Retain the PAGE Unicode readings, not the `sic` correction attributes. Main zones only, source XML unchanged.
+
+## Data
+663 lines, A–E (132/132/132/134/133); `lines.json` retains original and normalized text, source IDs, crop coordinates; `sources.json` records source hashes. Reference polygons and baselines are used for training crops. 22 letters, space, 14 additional signs. All five spreads are training data for production v4.
+
+## Architecture and comparison
+`full_v4.pt`: shared CNN, two CTC heads in training, full target loss + 0.35 × base-letter target loss. The full head is the inference default, and `base_v4.pt` exports the auxiliary head. No independent mark-only classifier has been trained. Expanded full output vocabulary (37 symbols + blank). Initialized from v3 ABCD. Twelve additional epochs on ABCDE. The fit metrics in `full_v4_report.json` are in-sample, not test results. No sixth-spread test yet.
+
+Retrospective ablation on E, using reference line geometry for every method, with E excluded from optimization. Four further epochs from the same v3 checkpoint for single-head and dual-head runs. E was already inspected in previous experiment: not a fresh blind evaluation. See `v3_reference_geometry_E.json`, `ablation_aux_report.json`, `ablation_single_report.json`. Last epoch reported; no claim of statistical significance from a single spread and seed. The separate prior frozen blind report used independent segmentation and page-level as well as line-level distances: `frozen_E_v3_evaluation.json`.
+
+## Atlas
+`ctc_alignment.json`, `ctc_atlas_*.png`: 8,524 candidates, 336 selected, 69 joining forms, 22 letters; approximate CTC windows, not verified character boxes. `marks.json`, `marks_*.png`: reference line examples for all 14 signs. `mark_alignment.json`, `mark_alignment_*.png`: 831 mark/punctuation candidates, 49 selected; only approximate horizontal windows, not exact 2D diacritic locations. `red_ink_candidates.png`: 29 lines with >8% red ink by a heuristic HSV threshold; candidates, not verified rubric labels. Color is preserved in the atlas but the CTC model is monochrome. Rare signs have very few examples. Scores are not calibrated.
+
+## Next blind test
+Independently segment the unseen spread, preserve short lines and punctuation. Use `python infer.py --binary line_ink.png --top-k 8 --beam-width 32` (full model default), or `--model base_v4.pt`. `python verify.py --binary line_ink.png --proposed '...'` recomputes exact CTC sequence log scores, including for proposed readings outside the beam. Differences are flagged for visual review. A low score is a warning, not proof of an incorrect reading. No threshold calibrated. Inspect the original color crop and mark atlas for every proposed change; don't supply expected biblical diacritics or expand abbreviations without visual support. Freeze model outputs, LLM revisions, coordinates, source image hash and model hashes before reference release. Primary: full CER/WER with independent segmentation, report both page- and line-level where feasible; diagnostic stripped metrics and mark errors separately. Do not treat a fit score as a blind score.
+
+## Reproduction
+Python, numpy, opencv-python, torch, pillow, scipy, rapidfuzz. `build.py` rebuilds from five original image/XML pairs in parent directory. Existing crops included. `train_v4.py` reproduces ablations and final training; the bundled `ctc_full_abcd.pt` is the frozen initializer. `train.py` is legacy code retained for atlas helpers; do not run it to train v4. `atlas.py` regenerates letter atlas from `base_v4.pt`; `marks.py` regenerates line-based marks atlas; `localize_marks.py` regenerates approximate mark windows and red candidate index. Fonts are local system dependencies, not distributed. No new automatic segmenter or dedicated mark-only classifier in this release.
