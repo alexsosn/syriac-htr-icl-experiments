@@ -1,0 +1,14 @@
+spread,method,scope,full_CER_percent,full_WER_percent,letters_CER_percent,letters_WER_percent,notes
+A,zero-shot,page,55.04,88.67,53.48,85.57,reported historical
+B,one-shot ICL,page,62.58,93.54,61.91,92.79,reported historical
+C,ICL atlas v1,page,55.14,88.26,55.50,88.45,reported historical
+C,CTC v2,lines,,,27.43,75.05,reference geometry
+D,CTC v2,page,29.84,77.94,25.79,71.00,semkath normalized
+D,hybrid v2,page,10.31,30.93,5.62,12.15,semkath normalized
+E,CTC base v3,page,19.49,70.64,13.40,53.09,blind
+E,CTC full v3,page,18.92,67.97,14.88,56.38,blind
+E,hybrid v3,page,7.36,28.13,2.23,6.38,blind
+E,hybrid v3,lines,8.07,28.34,2.70,6.79,blind
+ABCDE,full v4,training lines,6.55,29.27,2.87,13.42,in-sample
+E columns 3-4,v4.1 seed,retrospective lines,6.78,26.78,,,held-column
+E columns 3-4,v4.1 automatic marks,retrospective lines,6.87,28.03,,,not deployed
