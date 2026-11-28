@@ -1,0 +1,57 @@
+[
+  {
+    "page": "A",
+    "xml": {
+      "filename": "0002_SMMJ_00036__007(1).xml",
+      "sha256": "443098ed85e491ff81a31bd76257c3078920cc0972b096aeefef1049ffb81eb4"
+    },
+    "image": {
+      "filename": "0002_SMMJ_00036__007.JPG",
+      "sha256": "c2f7bf4f8fef9a99936352b90a75e93517bb06a9175435bb5bbe2a85daa8454d"
+    }
+  },
+  {
+    "page": "B",
+    "xml": {
+      "filename": "0180_SMMJ_00036__185.xml",
+      "sha256": "6b802ae4ec2ff03ba5646d268176c8687c39aa7a447fdd24828a2b44f60f4c93"
+    },
+    "image": {
+      "filename": "0180_SMMJ_00036__185.JPG",
+      "sha256": "26c900b669b99bb33c9d8cba094b4ef664abdf9f8ba3ea1628ef0c8e2bf1becb"
+    }
+  },
+  {
+    "page": "C",
+    "xml": {
+      "filename": "0139_SMMJ_00036__144.xml",
+      "sha256": "5155413d7065df1ebdb7543ef04601710c0992433271f45990989e4fb786ece4"
+    },
+    "image": {
+      "filename": "0139_SMMJ_00036__144(1).JPG",
+      "sha256": "99fb7b889db04885a1cc62ee5f1c508dc735cf806bfacc82c20e7ab10214c65b"
+    }
+  },
+  {
+    "page": "D",
+    "xml": {
+      "filename": "0013_SMMJ_00036__018.xml",
+      "sha256": "38b75e1efbd3999b1c8695cd8febaa050ab4cb63f3e3aad97adfa58ca91117f5"
+    },
+    "image": {
+      "filename": "0013_SMMJ_00036__018.JPG",
+      "sha256": "fb4cce6e16f139727ef1309283e11d7bb7029606a59740a1860d1423320b40cf"
+    }
+  },
+  {
+    "page": "E",
+    "xml": {
+      "filename": "0093_SMMJ_00036__098.xml",
+      "sha256": "7ad0fb13bb69cf150ae57d074362c86d18491f039fe510e1178b6dbdf5874ed2"
+    },
+    "image": {
+      "filename": "0093_SMMJ_00036__098.JPG",
+      "sha256": "5489e95c469cad4f3ca7c0193d1abe6113568149dbfc778930897307f8a9a6df"
+    }
+  }
+]
