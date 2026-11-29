@@ -1,0 +1,122 @@
+{
+  "spread": "0219_SMMJ_00036__224",
+  "reference_sha256": "1c3b39cfe113a8705561c7231354c1e6e2a879a2a3c1f793fbeaa284958c58e5",
+  "freeze_verified": true,
+  "lines": 132,
+  "columns": [
+    33,
+    33,
+    33,
+    33
+  ],
+  "excluded_margin_lines": 5,
+  "primary": "full",
+  "normalization": "NFC, whitespace collapse, U+0724 -> U+0723",
+  "page_denominators": {
+    "full": {
+      "chars": 2204,
+      "words": 404
+    },
+    "no_marks": {
+      "chars": 2161,
+      "words": 404
+    },
+    "letters": {
+      "chars": 2089,
+      "words": 404
+    }
+  },
+  "page_errors": {
+    "ctc_base": {
+      "full": [
+        376,
+        276
+      ],
+      "no_marks": [
+        335,
+        259
+      ],
+      "letters": [
+        264,
+        229
+      ]
+    },
+    "ctc_full": {
+      "full": [
+        340,
+        263
+      ],
+      "no_marks": [
+        299,
+        245
+      ],
+      "letters": [
+        264,
+        232
+      ]
+    },
+    "hybrid": {
+      "full": [
+        178,
+        120
+      ],
+      "no_marks": [
+        112,
+        88
+      ],
+      "letters": [
+        79,
+        59
+      ]
+    }
+  },
+  "line_full": {
+    "denominators": {
+      "chars": 2073,
+      "words": 404
+    },
+    "ctc_base": {
+      "greedy": [
+        377,
+        278
+      ],
+      "beam_top1": [
+        369,
+        271
+      ],
+      "oracle8": [
+        264,
+        194
+      ]
+    },
+    "ctc_full": {
+      "greedy": [
+        340,
+        264
+      ],
+      "beam_top1": [
+        331,
+        258
+      ],
+      "oracle5": [
+        243,
+        192
+      ]
+    },
+    "hybrid": {
+      "errors": [
+        178,
+        120
+      ],
+      "exact_lines": 54
+    }
+  },
+  "visual_review": {
+    "changed_vs_full_beam1": 119,
+    "better": 93,
+    "worse": 15,
+    "same": 11,
+    "net_character_errors_removed": 153
+  },
+  "note": "Error arrays are [character errors, word errors]. Oracle minimizes CER and WER independently. No training update yet."
+}
