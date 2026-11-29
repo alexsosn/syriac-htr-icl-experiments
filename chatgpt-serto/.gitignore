@@ -9,3 +9,10 @@ __pycache__/
 *.zip
 
 mark_candidates/
+
+# Local model/source-bearing artifacts
+hybrid/**/*.pt
+hybrid/aligned_atlas/
+hybrid/*.npz
+hybrid/smoke_*.json
+hybrid/repro*/

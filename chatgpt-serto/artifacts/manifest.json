@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_atlas": "v0.7",
+  "current_atlas": "v0.8",
   "algorithm_commit": "a682fee45415d53d6a9ea7820aaf57eddf3344bf",
   "archive_storage": "User's ChatGPT file Library (not publicly accessible from GitHub)",
   "library_directory": "/Syriac HTR/chatgpt-serto",
@@ -67,7 +67,19 @@
       "reference_pages": 7,
       "reference_lines": 128,
       "backup_verified": "Library upload succeeded; archive SHA-256 computed locally before upload"
+    },
+    {
+      "version": "v0.8",
+      "filename": "serto_atlas_v08.zip",
+      "size_bytes": 158941997,
+      "sha256": "18c4da8fb40be3cd4863e1279817f75c13fb1883ae9682c133fc5aff1f395524",
+      "reference_pages": 7,
+      "reference_lines": 128,
+      "library_file_id": "libfile_b76f972d08c081918e0ed72068d8def0",
+      "backup_verified": "Library upload succeeded; local ZIP test passed and SHA-256 recorded",
+      "underlying_line_atlas": "v0.7",
+      "checkpoint_manifest": "hybrid/manifest.json"
     }
   ],
-  "algorithm_commit_note": "v0.5 base implementation; v0.6 and v0.7 updates tracked in Git history."
+  "algorithm_commit_note": "v0.8 composite: immutable v0.7 line atlas plus experimental hybrid CTC, alignment and retrieval. Source code and reports tracked in Git; exact checkpoints in Library ZIP."
 }

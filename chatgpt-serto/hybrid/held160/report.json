@@ -1,0 +1,120 @@
+{
+  "training_lines": 111,
+  "held_page": "160",
+  "held_lines": 17,
+  "epochs": 60,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 7.863309451511928,
+      "fit_full": {
+        "char_errors": 5275,
+        "chars": 5275,
+        "word_errors": 962,
+        "words": 962,
+        "CER": 100.0,
+        "WER": 100.0
+      }
+    },
+    {
+      "epoch": 10,
+      "loss": 3.9270258971623013,
+      "fit_full": {
+        "char_errors": 5275,
+        "chars": 5275,
+        "word_errors": 962,
+        "words": 962,
+        "CER": 100.0,
+        "WER": 100.0
+      }
+    },
+    {
+      "epoch": 20,
+      "loss": 3.6691677229745046,
+      "fit_full": {
+        "char_errors": 4758,
+        "chars": 5275,
+        "word_errors": 962,
+        "words": 962,
+        "CER": 90.19905213270142,
+        "WER": 100.0
+      }
+    },
+    {
+      "epoch": 30,
+      "loss": 2.469099453517369,
+      "fit_full": {
+        "char_errors": 3542,
+        "chars": 5275,
+        "word_errors": 933,
+        "words": 962,
+        "CER": 67.14691943127963,
+        "WER": 96.98544698544698
+      }
+    },
+    {
+      "epoch": 40,
+      "loss": 1.523911612374442,
+      "fit_full": {
+        "char_errors": 1844,
+        "chars": 5275,
+        "word_errors": 854,
+        "words": 962,
+        "CER": 34.95734597156398,
+        "WER": 88.77338877338877
+      }
+    },
+    {
+      "epoch": 50,
+      "loss": 0.9052716749055045,
+      "fit_full": {
+        "char_errors": 1112,
+        "chars": 5275,
+        "word_errors": 800,
+        "words": 962,
+        "CER": 21.080568720379148,
+        "WER": 83.16008316008316
+      }
+    },
+    {
+      "epoch": 60,
+      "loss": 0.6305744137082782,
+      "fit_full": {
+        "char_errors": 712,
+        "chars": 5275,
+        "word_errors": 528,
+        "words": 962,
+        "CER": 13.497630331753555,
+        "WER": 54.88565488565489
+      }
+    }
+  ],
+  "checkpoint_sha256": "b85287afaf65f97d1d3fe6eb2cb9cc9bea0da95aa8b39c937b7ae01622403f63",
+  "index_sha256": "854c66f65a43ba5bc67402f3cb692bcf36f5d73e43537c8199d69dc14a9f76ad",
+  "held_geometry": "gold line crops; retrospective only",
+  "fit_scope": "in-sample",
+  "held_full": {
+    "char_errors": 285,
+    "chars": 782,
+    "word_errors": 128,
+    "words": 133,
+    "CER": 36.44501278772378,
+    "WER": 96.2406015037594
+  },
+  "held_base_letters": {
+    "char_errors": 258,
+    "chars": 738,
+    "word_errors": 127,
+    "words": 133,
+    "CER": 34.959349593495936,
+    "WER": 95.48872180451127
+  },
+  "held_full_letters": {
+    "char_errors": 259,
+    "chars": 738,
+    "word_errors": 122,
+    "words": 133,
+    "CER": 35.09485094850948,
+    "WER": 91.72932330827068
+  }
+}

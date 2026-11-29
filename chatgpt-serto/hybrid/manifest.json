@@ -1,0 +1,32 @@
+{
+  "version": "0.8",
+  "parent_atlas": "v0.7",
+  "parent_archive_sha256": "1ac160db3e1b7dbaeec070a84448db789284732ea76fe0fd393b3da7ffc42676",
+  "reference_lines": 128,
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "opencv": "4.13.0",
+    "numpy": "2.3.5"
+  },
+  "aligned_counts": {
+    "letters": 3627,
+    "marks": 137,
+    "letter_classes": 19,
+    "mark_classes": 3
+  },
+  "files": {
+    "hybrid/ctc.py": "9e85bf610605384a8871ecc01daf4ac3f3a92dce1f93c5709450b8f0b6e2d930",
+    "hybrid/retrieve_visual.py": "06d2152e37db53d3f4a9b8f051eb970e4da871913a67923193dbccb3cfbe27ed",
+    "hybrid/evidence.py": "c5bba855024cf0e8c217962af8644571cdc362c9445b0e487510f3237252dfe1",
+    "hybrid/test_hybrid.py": "c72f261f8f0589b28fd873ec2258b8b503fe0689732149a03f6c474ba1164367",
+    "hybrid/README.md": "3d4171842e36faf74a3edf95c69706f6bff75c006fc270af5d33f4d0a56e07d9",
+    "hybrid/production/model.pt": "06d64e19553725a744748746f931398abf9b3ccd9b0d1cf951e6046a1574f5ff",
+    "hybrid/production/report.json": "f3111002434e7043a3d48bb6b07f9a8a4290efcc6d322df0f5d8c052e6773634",
+    "hybrid/held160/model.pt": "b85287afaf65f97d1d3fe6eb2cb9cc9bea0da95aa8b39c937b7ae01622403f63",
+    "hybrid/held160/report.json": "fe2b7380530f8405b4cac0bb025854da8a9a358dfc0fdda4b199d293ba9c1f8e",
+    "hybrid/held160/held_predictions.json": "d37f5d32e54da1c3fea9f2e7b1c28bcf96d4db3da3f7f7ff1d5896bb58379557",
+    "hybrid/aligned_atlas/index.json": "b1bcb9fc1ae1ebcdeb344575493bd11cf4a5a103783c1e597278384edaed8e2d",
+    "hybrid/visual_features.npz": "76c884ea41dec71deca071387ed6cc1ff3d40572ee0818515670cd242f9e8a08"
+  }
+}

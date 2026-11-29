@@ -1,0 +1,96 @@
+{
+  "training_lines": 128,
+  "held_page": null,
+  "held_lines": 0,
+  "epochs": 60,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 7.597226023674011,
+      "fit_full": {
+        "char_errors": 6058,
+        "chars": 6058,
+        "word_errors": 1095,
+        "words": 1095,
+        "CER": 100.0,
+        "WER": 100.0
+      }
+    },
+    {
+      "epoch": 10,
+      "loss": 3.9239651560783386,
+      "fit_full": {
+        "char_errors": 6058,
+        "chars": 6058,
+        "word_errors": 1095,
+        "words": 1095,
+        "CER": 100.0,
+        "WER": 100.0
+      }
+    },
+    {
+      "epoch": 20,
+      "loss": 3.435174882411957,
+      "fit_full": {
+        "char_errors": 5193,
+        "chars": 6058,
+        "word_errors": 1095,
+        "words": 1095,
+        "CER": 85.7213601848795,
+        "WER": 100.0
+      }
+    },
+    {
+      "epoch": 30,
+      "loss": 2.0809694677591324,
+      "fit_full": {
+        "char_errors": 3320,
+        "chars": 6058,
+        "word_errors": 1058,
+        "words": 1095,
+        "CER": 54.80356553317927,
+        "WER": 96.62100456621005
+      }
+    },
+    {
+      "epoch": 40,
+      "loss": 1.2375796288251877,
+      "fit_full": {
+        "char_errors": 1669,
+        "chars": 6058,
+        "word_errors": 897,
+        "words": 1095,
+        "CER": 27.550346649059094,
+        "WER": 81.91780821917808
+      }
+    },
+    {
+      "epoch": 50,
+      "loss": 0.7680467739701271,
+      "fit_full": {
+        "char_errors": 1022,
+        "chars": 6058,
+        "word_errors": 696,
+        "words": 1095,
+        "CER": 16.870254209310005,
+        "WER": 63.56164383561644
+      }
+    },
+    {
+      "epoch": 60,
+      "loss": 0.6053809449076653,
+      "fit_full": {
+        "char_errors": 896,
+        "chars": 6058,
+        "word_errors": 609,
+        "words": 1095,
+        "CER": 14.790359854737536,
+        "WER": 55.61643835616438
+      }
+    }
+  ],
+  "checkpoint_sha256": "06d64e19553725a744748746f931398abf9b3ccd9b0d1cf951e6046a1574f5ff",
+  "index_sha256": "854c66f65a43ba5bc67402f3cb692bcf36f5d73e43537c8199d69dc14a9f76ad",
+  "held_geometry": "gold line crops; retrospective only",
+  "fit_scope": "in-sample"
+}
