@@ -1,5 +1,5 @@
 # Agent instructions: Serto HTR ICL
-Current method: v0.5. Read this file, README.md, experiments.csv and sources/manifest.json before beginning. The reference set consists of five already evaluated pages, 91 main-zone lines. The script is Serto, not Estrangela.
+Current method: v0.6. Read this file, README.md, experiments.csv and sources/manifest.json before beginning. The reference set consists of six already evaluated pages, 111 main-text lines. The script is Serto, not Estrangela.
 
 ## Blind protocol
 1. Keep target PAGE XML and any electronic edition of its passage outside the recognition context. Do not identify/reconstruct a biblical passage before visual transcription.
@@ -36,3 +36,6 @@ After freezing a base-letter draft, run mark_pass.py on the blind rectified Lxx.
 
 ## Durable atlas checkpoints (user requirement)
 After every evaluated page or algorithm/atlas change, save code, exact protocol, prompts, metrics, frozen drafts, review ledgers, geometry and source/atlas manifests in GitHub; also persist the complete versioned atlas archive, including generated visual references and indices, rather than relying on chat context or temporary paths. Read artifacts/manifest.json and artifacts/README.md to restore the current atlas from the user's Library. Verify its SHA-256 before use. Keep historical versions immutable. Pending source redistribution clearance, keep full source-bearing ZIP archives in the user's Library and commit their version, size, checksum and storage path here. Never claim that those binaries are in GitHub or that an upload succeeded without verification. Do not mix this workspace with other manuscript series.
+
+## v0.6 punctuation and explicit main-region selection
+80v v0.5 full CER 48/903, WER 32/158. Its main text region is untyped tr_1; explicit --region tr_1 is required for evaluation and diagnosis, and region_ids in source manifest for atlas building. Never silently include unlabeled marginalia. Missing all seven U+0706 and one U+0707 on identical base tokens: prioritize contrasts among U+002E, U+003A, U+0706 and U+0707 in the independent punctuation pass. Inspect both line edges, U+070F abbreviations (L01, L18), and short words (L13). Use actual gold line contexts; never expand abbreviations. v0.5 run had partial protocol execution, so its improvements cannot be attributed specifically to mark detector. Freeze base draft independently and record verified candidate anchors before final hypothesis. The v0.6 archive has been backed up to the Library, with checksum in artifacts/manifest.json.

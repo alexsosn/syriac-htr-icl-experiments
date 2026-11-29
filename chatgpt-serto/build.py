@@ -1,11 +1,13 @@
 from pathlib import Path
 import xml.etree.ElementTree as ET
 import json, unicodedata as U, shutil, collections, hashlib, os
+from evaluate import main_lines
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont
 OUT=Path(__file__).parent; ROOT=OUT/'sources'
 manifest=json.loads((ROOT/'manifest.json').read_text())
 SOURCES=[(r['page'],r['stem']) for r in manifest['pages']]
+region_map={r['page']:r.get('region_ids') for r in manifest['pages']}
 for r in manifest['pages']:
     for ext in ('jpg','xml'):
         p=ROOT/(r['stem']+'.'+ext)
@@ -39,7 +41,7 @@ for page,stem in SOURCES:
     path=OUT/'references'/page; path.mkdir(parents=True,exist_ok=True)
     im=Image.open(ROOT/(stem+'.jpg')).convert('RGB'); doc=ET.parse(ROOT/(stem+'.xml')); pg=doc.find('.//{*}Page'); sx=im.width/int(pg.get('imageWidth')); sy=im.height/int(pg.get('imageHeight'))
     shutil.copyfile(ROOT/(stem+'.xml'),path/'source.xml')
-    lines=[l for r in pg.findall('./{*}TextRegion') if 'type:MainZone;' in r.get('custom','') for l in r.findall('./{*}TextLine')]; rows=[]
+    lines=main_lines(pg,region_map[page]); rows=[]
     for n,l in enumerate(lines,1):
         t=l.find('./{*}TextEquiv/{*}Unicode').text or ''; iml,x0,lo=rectified(im,l,sx,sy); name=f'L{n:02}.png'; iml.save(path/name); ruler(iml).save(path/f'L{n:02}_ruler.png'); rel=f'references/{page}/{name}'; words=t.split(); record=dict(page=page,line=n,id=l.get('id'),image=rel,source=stem,text=t,words=words,custom=l.get('custom',''),width=iml.width,x_origin=x0,baseline_offset=lo); index.append(record); rows.append((n,iml,t))
         for w,token in enumerate(words,1):

@@ -1,0 +1,49 @@
+{
+  "matched_base_tokens": 143,
+  "exact_marks_and_punctuation_tokens": 126,
+  "reference_tokens": 158,
+  "hypothesis_tokens": 156,
+  "by_codepoint": {
+    "U+0706": {
+      "gold": 7,
+      "missing_or_misplaced": 7
+    },
+    "U+002E": {
+      "hyp": 27,
+      "extra_or_misplaced": 7,
+      "gold": 22,
+      "exact_position": 20,
+      "missing_or_misplaced": 2
+    },
+    "U+0323": {
+      "gold": 8,
+      "hyp": 5,
+      "exact_position": 5,
+      "missing_or_misplaced": 3
+    },
+    "U+0308": {
+      "gold": 9,
+      "hyp": 10,
+      "exact_position": 8,
+      "missing_or_misplaced": 1,
+      "extra_or_misplaced": 2
+    },
+    "U+0307": {
+      "gold": 4,
+      "missing_or_misplaced": 2,
+      "hyp": 2,
+      "exact_position": 2
+    },
+    "U+003A": {
+      "hyp": 4,
+      "extra_or_misplaced": 3,
+      "gold": 1,
+      "exact_position": 1
+    },
+    "U+0707": {
+      "gold": 1,
+      "missing_or_misplaced": 1
+    }
+  },
+  "scope": "Only base-exact aligned tokens; moved marks count once missing and once extra; standalone punctuation excluded"
+}

@@ -28,4 +28,4 @@ def audit(ref,hyp):
     return dict(matched_base_tokens=matched,exact_marks_and_punctuation_tokens=exact,reference_tokens=len(a),hypothesis_tokens=len(b),by_codepoint=dict(totals),scope='Only base-exact aligned tokens; moved marks count once missing and once extra; standalone punctuation excluded')
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('xml');p.add_argument('hyp',type=Path);a=p.parse_args();print(json.dumps(audit(reference(a.xml),a.hyp.read_text().splitlines()),indent=2))
+    p=argparse.ArgumentParser();p.add_argument('xml');p.add_argument('hyp',type=Path);p.add_argument('--region',action='append');a=p.parse_args();print(json.dumps(audit(reference(a.xml,a.region),a.hyp.read_text().splitlines()),indent=2))

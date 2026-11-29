@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "current_atlas": "v0.5",
+  "current_atlas": "v0.6",
   "algorithm_commit": "a682fee45415d53d6a9ea7820aaf57eddf3344bf",
   "archive_storage": "User's ChatGPT file Library (not publicly accessible from GitHub)",
   "library_directory": "/Syriac HTR/chatgpt-serto",
@@ -49,6 +49,16 @@
       "reference_pages": 5,
       "reference_lines": 91,
       "backup_verified": "Library upload succeeded; archive SHA-256 computed locally before upload"
+    },
+    {
+      "version": "v0.6",
+      "filename": "serto_atlas_v06.zip",
+      "size_bytes": 107250613,
+      "sha256": "25073220370e8afd793ea1ce643664570fc57972e94ddf3a0eb1f7bf56453dbf",
+      "reference_pages": 6,
+      "reference_lines": 111,
+      "backup_verified": "Library upload succeeded; archive SHA-256 computed locally before upload"
     }
-  ]
+  ],
+  "algorithm_commit_note": "v0.5 base implementation; v0.6 changes and manifest are committed together."
 }

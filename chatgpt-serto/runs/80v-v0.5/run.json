@@ -14,13 +14,17 @@
   ],
   "model": "GPT-6.2",
   "primary_mode": "full",
-  "scope": "MainZone only",
-  "status": "frozen before gold",
+  "scope": "Explicit main region tr_1 only",
+  "status": "evaluated",
   "lines": 20,
   "mark_candidates": 1064,
   "transcribed_marks_and_punctuation": 48,
   "limitations": [
     "No independently validated letter spans or candidate IDs; reviews ledger reconstructed from visual transcription; base.txt derived from final transcription, not separately frozen.",
     "Color masks inspected selectively; no external text retrieved; known passage may bias reading."
-  ]
+  ],
+  "reference_region_ids": [
+    "tr_1"
+  ],
+  "reference_sha256": "18771b6c2d754d1f2970764a7e7fe000800a9d647ee5d052f5693215a98c62a9"
 }

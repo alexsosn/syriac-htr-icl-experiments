@@ -1,9 +1,19 @@
 import unicodedata as U, xml.etree.ElementTree as ET, json, sys
 from pathlib import Path
 
-def reference(path):
-    root=ET.parse(path).getroot()
-    return [l.find('./{*}TextEquiv/{*}Unicode').text or '' for r in root.findall('.//{*}TextRegion') if 'type:MainZone;' in r.get('custom','') for l in r.findall('./{*}TextLine')]
+def main_lines(root, region_ids=None):
+    regions=root.findall('.//{*}TextRegion')
+    if region_ids:
+        by_id={r.get('id'):r for r in regions}
+        regions=[by_id[r] for r in region_ids]
+    else:
+        regions=[r for r in regions if 'type:MainZone;' in r.get('custom','')]
+    lines=[l for r in regions for l in r.findall('./{*}TextLine')]
+    if not lines: raise ValueError('No main text lines; specify --region ID explicitly')
+    return lines
+
+def reference(path, region_ids=None):
+    return [l.find('./{*}TextEquiv/{*}Unicode').text or '' for l in main_lines(ET.parse(path).getroot(), region_ids)]
 
 def norm(s,mode):
     s=U.normalize('NFC',s)
@@ -28,4 +38,6 @@ def evaluate(r,h):
         s.update(CER=100*s['char_errors']/s['chars'],WER=100*s['word_errors']/s['words'])
     return dict(page=out,lines=[dict(line=i+1,**score(a,b,'letters')) for i,(a,b) in enumerate(zip(r,h))],ref_lines=len(r),hyp_lines=len(h))
 if __name__=='__main__':
-    print(json.dumps(evaluate(reference(sys.argv[1]),Path(sys.argv[2]).read_text().splitlines()),indent=2))
+    import argparse
+    p=argparse.ArgumentParser(); p.add_argument('xml'); p.add_argument('hyp'); p.add_argument('--region',action='append'); a=p.parse_args()
+    print(json.dumps(evaluate(reference(a.xml,a.region),Path(a.hyp).read_text().splitlines()),indent=2))
