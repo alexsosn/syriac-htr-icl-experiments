@@ -1,0 +1,15 @@
+{
+  "matched_base_tokens": 21,
+  "exact_marks_and_punctuation_tokens": 20,
+  "reference_tokens": 133,
+  "hypothesis_tokens": 126,
+  "by_codepoint": {
+    "U+002E": {
+      "gold": 3,
+      "hyp": 4,
+      "exact_position": 3,
+      "extra_or_misplaced": 1
+    }
+  },
+  "scope": "Only base-exact aligned tokens; moved marks count once missing and once extra; standalone punctuation excluded"
+}

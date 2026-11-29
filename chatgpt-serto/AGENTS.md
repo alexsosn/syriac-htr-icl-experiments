@@ -1,5 +1,5 @@
 # Agent instructions: Serto HTR ICL
-Current method: v0.6. Read this file, README.md, experiments.csv and sources/manifest.json before beginning. The reference set consists of six already evaluated pages, 111 main-text lines. The script is Serto, not Estrangela.
+Current method: v0.7. Read this file, README.md, experiments.csv and sources/manifest.json before beginning. The reference set consists of seven already evaluated pages, 128 main-text lines. The script is Serto, not Estrangela.
 
 ## Blind protocol
 1. Keep target PAGE XML and any electronic edition of its passage outside the recognition context. Do not identify/reconstruct a biblical passage before visual transcription.
@@ -39,3 +39,6 @@ After every evaluated page or algorithm/atlas change, save code, exact protocol,
 
 ## v0.6 punctuation and explicit main-region selection
 80v v0.5 full CER 48/903, WER 32/158. Its main text region is untyped tr_1; explicit --region tr_1 is required for evaluation and diagnosis, and region_ids in source manifest for atlas building. Never silently include unlabeled marginalia. Missing all seven U+0706 and one U+0707 on identical base tokens: prioritize contrasts among U+002E, U+003A, U+0706 and U+0707 in the independent punctuation pass. Inspect both line edges, U+070F abbreviations (L01, L18), and short words (L13). Use actual gold line contexts; never expand abbreviations. v0.5 run had partial protocol execution, so its improvements cannot be attributed specifically to mark detector. Freeze base draft independently and record verified candidate anchors before final hypothesis. The v0.6 archive has been backed up to the Library, with checksum in artifacts/manifest.json.
+
+## v0.7 colophon and genre shift
+Page 160 v0.6 scored full CER 418/782 (53.45%), WER 116/133 (87.22%); only 21 base-exact aligned tokens. This exposes severe lexical hallucination outside Gospel text. Do not infer visual HTR improvement from different Gospel pages or identify passages to reconstruct text. Report genre separately. For non-Gospel text prioritize short visually supported tiles, preserve uncertain sequences rather than inventing conventional formulas, and keep geometry/mark evidence. Names, places and formulae from the revealed colophon have been added to the v0.7 archive (128 lines); they are reference only and 160 is no longer blind. No new blind v0.7 score. Design future paired independent tests on novel Gospel and non-Gospel pages. Do not assume identical scribal hands.

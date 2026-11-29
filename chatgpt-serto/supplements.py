@@ -25,11 +25,12 @@ def pick(rows,n=2):
     return result
 families=[('divine name',['ܐܠܗܐ','ܐܠܗܗ','ܐܠܗܟ']),('soul suffix',['ܢܦܫܐ','ܢܦܫܗ','ܢܦܫܟ','ܢܦܫܝܟ']),('heart',['ܠܒܐ','ܠܒܝܫ','ܠܒܪ']),('strength',['ܚܝܠܐ','ܚܝܠܟ']),('mind',['ܪܥܝܢܐ','ܪܥܝܢܝܟ']),('first',['ܩܕܡܝ','ܩܕܡܝܐ']),('pronouns',['ܐܢ','ܐܢܐ','ܐܢܬ','ܐܢܬܝ','ܐܢܬܘܢ','ܐܢܬܬܐ']),('copula',['ܗܘ','ܗܘܐ','ܗܘܘ','ܗܘܬ','ܗܘܝ']),('comparison',['ܐܟ','ܐܝܟ','ܐܝܟܐ','ܐܝܡܟܐ']),('love',['ܕܬܚܒ','ܘܕܬܪܚܡ']),('saw',['ܚܙܝܗܝ','ܘܚܙܐ'])]
 families += [('80v temporal phrases',['ܩܕܡ','ܕܢܬܒܛܢ','ܥܕܠܐ']),('80v abbreviations',['ܥܠܘ','ܚܠܦܘ','ܥܠܘܗܝ']),('80v endings',['ܕܒܚܬܐ','ܕܒܚܐ','ܟܐܝܢ','ܫܪܝ','ܗܘܬ','ܗܘܐ'])]
+families += [('colophon names and places',['ܡܘܫܐ','ܐܝܣܚܩ','ܡܪܕܢܝܐ','ܩܐܠܘܒ','ܒܒܝܐܢܐ','ܦܪܕܝܢܐܢܕܘܣ','ܟܐܪܠܘܣ','ܕܣܦܐܢܝܐ']),('colophon formulae',['ܠܡܟܬܒ','ܟܬܒܬܗ','ܟܬܘܒܐ','ܐܫܬܡܠܝ','ܡܚܝܠܐ','ܝܥܩܘܒܝܐ','ܐܚܘ','ܕܐܝܬܘ'])]
 contrast={name:[dict(key=w,**r) for w in ws for r in pick(tokens[w],1)] for name,ws in families}
 short={w:pick(tokens[w],2) for w in ['ܡܢ','ܠܗ','ܕܝܢ','ܐܢ','ܐܢܬ','ܐܢܐ','ܗܘ','ܗܝ','ܥܠ','ܠܐ','ܟܕ','ܚܕ','ܗܒ','ܘ']}
 marks={f'U+{ord(k):04X} {U.name(k,"UNKNOWN")}':pick(v,3) for k,v in x['marks'].items()}
 boundary={}
-for p,n in [('68v',1),('129',9),('114',16),('68v',18),('127',5),('127',12),('127',18),('80v',1),('80v',13),('80v',18)]:
+for p,n in [('68v',1),('129',9),('114',16),('68v',18),('127',5),('127',12),('127',18),('80v',1),('80v',13),('80v',18),('160',1),('160',2),('160',14),('160',17)]:
  r=lines[p,n]; boundary[f'{p} L{n:02}']=[dict(page=p,line=n,word=i+1,token=r['words'][i],image=r['image']) for i in sorted(set([0,len(r['words'])-1]))]
 
 def sheet(title,rows,out):

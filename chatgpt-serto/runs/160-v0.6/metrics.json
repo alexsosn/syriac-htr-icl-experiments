@@ -1,0 +1,278 @@
+{
+  "page": {
+    "full": {
+      "char_errors": 418,
+      "chars": 782,
+      "word_errors": 116,
+      "words": 133,
+      "CER": 53.452685421994886,
+      "WER": 87.21804511278195
+    },
+    "no_marks": {
+      "char_errors": 400,
+      "chars": 761,
+      "word_errors": 116,
+      "words": 133,
+      "CER": 52.562417871222074,
+      "WER": 87.21804511278195
+    },
+    "letters": {
+      "char_errors": 393,
+      "chars": 738,
+      "word_errors": 116,
+      "words": 133,
+      "CER": 53.2520325203252,
+      "WER": 87.21804511278195
+    }
+  },
+  "lines": [
+    {
+      "line": 1,
+      "char_errors": 15,
+      "chars": 42,
+      "word_errors": 4,
+      "words": 7
+    },
+    {
+      "line": 2,
+      "char_errors": 15,
+      "chars": 37,
+      "word_errors": 6,
+      "words": 8
+    },
+    {
+      "line": 3,
+      "char_errors": 22,
+      "chars": 39,
+      "word_errors": 6,
+      "words": 7
+    },
+    {
+      "line": 4,
+      "char_errors": 18,
+      "chars": 38,
+      "word_errors": 5,
+      "words": 7
+    },
+    {
+      "line": 5,
+      "char_errors": 22,
+      "chars": 41,
+      "word_errors": 7,
+      "words": 9
+    },
+    {
+      "line": 6,
+      "char_errors": 23,
+      "chars": 42,
+      "word_errors": 8,
+      "words": 9
+    },
+    {
+      "line": 7,
+      "char_errors": 15,
+      "chars": 45,
+      "word_errors": 4,
+      "words": 9
+    },
+    {
+      "line": 8,
+      "char_errors": 34,
+      "chars": 47,
+      "word_errors": 8,
+      "words": 7
+    },
+    {
+      "line": 9,
+      "char_errors": 29,
+      "chars": 45,
+      "word_errors": 8,
+      "words": 8
+    },
+    {
+      "line": 10,
+      "char_errors": 27,
+      "chars": 41,
+      "word_errors": 7,
+      "words": 6
+    },
+    {
+      "line": 11,
+      "char_errors": 27,
+      "chars": 46,
+      "word_errors": 8,
+      "words": 7
+    },
+    {
+      "line": 12,
+      "char_errors": 22,
+      "chars": 42,
+      "word_errors": 8,
+      "words": 9
+    },
+    {
+      "line": 13,
+      "char_errors": 28,
+      "chars": 46,
+      "word_errors": 7,
+      "words": 8
+    },
+    {
+      "line": 14,
+      "char_errors": 24,
+      "chars": 45,
+      "word_errors": 9,
+      "words": 9
+    },
+    {
+      "line": 15,
+      "char_errors": 22,
+      "chars": 39,
+      "word_errors": 6,
+      "words": 6
+    },
+    {
+      "line": 16,
+      "char_errors": 31,
+      "chars": 48,
+      "word_errors": 10,
+      "words": 10
+    },
+    {
+      "line": 17,
+      "char_errors": 25,
+      "chars": 39,
+      "word_errors": 7,
+      "words": 7
+    }
+  ],
+  "ref_lines": 17,
+  "hyp_lines": 17,
+  "lines_full": [
+    {
+      "line": 1,
+      "char_errors": 16,
+      "chars": 43,
+      "word_errors": 4,
+      "words": 7
+    },
+    {
+      "line": 2,
+      "char_errors": 15,
+      "chars": 38,
+      "word_errors": 6,
+      "words": 8
+    },
+    {
+      "line": 3,
+      "char_errors": 22,
+      "chars": 40,
+      "word_errors": 6,
+      "words": 7
+    },
+    {
+      "line": 4,
+      "char_errors": 19,
+      "chars": 40,
+      "word_errors": 5,
+      "words": 7
+    },
+    {
+      "line": 5,
+      "char_errors": 23,
+      "chars": 45,
+      "word_errors": 7,
+      "words": 9
+    },
+    {
+      "line": 6,
+      "char_errors": 25,
+      "chars": 46,
+      "word_errors": 8,
+      "words": 9
+    },
+    {
+      "line": 7,
+      "char_errors": 15,
+      "chars": 47,
+      "word_errors": 4,
+      "words": 9
+    },
+    {
+      "line": 8,
+      "char_errors": 38,
+      "chars": 51,
+      "word_errors": 8,
+      "words": 7
+    },
+    {
+      "line": 9,
+      "char_errors": 29,
+      "chars": 47,
+      "word_errors": 8,
+      "words": 8
+    },
+    {
+      "line": 10,
+      "char_errors": 31,
+      "chars": 45,
+      "word_errors": 7,
+      "words": 6
+    },
+    {
+      "line": 11,
+      "char_errors": 27,
+      "chars": 48,
+      "word_errors": 8,
+      "words": 7
+    },
+    {
+      "line": 12,
+      "char_errors": 22,
+      "chars": 46,
+      "word_errors": 8,
+      "words": 9
+    },
+    {
+      "line": 13,
+      "char_errors": 30,
+      "chars": 48,
+      "word_errors": 7,
+      "words": 8
+    },
+    {
+      "line": 14,
+      "char_errors": 28,
+      "chars": 50,
+      "word_errors": 9,
+      "words": 9
+    },
+    {
+      "line": 15,
+      "char_errors": 23,
+      "chars": 41,
+      "word_errors": 6,
+      "words": 6
+    },
+    {
+      "line": 16,
+      "char_errors": 33,
+      "chars": 51,
+      "word_errors": 10,
+      "words": 10
+    },
+    {
+      "line": 17,
+      "char_errors": 26,
+      "chars": 40,
+      "word_errors": 7,
+      "words": 7
+    }
+  ],
+  "primary_mode": "full",
+  "scope": "MainZone only",
+  "hypothesis_commit": "471f2a6bf1e5d775c158c0c20b40498511f2d539",
+  "reference_sha256": "7a9addb831d97606120c407347562efaf096d4a51ddd18081e9b68ce54c73b12",
+  "hypothesis_sha256": "c755da212dd347c84489095bc7c056083f94774f86181ddcadc07b4bd5d52908",
+  "genre": "colophon"
+}

@@ -16,14 +16,15 @@
   ],
   "model": "GPT-6.2",
   "primary_mode": "full",
-  "status": "frozen before reference reveal",
+  "status": "evaluated",
   "lines": 17,
   "mark_candidates": 723,
   "transcribed_marks_and_punctuation": 32,
-  "genre": "probable colophon",
+  "genre": "colophon",
   "limitations": [
     "Low confidence especially lines 3–4 and 9–17; lexical conjectures.",
     "Red frame interferes with color proposal detector; no validated per-letter component assignments.",
     "Base saved locally before punctuation pass; independent anchors and component review ledger not completed. No external text sources."
-  ]
+  ],
+  "reference_sha256": "7a9addb831d97606120c407347562efaf096d4a51ddd18081e9b68ce54c73b12"
 }
