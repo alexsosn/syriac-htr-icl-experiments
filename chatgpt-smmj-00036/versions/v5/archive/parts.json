@@ -1,0 +1,86 @@
+{
+  "archive": "syriac_atlas_v5.zip",
+  "bytes": 15206481,
+  "sha256": "103b1242c66e53b29605654d078d3a9b4ff1e38178462e007520ffbb6a750150",
+  "parts": [
+    {
+      "name": "syriac_atlas_v5.zip.part000",
+      "bytes": 1179648,
+      "sha256": "5864ded360abd6c942d49c6ac7d1296307a46942ce22351c10d2775c0056565c",
+      "git_blob": "5f167c90e3fd7d105ccb55aa30c7a5c15bcc2920"
+    },
+    {
+      "name": "syriac_atlas_v5.zip.part001",
+      "bytes": 1179648,
+      "sha256": "2b049e5b80c2f21f045ea089e07fff4c876c6bf9278eb7a27937073014f86293",
+      "git_blob": "89688a23378a9b888c8d7ea87807b3c9769f06d5"
+    },
+    {
+      "name": "syriac_atlas_v5.zip.part002",
+      "bytes": 1179648,
+      "sha256": "36dd5318ec46b3f1af2556628dc081b5b82e2e3adf0026398a6d3651bd29ea66",
+      "git_blob": "241c6806ab9109d7e65beea1e3032685205e8cb0"
+    },
+    {
+      "name": "syriac_atlas_v5.zip.part003",
+      "bytes": 1179648,
+      "sha256": "f133e53ce74ba8814d248429463426c1f53f5270ee71ed361e6c5bd7c30c1fb5",
+      "git_blob": "59d42fa5b02266238322465ed183c6c2c4911097"
+    },
+    {
+      "name": "syriac_atlas_v5.zip.part004",
+      "bytes": 1179648,
+      "sha256": "cafc012bbc548c3afac10e4ec9c52089f35981903b80b1f127d88b654a1850e2",
+      "git_blob": "a7c75826fa239fcca8e4457b010810884df4bf69"
+    },
+    {
+      "name": "syriac_atlas_v5.zip.part005",
+      "bytes": 1179648,
+      "sha256": "650aec3fedda93b4fe1e7c169a77e5c1ce58c5885b3d7dbcd0a9bbc35c3adf6d",
+      "git_blob": "546ed024eb3c980a4f595a01b9dcb3e24cacb9ca"
+    },
+    {
+      "name": "syriac_atlas_v5.zip.part006",
+      "bytes": 1179648,
+      "sha256": "127400671ef3f9a7e735f6cf5a7fd3fd0c97a22d80be8f9eabbab400833aad71",
+      "git_blob": "ddc27052be9ffa33113d35aac3f65cf870e74eee"
+    },
+    {
+      "name": "syriac_atlas_v5.zip.part007",
+      "bytes": 1179648,
+      "sha256": "3c438d106fe5927f06673cdbe1368a8a87138c6174dfa5c5adfaee2d62b30512",
+      "git_blob": "8def5e185f6c8fdd2fc462c9ec1fe478ec897a06"
+    },
+    {
+      "name": "syriac_atlas_v5.zip.part008",
+      "bytes": 1179648,
+      "sha256": "c871d75afb97eba619ef9b418a836b7bc7bbe46d6555acc65df95c7ce8d5f7a8",
+      "git_blob": "2840ca1c5b8c9c17089812b8140edd21a40caec1"
+    },
+    {
+      "name": "syriac_atlas_v5.zip.part009",
+      "bytes": 1179648,
+      "sha256": "ec4026723c5640416accb0040ec6d18713f4b1cdeaad3d8d796f20845ff9d445",
+      "git_blob": "82670bb8550e944b5de3897d766b7571f3b91cea"
+    },
+    {
+      "name": "syriac_atlas_v5.zip.part010",
+      "bytes": 1179648,
+      "sha256": "b3c9f12ceac39e96929d26d97ddf9b5b373b596f6eeb64c8f3515517ff82b8e2",
+      "git_blob": "2a9839f98759a994b79f8c04390318902e59e588"
+    },
+    {
+      "name": "syriac_atlas_v5.zip.part011",
+      "bytes": 1179648,
+      "sha256": "f1df39c48080553ec1708b011cdc09de643bdf8b35986f646382c5e8576e5650",
+      "git_blob": "135403a7d8be49169251a16543efc93cca74e396"
+    },
+    {
+      "name": "syriac_atlas_v5.zip.part012",
+      "bytes": 1050705,
+      "sha256": "f4ee6be673b8bf2215e9bf77e2b1a4894324c6d074d3688afabd972d13958969",
+      "git_blob": "d86e50d0c5a0c3c7e76d69dbe5a5b8f177637396"
+    }
+  ],
+  "source_attribution": "ATTRIBUTION.md"
+}
