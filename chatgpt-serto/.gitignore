@@ -7,3 +7,5 @@ supplements.json
 target*/
 __pycache__/
 *.zip
+
+mark_candidates/

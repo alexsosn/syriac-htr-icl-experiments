@@ -16,7 +16,7 @@ small=ImageFont.truetype(os.environ.get('LATIN_FONT','/usr/share/fonts/truetype/
 header=ImageFont.truetype(os.environ.get('LATIN_BOLD_FONT','/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'),23)
 def pick(rows,n=2):
     seen=set(); result=[]
-    for r in sorted(rows,key=lambda a:(a['page']!='68v',a['line'])):
+    for r in sorted(rows,key=lambda a:(a['page'] not in ('127','68v'),a['page']!='127',a['line'])):
         if r['page'] not in seen: result.append(r); seen.add(r['page'])
         if len(result)==n: return result
     for r in rows:
@@ -28,7 +28,7 @@ contrast={name:[dict(key=w,**r) for w in ws for r in pick(tokens[w],1)] for name
 short={w:pick(tokens[w],2) for w in ['ܡܢ','ܠܗ','ܕܝܢ','ܐܢ','ܐܢܬ','ܐܢܐ','ܗܘ','ܗܝ','ܥܠ','ܠܐ','ܟܕ','ܚܕ','ܗܒ','ܘ']}
 marks={f'U+{ord(k):04X} {U.name(k,"UNKNOWN")}':pick(v,3) for k,v in x['marks'].items()}
 boundary={}
-for p,n in [('68v',1),('129',9),('114',16),('68v',18)]:
+for p,n in [('68v',1),('129',9),('114',16),('68v',18),('127',5),('127',12),('127',18)]:
  r=lines[p,n]; boundary[f'{p} L{n:02}']=[dict(page=p,line=n,word=i+1,token=r['words'][i],image=r['image']) for i in sorted(set([0,len(r['words'])-1]))]
 
 def sheet(title,rows,out):

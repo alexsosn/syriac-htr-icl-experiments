@@ -1,7 +1,7 @@
 {
-  "atlas_version": "0.4",
+  "atlas_version": "0.5",
   "script": "Serto",
-  "reference_lines": 73,
+  "reference_lines": 91,
   "source_provenance": "User-supplied image and PAGE XML pairs; redistribution terms not yet established",
   "pages": [
     {
@@ -31,6 +31,13 @@
       "lines": 18,
       "jpg_sha256": "8f70f17091fdc04eb645ffcd6a55fcd204fd7999626e7794ef4392cde6a142b1",
       "xml_sha256": "46976b7d94c3337f8011f913788dfb0005179b7dfe28b9e10c094694c8b8c820"
+    },
+    {
+      "page": "127",
+      "stem": "0252_00000267",
+      "lines": 18,
+      "jpg_sha256": "280454ad79d319e7f378102ee2c823ef0ee6b390c1bf2f6bab9749bb83ac0ef3",
+      "xml_sha256": "bb2fffc82f41558797b377000318a90c31c18d03fdf2c3b24c32d5931ffafb54"
     }
   ]
 }

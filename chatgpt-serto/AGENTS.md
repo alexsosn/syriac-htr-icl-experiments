@@ -1,5 +1,5 @@
 # Agent instructions: Serto HTR ICL
-Current method: v0.4. Read this file, README.md, experiments.csv and sources/manifest.json before beginning. The reference set consists of four already evaluated pages, 73 main-zone lines. The script is Serto, not Estrangela.
+Current method: v0.5. Read this file, README.md, experiments.csv and sources/manifest.json before beginning. The reference set consists of five already evaluated pages, 91 main-zone lines. The script is Serto, not Estrangela.
 
 ## Blind protocol
 1. Keep target PAGE XML and any electronic edition of its passage outside the recognition context. Do not identify/reconstruct a biblical passage before visual transcription.
@@ -29,3 +29,7 @@ Commit code, prompts, frozen predictions, metrics and manifests here after each 
 
 ## Primary scoring priority (user requirement)
 Full diplomatic CER and WER including diacritics and punctuation are the primary metrics, not the normalized letters-only scores. Report full scores first; stripped scores are diagnostic only. Each run scores a single new target page, never a concatenation of previous pages.
+
+## v0.5 independent spatial mark pass (mandatory)
+After freezing a base-letter draft, run mark_pass.py on the blind rectified Lxx.png strips. Inspect original RGB and red/dark masks side by side. Candidate IDs are local to each line; x_r is pixel position from the right. The estimated ink-body peak is not an expert baseline. Manually record approximate token and letter spans in anchors.json, optionally rerun with --anchors. Compare candidates with reference line contexts and exact Unicode marks. Never interpret all red ink or detached dark shapes as encoded marks: intrinsic letter dots, ornaments, bleed-through and ink from neighboring lines are confounders. Check cropped boundaries and marks absent from the detector by inspecting RGB. For each accepted mark record line, token, letter ordinal, codepoint, placement and evidence in reviews.json; unresolved proposals are not automatic insertions. Use review_marks.py to apply the confirmed marks without modifying base letters. If a base reading needs correction, log and refreeze the draft before revalidating anchors and reviews. Save both drafts and review ledger with the run. Full CER and WER remain primary. mark_diagnostics.py is post-reveal only; its base-exact subset is not the primary evaluation.
+127: upper dots 2/10 correct position, lower dots 8/15, seyame 12/18, on aligned identical base tokens. Repeated lexical variants ܡܥܪ̈ܦܢܐ, ܥܘܪܦܢܗܘܢ; do not insert ܒܐܘܪܫܠܡ absent from image; preserve ܏ܬܠ̈ܡܝܕܘ. Standalone punctuation and U+070F must be visually checked.
