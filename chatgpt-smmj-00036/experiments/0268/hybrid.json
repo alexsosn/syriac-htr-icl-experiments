@@ -1,0 +1,1058 @@
+[
+  {
+    "line": "H1.01",
+    "peak_y": 237,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܢܦܫܗ ܙܒܢ̈ܬܐ ܣ̈ܓܝܐܬܐ",
+    "uncertain": true
+  },
+  {
+    "line": "H1.02",
+    "peak_y": 261,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܐܝܟ ܕܥܒܕ ܗܘܐ ܪܒ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.03",
+    "peak_y": 285,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܟܘܡܪܐ܇ ܘܥܐܠ ܒܟܠ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.04",
+    "peak_y": 316,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܫܢܬܐ ܠܒܝܬ ܡܩܕܫܐ ܒܕܡܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.05",
+    "peak_y": 342,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܕܠܐ ܕܝܠܗ. ܘܐܢܠ",
+    "uncertain": true
+  },
+  {
+    "line": "H1.06",
+    "peak_y": 369,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܚܬܪ ܗܘܐ. ܕܙܒܢ̈ܬܐ",
+    "uncertain": true
+  },
+  {
+    "line": "H1.07",
+    "peak_y": 398,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܣ̈ܓܝܐܬܐ ܢܚܫ ܡܢ ܫܘܪܝܗ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.08",
+    "peak_y": 421,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܕܥܠܡܐ. ܗܫܐ ܕܝܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.09",
+    "peak_y": 449,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܒܚܪܬܗ ܕܥܠܡܐ. ܚܕܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.10",
+    "peak_y": 475,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܗܘ ܙܒܢ ܩܪܒ ܢܦܫܗ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.11",
+    "peak_y": 499,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܒܕܒܝܚܘܬܗ ܕܢܒܛܠܝܗ̇",
+    "uncertain": false
+  },
+  {
+    "line": "H1.12",
+    "peak_y": 525,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܠܚܛܝܬܐ. ܘܐܝܟܢܐ ܕܣܝܡ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.13",
+    "peak_y": 552,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܠܒ̈ܢܝܢܫܐ ܕܚܕܐ ܙܒܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.14",
+    "peak_y": 578,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܢܡܘܬܘܢ: ܘܡܢ ܒܬܪ",
+    "uncertain": true
+  },
+  {
+    "line": "H1.15",
+    "peak_y": 603,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܡܘܬܗܘܢ ܕܝܢܐ. ܗܟܢܐ",
+    "uncertain": true
+  },
+  {
+    "line": "H1.16",
+    "peak_y": 629,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܐܦ ܡܫܝܚܐ ܚܕܐ ܙܒܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.17",
+    "peak_y": 658,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܐܬܩܪܒ܆ ܘܒܩܢܘܡܗ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.18",
+    "peak_y": 683,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܕܒܚ ܚܛܗ̈ܐ ܕܣ̈ܓܝܐܐ.",
+    "uncertain": false
+  },
+  {
+    "line": "H1.19",
+    "peak_y": 709,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܕܬܪܬܝܢ ܕܝܢ ܙܒܢ̈ܝܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.20",
+    "peak_y": 739,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܕܠܐ ܚܛܗ̈ܐ ܡܬܚܙܐ.",
+    "uncertain": false
+  },
+  {
+    "line": "H1.21",
+    "peak_y": 765,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܠܚܝ̈ܝܗܘܢ ܕܐܝܠܝܢ ܕܡܣܟܝܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.22",
+    "peak_y": 790,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܠܗ ܕܝܘܡܐ ܕܒܬܪ",
+    "uncertain": true
+  },
+  {
+    "line": "H1.23",
+    "peak_y": 815,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܩܝܡܬܐ ܢܡܘܣܐ ܓܝܪ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.24",
+    "peak_y": 841,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܛܠܢܝܬܐ ܐܝܬ ܗܘܐ ܒܗ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.25",
+    "peak_y": 868,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܕܛܒ̈ܬܐ ܕܥܬܝ̈ܕܢ. ܠܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.26",
+    "peak_y": 895,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܗܘܐ ܩܢܘܡܐ ܕܝܠܗܝܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.27",
+    "peak_y": 920,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܕܨܒ̈ܘܬܐ. ܡܛܠ ܗܢܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.28",
+    "peak_y": 945,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܟܕ ܒܟܠ ܫܢܐ ܗܢܘܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.29",
+    "peak_y": 972,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܟܕ ܗܢܘܢ ܕܒ̈ܚܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.30",
+    "peak_y": 998,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܡܬܩܪܒܝܢ ܗܘܘ. ܠܐ ܡܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H1.31",
+    "peak_y": 1024,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܡܬܘܡ ܐܫܟܚܘ ܕܠܐܝܠܝܢ",
+    "uncertain": true
+  },
+  {
+    "line": "H1.32",
+    "peak_y": 1049,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܕܡܩܪܒܝܢ ܠܗܘܢ",
+    "uncertain": true
+  },
+  {
+    "line": "H1.33",
+    "peak_y": 1076,
+    "x0": 1170,
+    "x1": 1426,
+    "text": "ܠܝܘ̈ܡܪ ܓܡܪܝܢ ܗܘܘ",
+    "uncertain": true
+  },
+  {
+    "line": "H2.01",
+    "peak_y": 239,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܟܒܪ ܕܝܢ ܐܬܬܢܝܚܘ ܡܢ",
+    "uncertain": true
+  },
+  {
+    "line": "H2.02",
+    "peak_y": 264,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܩܘܪܒܢܝ̈ܗܘܢ. ܡܛܠ ܕܠܐ",
+    "uncertain": true
+  },
+  {
+    "line": "H2.03",
+    "peak_y": 286,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܡܟܝܠ ܛܢܢܐ ܕܠܐ",
+    "uncertain": true
+  },
+  {
+    "line": "H2.04",
+    "peak_y": 312,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܗܘܬ ܠܗܘܢ ܒܚܛܗ̈ܐ",
+    "uncertain": true
+  },
+  {
+    "line": "H2.05",
+    "peak_y": 339,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܠܐܝܠܝܢ ܕܚܕܐ ܙܒܢ",
+    "uncertain": true
+  },
+  {
+    "line": "H2.06",
+    "peak_y": 366,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܐܬܕܟܝܘ ܠܗܘܢ. ܐܠܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.07",
+    "peak_y": 389,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܒܕܒ̈ܚܐ ܡܕܟܪܝܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.08",
+    "peak_y": 415,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܚܛܗ̈ܝܗܘܢ ܒܟܠ ܫܢܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.09",
+    "peak_y": 445,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܠܐ ܓܝܪ ܡܫܟܚ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.10",
+    "peak_y": 467,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܕܡܐ ܕܬܘܪ̈ܐ ܘܕܨܦܪ̈ܝܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.11",
+    "peak_y": 493,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܠܡܕܟܝܘ ܚܛܗ̈ܐ. ܡܛܠ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.12",
+    "peak_y": 519,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܗܢܐ ܟܕ ܥܐܠ ܠܥܠܡܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.13",
+    "peak_y": 547,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܐܡܪ ܒܕܒ̈ܚܐ ܘܒܩܘܪܒܢ̈ܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.14",
+    "peak_y": 574,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܠܐ ܨܒܝܬ. ܦܓܪܐ ܕܝܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.15",
+    "peak_y": 601,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܐܠܒܫܬܢܝ. ܘܝܩܕܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.16",
+    "peak_y": 628,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܫܠܡܐ ܕܚܠܦ ܚܛܗ̈ܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.17",
+    "peak_y": 653,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܠܐ ܫܐܠܬ. ܗܝܕܝܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.18",
+    "peak_y": 676,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܐܡ̇ܪܬ ܕܗܐ ܐܬܐ ܐܢܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.19",
+    "peak_y": 703,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܐܢܐ ܒܪܝܫ ܟܬܒܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.20",
+    "peak_y": 730,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܟܬܝܒ ܥܠܝ. ܕܐܥܒܕ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.21",
+    "peak_y": 754,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܨܒܝܢܟ ܐܠܗܐ. ܡܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.22",
+    "peak_y": 780,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܠܥܠ ܐܡܪ܆ ܕܕܒ̈ܚܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.23",
+    "peak_y": 807,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܘܩܘܪ̈ܒܢܐ ܘܝܩܕܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.24",
+    "peak_y": 833,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܫܠܡܐ ܕܚܠܦ ܚܛܗ̈ܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.25",
+    "peak_y": 857,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܠܐ ܨܒܝܬ. ܗܢܘܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.26",
+    "peak_y": 882,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܕܡܬܩܪܒܝܢ ܗܘܘ ܒܢܡܘܣܐ.",
+    "uncertain": false
+  },
+  {
+    "line": "H2.27",
+    "peak_y": 908,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܘܒܬܪܗ ܐܡܪ. ܕܗܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.28",
+    "peak_y": 939,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܐܬܐ ܐܢܐ ܕܐܥܒܕ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.29",
+    "peak_y": 962,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܨܒܝܢܟ ܐܠܗܐ. ܒܗܕܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.30",
+    "peak_y": 988,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܒܛܠ ܠܩܕܡܝܬܐ ܕܢܩܝܡ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.31",
+    "peak_y": 1015,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܠܕܬܪܬܝܢ. ܒܗܢܐ ܓܝܪ.",
+    "uncertain": false
+  },
+  {
+    "line": "H2.32",
+    "peak_y": 1041,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܨܒܝܢܗ ܐܬܩܕܫܢ܇ ܒܩܘܪܒܢܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H2.33",
+    "peak_y": 1064,
+    "x0": 911,
+    "x1": 1142,
+    "text": "ܕܦܓܪܗ ܕܝܫܘܥ ܡܫܝܚܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.01",
+    "peak_y": 279,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܕܚܕܐ ܙܒܢ. ܟܠ ܪܒ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.02",
+    "peak_y": 304,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܟܘܡܪܐ ܓܝܪ ܩܐܡ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.03",
+    "peak_y": 329,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܗܘܐ ܘܡܫܡܫ ܟܠܝܘܡ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.04",
+    "peak_y": 353,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܗܢܘܢ ܟܕ ܗܢܘܢ ܕܒ̈ܚܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.05",
+    "peak_y": 379,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܡܩܪܒ ܗܘܐ. ܐܝܠܝܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.06",
+    "peak_y": 406,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܕܡܡܬܘܡ ܠܐ ܡܫܟܚܝܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.07",
+    "peak_y": 428,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܗܘܘ ܠܡܕܟܝܘ ܚܛܗ̈ܐ.",
+    "uncertain": false
+  },
+  {
+    "line": "H3.08",
+    "peak_y": 452,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܗܢܐ ܕܝܢ ܚܕ ܕܒܚܐ ܩܪܒ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.09",
+    "peak_y": 477,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܚܠܦ ܚܛܗ̈ܐ. ܘܝܬܒ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.10",
+    "peak_y": 503,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܥܠ ܝܡܝܢܐ ܕܐܠܗܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.11",
+    "peak_y": 528,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܠܥܠܡ. ܘܡܩܘܐ ܡܟܝܠ.",
+    "uncertain": false
+  },
+  {
+    "line": "H3.12",
+    "peak_y": 552,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܥܕܡܐ ܕܢܬܬܣܝܡܘܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.13",
+    "peak_y": 576,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܒ̈ܥܠܕܒܒܘܗܝ ܟܘܒܫܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.14",
+    "peak_y": 602,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܬܚܝܬ ܪ̈ܓܠܘܗܝ. ܒܚܕ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.15",
+    "peak_y": 627,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܓܝܪ ܩܘܪܒܢܐ ܓܡܪ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.16",
+    "peak_y": 651,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܠܐܝܠܝܢ ܕܡܬܩܕܫܝܢ ܒܗ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.17",
+    "peak_y": 676,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܠܥܠܡ. ܕܒܘܪܟܐ ܩܕܡܝܐ",
+    "uncertain": true
+  },
+  {
+    "line": "H3.18",
+    "peak_y": 700,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܣܗܕܐ ܠܢ ܕܝܢ ܐܦ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.19",
+    "peak_y": 723,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܪܘܚܐ ܕܩܘܕܫܐ ܕܐܡܪܬ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.20",
+    "peak_y": 750,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܗܕܐ ܗܝ ܕܝܬܩܝ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.21",
+    "peak_y": 774,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܕܐܬܠ ܠܗܘܢ. ܡܢ ܒܬܪ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.22",
+    "peak_y": 797,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܝܘܡ̈ܬܐ ܗܢܘܢ ܐܡܪ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.23",
+    "peak_y": 827,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܡܪܝܐ. ܐܬܠ ܐܢܘܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.24",
+    "peak_y": 848,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܠܢܡܘ̈ܣܝ ܒܡܕܥܝ̈ܗܘܢ.",
+    "uncertain": false
+  },
+  {
+    "line": "H3.25",
+    "peak_y": 871,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܘܥܠ ܠܒܘܬܗܘܢ ܐܟܬܒܝܘܗܝ.",
+    "uncertain": false
+  },
+  {
+    "line": "H3.26",
+    "peak_y": 897,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܘܥܘܠܗܘܢ ܘܚܛܗ̈ܝܗܘܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.27",
+    "peak_y": 923,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܠܐ ܐܬܕܟܪ ܠܗܘܢ. ܐܝܟܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.28",
+    "peak_y": 944,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܕܝܢ ܕܐܝܬ ܫܘܒܩܢܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.29",
+    "peak_y": 970,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܕܚܛܗ̈ܐ ܠܐ ܡܬܩܪܒ",
+    "uncertain": false
+  },
+  {
+    "line": "H3.30",
+    "peak_y": 992,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܩܘܪܒܢܐ ܕܚܠܦ ܚܛܗ̈ܐ",
+    "uncertain": true
+  },
+  {
+    "line": "H3.31",
+    "peak_y": 1016,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܐܝܬ ܠܢ ܗܟܝܠ ܐܚ̈ܝ.",
+    "uncertain": true
+  },
+  {
+    "line": "H3.32",
+    "peak_y": 1043,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܓܠܝܘܬ ܐܦ̈ܐ. ܒܡܥܠܢܐ",
+    "uncertain": true
+  },
+  {
+    "line": "H3.33",
+    "peak_y": 1069,
+    "x0": 570,
+    "x1": 819,
+    "text": "ܕܒܝܬ ܩܘܕܫܐ ܒܕܡܗ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.01",
+    "peak_y": 261,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܕܝܫܘܥ. ܘܐܘܪܚܐ ܚܝܬܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.02",
+    "peak_y": 287,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܚܕܬ ܠܢ ܗܢܐ ܟܕ",
+    "uncertain": true
+  },
+  {
+    "line": "H4.03",
+    "peak_y": 313,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܬܪܥܐ ܕܐܦܝ ܦܓܪܗ.",
+    "uncertain": true
+  },
+  {
+    "line": "H4.04",
+    "peak_y": 340,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܘܐܝܬ ܠܢ ܟܘܡܪܐ ܪܒܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.05",
+    "peak_y": 365,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܥܠ ܒܝܬܗ ܕܐܠܗܐ. ܢܩܪܘܒ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.06",
+    "peak_y": 392,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܗܟܝܠ ܒܠܒܐ ܫܪܝܪܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.07",
+    "peak_y": 418,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܘܒܬܘܟܠܢܐ ܕܗܝܡܢܘܬܐ.",
+    "uncertain": false
+  },
+  {
+    "line": "H4.08",
+    "peak_y": 442,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܟܕ ܪܣܝܣܝܢ ܠܒ̈ܘܬܢ ܘܕܟܝܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.09",
+    "peak_y": 469,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܡܢ ܬܐܪܬܐ ܒܝܫܬܐ.",
+    "uncertain": false
+  },
+  {
+    "line": "H4.10",
+    "peak_y": 495,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܘܣܚܝ ܦܓܪܢ ܒܡܝ̈ܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.11",
+    "peak_y": 522,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܕܟ̈ܝܐ. ܘܢܚܡܣܢ ܒܬܘܕܝܬܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.12",
+    "peak_y": 543,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܕܣܒܪܢ ܘܠܐ ܢܨܛܠܐ.",
+    "uncertain": false
+  },
+  {
+    "line": "H4.13",
+    "peak_y": 571,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܡܗܝܡܢ ܗܘ ܓܝܪ ܡܢ",
+    "uncertain": true
+  },
+  {
+    "line": "H4.14",
+    "peak_y": 598,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܕܡܠܟ ܠܢ. ܘܢܚܘܪ ܚܕ ܒܚܕ",
+    "uncertain": true
+  },
+  {
+    "line": "H4.15",
+    "peak_y": 626,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܒܓܘܪܓܐ ܕܚܘܒܐ ܘܕܥܒ̈ܕܐ",
+    "uncertain": true
+  },
+  {
+    "line": "H4.16",
+    "peak_y": 652,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܛܒ̈ܐ. ܘܠܐ ܢܗܘܐ ܫܒܩܝܢ",
+    "uncertain": true
+  },
+  {
+    "line": "H4.17",
+    "peak_y": 679,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܟܢܘܫܝܢ܇ ܐܝܟ ܕܐܝܬ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.18",
+    "peak_y": 707,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܥܝܕܐ ܠܐܢܫ ܐܢܫ. ܐܠܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.19",
+    "peak_y": 731,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܒܥܘ ܚܕ ܡܢ ܚܕ. ܝܬܝܪܐܝܬ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.20",
+    "peak_y": 757,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܟܡܐ ܕܚܙܝܢ ܐܢܬܘܢ ܕܩܪܒ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.21",
+    "peak_y": 784,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܝܘܡܐ. ܕܒܡܟܘܬܐ",
+    "uncertain": true
+  },
+  {
+    "line": "H4.22",
+    "peak_y": 812,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܐܢ ܓܝܪ ܒܨܒܝܢܢ ܢܚܛܐ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.23",
+    "peak_y": 838,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܚܢܢ ܡܢ ܒܬܪ ܕܩܒܠܢ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.24",
+    "peak_y": 861,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܝܕܥܬܐ ܕܫܪܪܐ. ܠܝܬ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.25",
+    "peak_y": 887,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܡܟܝܠ ܕܒܚܬܐ ܕܬܬܩܪܒ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.26",
+    "peak_y": 912,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܚܠܦ ܚܛܗ̈ܐ ܐܠܐ ܥܬܝܕ",
+    "uncertain": false
+  },
+  {
+    "line": "H4.27",
+    "peak_y": 936,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܗܘ ܕܝܢܐ ܕܚܝܠܐ. ܘܛܢܢܐ",
+    "uncertain": true
+  },
+  {
+    "line": "H4.28",
+    "peak_y": 963,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܕܢܘܪܐ ܕܐܟܠܐ ܠܒ̈ܥܠܕܒܒܐ.",
+    "uncertain": true
+  },
+  {
+    "line": "H4.29",
+    "peak_y": 989,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܐܢ ܓܝܪ ܐܢܫ ܕܥܒܪ",
+    "uncertain": true
+  },
+  {
+    "line": "H4.30",
+    "peak_y": 1015,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܥܠ ܢܡܘܣܐ ܕܡܘܫܐ ܗܘ",
+    "uncertain": true
+  },
+  {
+    "line": "H4.31",
+    "peak_y": 1042,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܥܠ ܦܘܡ ܬܪ̈ܝܢ ܐܘ ܬܠܬܐ",
+    "uncertain": true
+  },
+  {
+    "line": "H4.32",
+    "peak_y": 1066,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܣܗ̈ܕܝܢ ܕܠܐ ܪ̈ܚܡܐ ܡܐܬ",
+    "uncertain": true
+  },
+  {
+    "line": "H4.33",
+    "peak_y": 1093,
+    "x0": 290,
+    "x1": 548,
+    "text": "ܗܘܐ. ܟܡܐ ܣܒܪܝܢ",
+    "uncertain": true
+  }
+]
