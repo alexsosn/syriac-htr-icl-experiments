@@ -1,0 +1,52 @@
+{
+  "version": "v5",
+  "status": "trained locally; binary archives not uploaded to GitHub",
+  "training_spreads": "ABCDEF",
+  "training_lines": 795,
+  "epochs": 12,
+  "primary": "full diplomatic CER/WER",
+  "parent": {
+    "file": "full_v4.pt",
+    "sha256": "de037cd9a0ed62cd8677869988cc3d6a5ce2ca3c0cce30aef63abac97cf3dfd5"
+  },
+  "files": {
+    "full_v5.pt": "b14975d2ecb5caa6ce738797a750fafe9b8fa968c4028f3986de5664c2cf7f2e",
+    "base_v5.pt": "0f00ee9f19b73792ca7baf8d8da550d7cc57ea17809a94e2e76322241ced16dd",
+    "train_v5.py": "04e03333dd416d9523018d5d28ded1567545d1d9d7a1f0951cb0784cbad25874",
+    "full_v5_report.json": "7d898f3e63c5e9059ec1046e3d08f790a5694238ad407da4d0a0fc95b1a89530",
+    "mark_fit_v5.json": "fe52c13877401737f7516c6921d2b1829e099776fe965319c7e30dae17b5c63b",
+    "sources.json": "2f4113381d6ea8316c54a4d074a6ae92ddd9228517b1b31c50ef3ccf7d85e587",
+    "syriac_atlas_v5.zip": "103b1242c66e53b29605654d078d3a9b4ff1e38178462e007520ffbb6a750150",
+    "syriac_v5_code_and_weights.zip": "8fe3753225e19e40da2095bef17cdde5d12c4f292f1a062ac92e58c1ba384445"
+  },
+  "source_F": {
+    "image": "0219_SMMJ_00036__224.JPG",
+    "image_sha256": "4e55aa19101c74ed3b7d0cdaf36bdc4307753b3148091c9183c6cb9a1a511906",
+    "xml": "0219_SMMJ_00036__224.xml",
+    "xml_sha256": "1c3b39cfe113a8705561c7231354c1e6e2a879a2a3c1f793fbeaa284958c58e5"
+  },
+  "fit": {
+    "full": {
+      "chars": 13945,
+      "words": 2720,
+      "character_errors": 779,
+      "word_errors": 727,
+      "exact_lines": 324
+    },
+    "no_marks": {
+      "chars": 13527,
+      "words": 2720,
+      "character_errors": 468,
+      "word_errors": 485,
+      "exact_lines": 460
+    },
+    "letters": {
+      "chars": 12949,
+      "words": 2669,
+      "character_errors": 298,
+      "word_errors": 332,
+      "exact_lines": 571
+    }
+  },
+  "blind_test": null
+}
