@@ -1,0 +1,62 @@
+{
+  "archive": "smmj_historical_state.zip",
+  "bytes": 9838340,
+  "sha256": "f97b834faa16f211af41eb6601c65aa3ff1c4c083b17f8ecba33707854b6b96c",
+  "parts": [
+    {
+      "name": "smmj_historical_state.zip.part000",
+      "bytes": 1179648,
+      "sha256": "fbc361cee70143e0bc7800bf6dcaeda2f58e22f8949b08687a034884428cc5c7",
+      "git_blob": "f0fbf5c3b85c61924cd244ee87d698de99edf5fa"
+    },
+    {
+      "name": "smmj_historical_state.zip.part001",
+      "bytes": 1179648,
+      "sha256": "3d9fe2cc8b4136941f05dea0d66f698432685a5dd8af72a4f3d44be00f69ee0b",
+      "git_blob": "0040d42530bdf888ac2645b067db81e60aa01df3"
+    },
+    {
+      "name": "smmj_historical_state.zip.part002",
+      "bytes": 1179648,
+      "sha256": "2b72b8e336c411d55628fce1064adeab7ee4b34bf313533b4adb22b2a29f81c1",
+      "git_blob": "84f010ac879f99aae40bea3e3ef067ed97ee6a1f"
+    },
+    {
+      "name": "smmj_historical_state.zip.part003",
+      "bytes": 1179648,
+      "sha256": "051816999ca32f1bc29b062adb149c6bc5438afe99fb06e7f65493f10ddc989a",
+      "git_blob": "db8d860159014fdc7e3d7cbe18945de54a371bfe"
+    },
+    {
+      "name": "smmj_historical_state.zip.part004",
+      "bytes": 1179648,
+      "sha256": "f31ad100af699eac44d80e72200ffdedc6267979cf741dc35b5b5aaba0843c4f",
+      "git_blob": "0659a1328b46ede7b43aff2dad20a0cae37de351"
+    },
+    {
+      "name": "smmj_historical_state.zip.part005",
+      "bytes": 1179648,
+      "sha256": "6272e10737fb86b7ae3ec9f2ed9d3cd072ad4f005082d6172a3d3d07ee64ca03",
+      "git_blob": "4d2953e18c2d97a0e3352677501e9028aaaffa89"
+    },
+    {
+      "name": "smmj_historical_state.zip.part006",
+      "bytes": 1179648,
+      "sha256": "c20cda36a24f99d7c172d4cc02b8555bca61bea8f348633bdc323ed13573ab21",
+      "git_blob": "aac747fe56139961b12eddb1f9e094a3587967c9"
+    },
+    {
+      "name": "smmj_historical_state.zip.part007",
+      "bytes": 1179648,
+      "sha256": "66eb4edbffcc7f30b0f7b95d4d8ad2ff8a71c592154890b6830c3956ac866e7d",
+      "git_blob": "3439e61d7e5d211c522a3c925d20d52f35ce9b63"
+    },
+    {
+      "name": "smmj_historical_state.zip.part008",
+      "bytes": 401156,
+      "sha256": "52178e9210bde516b6e7e6475511f2c7f6a41751ebf5898c43e70b04878a8e3f",
+      "git_blob": "984f071adc2e45c2815aad7165169dbd92f1a0ed"
+    }
+  ],
+  "source_attribution": "../../versions/v5/archive/ATTRIBUTION.md"
+}
