@@ -1,0 +1,161 @@
+{
+  "page": {
+    "full": {
+      "char_errors": 88,
+      "chars": 875,
+      "word_errors": 45,
+      "words": 159,
+      "CER": 10.057142857142857,
+      "WER": 28.30188679245283
+    },
+    "no_marks": {
+      "char_errors": 51,
+      "chars": 827,
+      "word_errors": 22,
+      "words": 159,
+      "CER": 6.166868198307134,
+      "WER": 13.836477987421384
+    },
+    "letters": {
+      "char_errors": 41,
+      "chars": 793,
+      "word_errors": 14,
+      "words": 157,
+      "CER": 5.170239596469105,
+      "WER": 8.9171974522293
+    }
+  },
+  "ref_lines": 18,
+  "hyp_lines": 18,
+  "lines_full": [
+    {
+      "line": 1,
+      "char_errors": 7,
+      "chars": 51,
+      "word_errors": 3,
+      "words": 7
+    },
+    {
+      "line": 2,
+      "char_errors": 3,
+      "chars": 48,
+      "word_errors": 3,
+      "words": 9
+    },
+    {
+      "line": 3,
+      "char_errors": 9,
+      "chars": 48,
+      "word_errors": 2,
+      "words": 6
+    },
+    {
+      "line": 4,
+      "char_errors": 0,
+      "chars": 43,
+      "word_errors": 0,
+      "words": 6
+    },
+    {
+      "line": 5,
+      "char_errors": 7,
+      "chars": 45,
+      "word_errors": 3,
+      "words": 9
+    },
+    {
+      "line": 6,
+      "char_errors": 3,
+      "chars": 45,
+      "word_errors": 1,
+      "words": 6
+    },
+    {
+      "line": 7,
+      "char_errors": 5,
+      "chars": 56,
+      "word_errors": 4,
+      "words": 11
+    },
+    {
+      "line": 8,
+      "char_errors": 2,
+      "chars": 49,
+      "word_errors": 2,
+      "words": 9
+    },
+    {
+      "line": 9,
+      "char_errors": 1,
+      "chars": 44,
+      "word_errors": 1,
+      "words": 9
+    },
+    {
+      "line": 10,
+      "char_errors": 3,
+      "chars": 49,
+      "word_errors": 2,
+      "words": 8
+    },
+    {
+      "line": 11,
+      "char_errors": 1,
+      "chars": 50,
+      "word_errors": 1,
+      "words": 11
+    },
+    {
+      "line": 12,
+      "char_errors": 9,
+      "chars": 52,
+      "word_errors": 3,
+      "words": 10
+    },
+    {
+      "line": 13,
+      "char_errors": 3,
+      "chars": 46,
+      "word_errors": 3,
+      "words": 8
+    },
+    {
+      "line": 14,
+      "char_errors": 14,
+      "chars": 45,
+      "word_errors": 4,
+      "words": 8
+    },
+    {
+      "line": 15,
+      "char_errors": 4,
+      "chars": 48,
+      "word_errors": 3,
+      "words": 10
+    },
+    {
+      "line": 16,
+      "char_errors": 2,
+      "chars": 48,
+      "word_errors": 2,
+      "words": 10
+    },
+    {
+      "line": 17,
+      "char_errors": 7,
+      "chars": 50,
+      "word_errors": 4,
+      "words": 12
+    },
+    {
+      "line": 18,
+      "char_errors": 8,
+      "chars": 41,
+      "word_errors": 4,
+      "words": 10
+    }
+  ],
+  "primary_mode": "full",
+  "scope": "MainZone only",
+  "hypothesis_commit": "7e29b7584df6e0bf0c31b84813b76572677356dc"
+}

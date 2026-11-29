@@ -26,3 +26,6 @@ Historical scores are on different pages, not an ablation. For causal comparison
 
 ## Persistence
 Commit code, prompts, frozen predictions, metrics and manifests here after each round. The repo is public; do not commit source facsimiles, source XML, or generated image crops until redistribution permission is established. Use locally supplied files verified by the manifest. Do not bundle fonts.
+
+## Primary scoring priority (user requirement)
+Full diplomatic CER and WER including diacritics and punctuation are the primary metrics, not the normalized letters-only scores. Report full scores first; stripped scores are diagnostic only. Each run scores a single new target page, never a concatenation of previous pages.

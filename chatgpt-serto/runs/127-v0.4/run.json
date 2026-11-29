@@ -1,0 +1,15 @@
+{
+  "id": "127-v0.4",
+  "target": "0252_00000267",
+  "references": [
+    "0226_00000241",
+    "0085_00000100",
+    "0256_00000271",
+    "0135_00000150"
+  ],
+  "model": "ChatGPT GPT-6.2",
+  "hypothesis_commit": "7e29b7584df6e0bf0c31b84813b76572677356dc",
+  "primary_mode": "full",
+  "date": "2026-11-29",
+  "scope": "MainZone only"
+}
