@@ -19,7 +19,7 @@
       "words": 485
     },
     "no_marks": {
-      "chars": 2495,
+      "chars": 2494,
       "words": 485
     },
     "letters": {
@@ -189,5 +189,10 @@
       "hybrid": 0
     }
   },
-  "note": "Error arrays are [character errors, word errors]. Oracle minimizes CER and WER independently. Mark matches are equal code points in one minimum-edit alignment, not manually verified glyph positions. No training update yet."
+  "note": "Error arrays are [character errors, word errors]. Oracle minimizes CER and WER independently. Mark matches are equal code points in one minimum-edit alignment, not manually verified glyph positions. No training update yet.",
+  "prediction_blobs_verified": {
+    "hybrid.json": "5c3deb6ae929d080f3ada9a8db05b038a45ccee8",
+    "ctc_full.json": "ec937abaabe83fd8be7cbf32ec77791d6d82cb42",
+    "ctc_base.json": "7983cacde799b63835341019a5e3b8ad0895f8bc"
+  }
 }
