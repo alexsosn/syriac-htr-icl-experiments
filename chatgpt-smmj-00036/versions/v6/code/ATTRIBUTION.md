@@ -1,0 +1,7 @@
+# Source and licensing
+
+Derived from Jerusalem, St Mark's Syrian Orthodox Monastery, MS 36 (HMML SMMJ 00036), images courtesy of the monastery, and reference transcriptions prepared at the Vienna HTR Winter School 2025.
+
+Dataset citation: Ephrem Aboud Ishac, Christine Roughan, Julius Balski, Nima Jamali, Jeanette Kilicci, Chia-Wei Lin, Andrei Macar, Branko Malesevic, Stefan Maric, Daniele Reano, Rita Sawaya, and Jonathan Stutz (2026), *HTR Winter School 2025 - Syriac, MS Jerusalem, Saint Mark's Monastery 36*, version 1, DOI https://doi.org/10.5281/zenodo.18157525. Upstream: https://github.com/HTR-School-Vienna/2025-syriac ; license: https://github.com/HTR-School-Vienna/2025-syriac/blob/main/LICENSE.md (CC BY-SA 4.0). Zenodo metadata lists CC BY 4.0. This archive treats derived images and reference material as CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Do not apply a blanket license to unrelated source code or model weights. Images supplied in this experiment have not been independently byte-matched to the upstream ZIP.
+
+Changes: line cropping, masking, baseline flattening, Unicode semkath canonicalization, automated CTC alignments and colored annotations, patch selection and layout, recognition hypotheses and derived metrics. No original facsimile files, source PAGE XML or font files bundled. Includes seven previously revealed spreads. No unrevealed ground truth.

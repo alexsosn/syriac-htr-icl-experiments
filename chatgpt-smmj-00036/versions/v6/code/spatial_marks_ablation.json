@@ -1,0 +1,834 @@
+{
+  "protocol": "retrospective: A-E classifier, F calibration, G test; frozen v5 alignment model trained A-F; automatic crops and frozen hybrid seeds for F/G; G excluded from classifier, aligner and tuning",
+  "training": {
+    "rows": 663,
+    "anchors": 10688,
+    "positive": 712,
+    "labels": {
+      "": 9976,
+      "̣": 63,
+      ".": 277,
+      "̇": 107,
+      ".܀": 4,
+      "܆": 52,
+      "܏": 5,
+      "̈": 150,
+      "̇܆": 2,
+      "܀": 5,
+      "܇": 15,
+      "̇܇": 1,
+      ":": 11,
+      "݀": 1,
+      "݀.": 1,
+      "܉": 3,
+      "..": 1,
+      "̣̇": 3,
+      "̇.": 5,
+      ".܏": 1,
+      "݁": 2,
+      "̇܀": 1,
+      "݂": 1,
+      "̤": 1
+    },
+    "skipped": [
+      "A1.13",
+      "A1.22",
+      "A2.12",
+      "A3.07",
+      "A4.08",
+      "A4.27",
+      "B1.15",
+      "B2.33",
+      "C1.04",
+      "C1.13",
+      "C1.18",
+      "C1.23",
+      "C1.27",
+      "C1.31",
+      "C1.33",
+      "C2.04",
+      "C2.07",
+      "C2.09",
+      "C2.11",
+      "C2.16",
+      "C2.23",
+      "C2.25",
+      "C2.29",
+      "C3.06",
+      "C3.08",
+      "C3.10",
+      "C3.12",
+      "C3.18",
+      "C3.19",
+      "C3.25",
+      "C4.01",
+      "C4.04",
+      "C4.17",
+      "C4.26",
+      "D1.16",
+      "D1.20",
+      "D1.31",
+      "D2.20",
+      "D2.24",
+      "D2.30",
+      "D3.05",
+      "D3.12",
+      "D3.22",
+      "D3.30",
+      "D3.34",
+      "D4.04",
+      "D4.07",
+      "D4.08",
+      "D4.23",
+      "D4.27",
+      "E2.22"
+    ],
+    "loss": [
+      1.190523983616578,
+      0.8857221513202316,
+      0.831616327950829,
+      0.8023287583338586,
+      0.7611223129849685,
+      0.7486604922696164,
+      0.6996323666290233,
+      0.678054609188908
+    ]
+  },
+  "calibration_baseline": {
+    "full": {
+      "CER": 0.08586589483839846,
+      "WER": 0.297029702970297,
+      "char_errors": 178,
+      "word_errors": 120,
+      "chars": 2073,
+      "words": 404,
+      "exact": 54
+    },
+    "no_marks": {
+      "CER": 0.05517241379310345,
+      "WER": 0.21782178217821782,
+      "char_errors": 112,
+      "word_errors": 88,
+      "chars": 2030,
+      "words": 404,
+      "exact": 72
+    },
+    "letters": {
+      "CER": 0.04034729315628192,
+      "WER": 0.14603960396039603,
+      "char_errors": 79,
+      "word_errors": 59,
+      "chars": 1958,
+      "words": 404,
+      "exact": 92
+    }
+  },
+  "calibration_grid": [
+    {
+      "threshold": 0.5,
+      "margin": 0.2,
+      "metrics": {
+        "full": {
+          "CER": 0.07959479015918958,
+          "WER": 0.32673267326732675,
+          "char_errors": 165,
+          "word_errors": 132,
+          "chars": 2073,
+          "words": 404,
+          "exact": 45
+        },
+        "no_marks": {
+          "CER": 0.061083743842364535,
+          "WER": 0.2524752475247525,
+          "char_errors": 124,
+          "word_errors": 102,
+          "chars": 2030,
+          "words": 404,
+          "exact": 61
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 68
+    },
+    {
+      "threshold": 0.5,
+      "margin": 0.5,
+      "metrics": {
+        "full": {
+          "CER": 0.0742884708152436,
+          "WER": 0.29455445544554454,
+          "char_errors": 154,
+          "word_errors": 119,
+          "chars": 2073,
+          "words": 404,
+          "exact": 53
+        },
+        "no_marks": {
+          "CER": 0.054187192118226604,
+          "WER": 0.21534653465346534,
+          "char_errors": 110,
+          "word_errors": 87,
+          "chars": 2030,
+          "words": 404,
+          "exact": 71
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 40
+    },
+    {
+      "threshold": 0.5,
+      "margin": 0.75,
+      "metrics": {
+        "full": {
+          "CER": 0.08007718282682104,
+          "WER": 0.297029702970297,
+          "char_errors": 166,
+          "word_errors": 120,
+          "chars": 2073,
+          "words": 404,
+          "exact": 53
+        },
+        "no_marks": {
+          "CER": 0.054679802955665026,
+          "WER": 0.21782178217821782,
+          "char_errors": 111,
+          "word_errors": 88,
+          "chars": 2030,
+          "words": 404,
+          "exact": 71
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 20
+    },
+    {
+      "threshold": 0.65,
+      "margin": 0.2,
+      "metrics": {
+        "full": {
+          "CER": 0.07621804148576941,
+          "WER": 0.297029702970297,
+          "char_errors": 158,
+          "word_errors": 120,
+          "chars": 2073,
+          "words": 404,
+          "exact": 53
+        },
+        "no_marks": {
+          "CER": 0.05566502463054187,
+          "WER": 0.22277227722772278,
+          "char_errors": 113,
+          "word_errors": 90,
+          "chars": 2030,
+          "words": 404,
+          "exact": 69
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 40
+    },
+    {
+      "threshold": 0.65,
+      "margin": 0.5,
+      "metrics": {
+        "full": {
+          "CER": 0.07477086348287507,
+          "WER": 0.29207920792079206,
+          "char_errors": 155,
+          "word_errors": 118,
+          "chars": 2073,
+          "words": 404,
+          "exact": 54
+        },
+        "no_marks": {
+          "CER": 0.054187192118226604,
+          "WER": 0.21534653465346534,
+          "char_errors": 110,
+          "word_errors": 87,
+          "chars": 2030,
+          "words": 404,
+          "exact": 71
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 37
+    },
+    {
+      "threshold": 0.65,
+      "margin": 0.75,
+      "metrics": {
+        "full": {
+          "CER": 0.08007718282682104,
+          "WER": 0.297029702970297,
+          "char_errors": 166,
+          "word_errors": 120,
+          "chars": 2073,
+          "words": 404,
+          "exact": 53
+        },
+        "no_marks": {
+          "CER": 0.054679802955665026,
+          "WER": 0.21782178217821782,
+          "char_errors": 111,
+          "word_errors": 88,
+          "chars": 2030,
+          "words": 404,
+          "exact": 71
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 20
+    },
+    {
+      "threshold": 0.8,
+      "margin": 0.2,
+      "metrics": {
+        "full": {
+          "CER": 0.08055957549445249,
+          "WER": 0.2995049504950495,
+          "char_errors": 167,
+          "word_errors": 121,
+          "chars": 2073,
+          "words": 404,
+          "exact": 53
+        },
+        "no_marks": {
+          "CER": 0.054679802955665026,
+          "WER": 0.21782178217821782,
+          "char_errors": 111,
+          "word_errors": 88,
+          "chars": 2030,
+          "words": 404,
+          "exact": 71
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 19
+    },
+    {
+      "threshold": 0.8,
+      "margin": 0.5,
+      "metrics": {
+        "full": {
+          "CER": 0.08055957549445249,
+          "WER": 0.2995049504950495,
+          "char_errors": 167,
+          "word_errors": 121,
+          "chars": 2073,
+          "words": 404,
+          "exact": 53
+        },
+        "no_marks": {
+          "CER": 0.054679802955665026,
+          "WER": 0.21782178217821782,
+          "char_errors": 111,
+          "word_errors": 88,
+          "chars": 2030,
+          "words": 404,
+          "exact": 71
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 19
+    },
+    {
+      "threshold": 0.8,
+      "margin": 0.75,
+      "metrics": {
+        "full": {
+          "CER": 0.08104196816208394,
+          "WER": 0.2995049504950495,
+          "char_errors": 168,
+          "word_errors": 121,
+          "chars": 2073,
+          "words": 404,
+          "exact": 53
+        },
+        "no_marks": {
+          "CER": 0.054679802955665026,
+          "WER": 0.21782178217821782,
+          "char_errors": 111,
+          "word_errors": 88,
+          "chars": 2030,
+          "words": 404,
+          "exact": 71
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 18
+    },
+    {
+      "threshold": 0.9,
+      "margin": 0.2,
+      "metrics": {
+        "full": {
+          "CER": 0.08200675349734685,
+          "WER": 0.29455445544554454,
+          "char_errors": 170,
+          "word_errors": 119,
+          "chars": 2073,
+          "words": 404,
+          "exact": 54
+        },
+        "no_marks": {
+          "CER": 0.053694581280788176,
+          "WER": 0.21287128712871287,
+          "char_errors": 109,
+          "word_errors": 86,
+          "chars": 2030,
+          "words": 404,
+          "exact": 72
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 8
+    },
+    {
+      "threshold": 0.9,
+      "margin": 0.5,
+      "metrics": {
+        "full": {
+          "CER": 0.08200675349734685,
+          "WER": 0.29455445544554454,
+          "char_errors": 170,
+          "word_errors": 119,
+          "chars": 2073,
+          "words": 404,
+          "exact": 54
+        },
+        "no_marks": {
+          "CER": 0.053694581280788176,
+          "WER": 0.21287128712871287,
+          "char_errors": 109,
+          "word_errors": 86,
+          "chars": 2030,
+          "words": 404,
+          "exact": 72
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 8
+    },
+    {
+      "threshold": 0.9,
+      "margin": 0.75,
+      "metrics": {
+        "full": {
+          "CER": 0.08200675349734685,
+          "WER": 0.29455445544554454,
+          "char_errors": 170,
+          "word_errors": 119,
+          "chars": 2073,
+          "words": 404,
+          "exact": 54
+        },
+        "no_marks": {
+          "CER": 0.053694581280788176,
+          "WER": 0.21287128712871287,
+          "char_errors": 109,
+          "word_errors": 86,
+          "chars": 2030,
+          "words": 404,
+          "exact": 72
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 8
+    },
+    {
+      "threshold": 0.95,
+      "margin": 0.2,
+      "metrics": {
+        "full": {
+          "CER": 0.08393632416787265,
+          "WER": 0.29455445544554454,
+          "char_errors": 174,
+          "word_errors": 119,
+          "chars": 2073,
+          "words": 404,
+          "exact": 54
+        },
+        "no_marks": {
+          "CER": 0.054187192118226604,
+          "WER": 0.21287128712871287,
+          "char_errors": 110,
+          "word_errors": 86,
+          "chars": 2030,
+          "words": 404,
+          "exact": 72
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 4
+    },
+    {
+      "threshold": 0.95,
+      "margin": 0.5,
+      "metrics": {
+        "full": {
+          "CER": 0.08393632416787265,
+          "WER": 0.29455445544554454,
+          "char_errors": 174,
+          "word_errors": 119,
+          "chars": 2073,
+          "words": 404,
+          "exact": 54
+        },
+        "no_marks": {
+          "CER": 0.054187192118226604,
+          "WER": 0.21287128712871287,
+          "char_errors": 110,
+          "word_errors": 86,
+          "chars": 2030,
+          "words": 404,
+          "exact": 72
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 4
+    },
+    {
+      "threshold": 0.95,
+      "margin": 0.75,
+      "metrics": {
+        "full": {
+          "CER": 0.08393632416787265,
+          "WER": 0.29455445544554454,
+          "char_errors": 174,
+          "word_errors": 119,
+          "chars": 2073,
+          "words": 404,
+          "exact": 54
+        },
+        "no_marks": {
+          "CER": 0.054187192118226604,
+          "WER": 0.21287128712871287,
+          "char_errors": 110,
+          "word_errors": 86,
+          "chars": 2030,
+          "words": 404,
+          "exact": 72
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 4
+    },
+    {
+      "threshold": 1.01,
+      "margin": 0.2,
+      "metrics": {
+        "full": {
+          "CER": 0.08586589483839846,
+          "WER": 0.297029702970297,
+          "char_errors": 178,
+          "word_errors": 120,
+          "chars": 2073,
+          "words": 404,
+          "exact": 54
+        },
+        "no_marks": {
+          "CER": 0.05517241379310345,
+          "WER": 0.21782178217821782,
+          "char_errors": 112,
+          "word_errors": 88,
+          "chars": 2030,
+          "words": 404,
+          "exact": 72
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 0
+    },
+    {
+      "threshold": 1.01,
+      "margin": 0.5,
+      "metrics": {
+        "full": {
+          "CER": 0.08586589483839846,
+          "WER": 0.297029702970297,
+          "char_errors": 178,
+          "word_errors": 120,
+          "chars": 2073,
+          "words": 404,
+          "exact": 54
+        },
+        "no_marks": {
+          "CER": 0.05517241379310345,
+          "WER": 0.21782178217821782,
+          "char_errors": 112,
+          "word_errors": 88,
+          "chars": 2030,
+          "words": 404,
+          "exact": 72
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 0
+    },
+    {
+      "threshold": 1.01,
+      "margin": 0.75,
+      "metrics": {
+        "full": {
+          "CER": 0.08586589483839846,
+          "WER": 0.297029702970297,
+          "char_errors": 178,
+          "word_errors": 120,
+          "chars": 2073,
+          "words": 404,
+          "exact": 54
+        },
+        "no_marks": {
+          "CER": 0.05517241379310345,
+          "WER": 0.21782178217821782,
+          "char_errors": 112,
+          "word_errors": 88,
+          "chars": 2030,
+          "words": 404,
+          "exact": 72
+        },
+        "letters": {
+          "CER": 0.04034729315628192,
+          "WER": 0.14603960396039603,
+          "char_errors": 79,
+          "word_errors": 59,
+          "chars": 1958,
+          "words": 404,
+          "exact": 92
+        }
+      },
+      "changes": 0
+    }
+  ],
+  "selected": {
+    "threshold": 0.5,
+    "margin": 0.5,
+    "metrics": {
+      "full": {
+        "CER": 0.0742884708152436,
+        "WER": 0.29455445544554454,
+        "char_errors": 154,
+        "word_errors": 119,
+        "chars": 2073,
+        "words": 404,
+        "exact": 53
+      },
+      "no_marks": {
+        "CER": 0.054187192118226604,
+        "WER": 0.21534653465346534,
+        "char_errors": 110,
+        "word_errors": 87,
+        "chars": 2030,
+        "words": 404,
+        "exact": 71
+      },
+      "letters": {
+        "CER": 0.04034729315628192,
+        "WER": 0.14603960396039603,
+        "char_errors": 79,
+        "word_errors": 59,
+        "chars": 1958,
+        "words": 404,
+        "exact": 92
+      }
+    },
+    "changes": 40
+  },
+  "test_baseline": {
+    "full": {
+      "CER": 0.07801706623323852,
+      "WER": 0.3134020618556701,
+      "char_errors": 192,
+      "word_errors": 152,
+      "chars": 2461,
+      "words": 485,
+      "exact": 47
+    },
+    "no_marks": {
+      "CER": 0.04231908590774439,
+      "WER": 0.16288659793814433,
+      "char_errors": 100,
+      "word_errors": 79,
+      "chars": 2363,
+      "words": 485,
+      "exact": 74
+    },
+    "letters": {
+      "CER": 0.024336283185840708,
+      "WER": 0.07676348547717843,
+      "char_errors": 55,
+      "word_errors": 37,
+      "chars": 2260,
+      "words": 482,
+      "exact": 107
+    }
+  },
+  "test": {
+    "full": {
+      "CER": 0.08167411621292157,
+      "WER": 0.3319587628865979,
+      "char_errors": 201,
+      "word_errors": 161,
+      "chars": 2461,
+      "words": 485,
+      "exact": 44
+    },
+    "no_marks": {
+      "CER": 0.045704612780363946,
+      "WER": 0.17938144329896907,
+      "char_errors": 108,
+      "word_errors": 87,
+      "chars": 2363,
+      "words": 485,
+      "exact": 69
+    },
+    "letters": {
+      "CER": 0.024336283185840708,
+      "WER": 0.07676348547717843,
+      "char_errors": 55,
+      "word_errors": 37,
+      "chars": 2260,
+      "words": 482,
+      "exact": 107
+    }
+  },
+  "test_changes": 13,
+  "test_skipped": 5
+}
