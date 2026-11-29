@@ -1,0 +1,206 @@
+{
+  "spread": "0268_SMMJ_00036__273",
+  "reference_sha256": "05d7dad688b9a5bddaf562398761b4b11bb6b03c73dea526cdc9af6fad450cfb",
+  "freeze_verified": true,
+  "files_verified": 15,
+  "lines": 132,
+  "columns": [
+    33,
+    33,
+    33,
+    33
+  ],
+  "excluded_margin_lines": 0,
+  "excluded_empty_non_main_regions": 5,
+  "primary": "full",
+  "normalization": "NFC, whitespace collapse, U+0724 -> U+0723",
+  "page_denominators": {
+    "full": {
+      "chars": 2433,
+      "words": 427
+    },
+    "no_marks": {
+      "chars": 2283,
+      "words": 427
+    },
+    "letters": {
+      "chars": 2206,
+      "words": 426
+    }
+  },
+  "page_errors": {
+    "ctc_base": {
+      "full": [
+        567,
+        317
+      ],
+      "no_marks": [
+        429,
+        264
+      ],
+      "letters": [
+        353,
+        233
+      ]
+    },
+    "ctc_full": {
+      "full": [
+        552,
+        314
+      ],
+      "no_marks": [
+        400,
+        258
+      ],
+      "letters": [
+        346,
+        230
+      ]
+    },
+    "hybrid": {
+      "full": [
+        307,
+        195
+      ],
+      "no_marks": [
+        155,
+        97
+      ],
+      "letters": [
+        110,
+        53
+      ]
+    },
+    "hybrid_spatial": {
+      "full": [
+        306,
+        195
+      ],
+      "no_marks": [
+        155,
+        97
+      ],
+      "letters": [
+        110,
+        53
+      ]
+    }
+  },
+  "line_full": {
+    "denominators": {
+      "chars": 2302,
+      "words": 427
+    },
+    "ctc_base": {
+      "greedy": [
+        567,
+        320
+      ],
+      "beam_top1": [
+        562,
+        324
+      ],
+      "oracle5": [
+        481,
+        287
+      ],
+      "exact_lines": 3
+    },
+    "ctc_full": {
+      "greedy": [
+        552,
+        320
+      ],
+      "beam_top1": [
+        552,
+        321
+      ],
+      "oracle5": [
+        475,
+        283
+      ],
+      "exact_lines": 4
+    },
+    "hybrid": {
+      "errors": [
+        324,
+        196
+      ],
+      "exact_lines": 22
+    },
+    "hybrid_spatial": {
+      "errors": [
+        323,
+        196
+      ],
+      "exact_lines": 22
+    }
+  },
+  "spatial_review": {
+    "proposals": 38,
+    "accepted": 4,
+    "changed_lines": 3,
+    "better": 1,
+    "same": 2,
+    "worse": 0,
+    "net_character_errors_removed": 1,
+    "word_errors_removed": 0
+  },
+  "visual_review": {
+    "changed_vs_beam1_lower_likelihood": 123,
+    "better": 102,
+    "worse": 11,
+    "same": 10,
+    "net_character_errors_removed": 228
+  },
+  "uncertain": {
+    "lines": 32,
+    "hybrid_errors": 141,
+    "reference_chars": 586
+  },
+  "mark_counts": {
+    "ref": 226,
+    "U+073C": {
+      "reference": 37,
+      "training": 0,
+      "in_v6_alphabet": false,
+      "hybrid_matched": 0
+    },
+    "U+073F": {
+      "reference": 38,
+      "training": 1,
+      "in_v6_alphabet": true,
+      "hybrid_matched": 0
+    },
+    "U+0701": {
+      "reference": 2,
+      "training": 0,
+      "in_v6_alphabet": false,
+      "hybrid_matched": 0
+    },
+    "U+0308": {
+      "reference": 58,
+      "full_matched": 3,
+      "hybrid_matched": 27,
+      "spatial_matched": 28
+    },
+    "U+0323": {
+      "reference": 14,
+      "hybrid_matched": 0
+    },
+    "U+0706": {
+      "reference": 21,
+      "hybrid_matched": 0
+    },
+    "U+0707": {
+      "reference": 12,
+      "hybrid_matched": 3
+    },
+    "U+002E": {
+      "reference": 40,
+      "hybrid_matched": 32,
+      "spatial_matched": 32
+    }
+  },
+  "note": "Error arrays are [character errors, word errors]. Oracle minimizes CER and WER independently. Mark matches are equal code points in a minimum-edit alignment. No training update yet. New Unicode conventions may explain part of cross-spread variation; no additional normalization applied."
+}
