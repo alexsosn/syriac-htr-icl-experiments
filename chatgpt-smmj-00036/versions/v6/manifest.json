@@ -1,0 +1,225 @@
+{
+  "version": "v6",
+  "training_spreads": "ABCDEFG",
+  "training_lines": 927,
+  "selected_epoch": 11,
+  "full_vocab": 40,
+  "primary": "full diplomatic CER/WER",
+  "fit": {
+    "full": {
+      "chars": 16406,
+      "errors": 915,
+      "words": 3205,
+      "word_errors": 827,
+      "exact_lines": 388
+    },
+    "no_marks": {
+      "chars": 15890,
+      "errors": 521,
+      "words": 3205,
+      "word_errors": 511
+    },
+    "letters": {
+      "chars": 15209,
+      "errors": 321,
+      "words": 3151,
+      "word_errors": 339
+    }
+  },
+  "code": [
+    {
+      "name": "full_v6.pt",
+      "bytes": 673143,
+      "sha256": "c00a759bffae81ffce6c1242b912aa3b400e0263393a89591d82482f5e810d72",
+      "git_sha": "4c08c014ac189b9f31de1546399f79c78287999b"
+    },
+    {
+      "name": "base_v6.pt",
+      "bytes": 656509,
+      "sha256": "5f33a3c88610689453a65e1a933e3498613c764e8e20b06fb7b2142bd1152cb9",
+      "git_sha": "44de0d3bd7b30fcb4aca4723e48696c586f24bd4"
+    },
+    {
+      "name": "spatial_marks_v6.pt",
+      "bytes": 501585,
+      "sha256": "0a830c861791ddc517c080cd64c8f6f7b1a8ecebb35678a7e8b5683ae7006ba6",
+      "git_sha": "efade35ff91f0cb08e70d1fa73474a3f7ac65b85"
+    },
+    {
+      "name": "spatial_marks_abcde.pt",
+      "bytes": 499935,
+      "sha256": "a3aa7d38ab4052ccec52ff3cd93f2c2fef9b9325b03d424c279852da3df6407a",
+      "git_sha": "2fdfc3e1aa60299e285a8ca69237fe7272cff172"
+    },
+    {
+      "name": "train_v6.py",
+      "bytes": 4341,
+      "sha256": "8ef06719e7ed7708fb6a84c96f213c4e41febdf05a5468a328579fdae2c6bd8c",
+      "git_sha": "c9035f3c1925a03519e47639c93508360e1619b6"
+    },
+    {
+      "name": "train_v6_initial.py",
+      "bytes": 4173,
+      "sha256": "b56ff09afd9d5148b577552827de0036d05184de111e2d3a7f9726379097e3ae",
+      "git_sha": "8a536fc20fa4d8c9e6f87d0c04e06e49ac2372af"
+    },
+    {
+      "name": "spatial_marks.py",
+      "bytes": 10693,
+      "sha256": "b027adcef622fd7ccb1ec5dd3f4b53df8f0ec6d0830b8648857d104d54bb5a27",
+      "git_sha": "99ae6439cd5630ed34e1190355ad9ba23fde6960"
+    },
+    {
+      "name": "contrastive_atlas.py",
+      "bytes": 3719,
+      "sha256": "3dd3d3bad06fb209d06e856edfc0bb9351dd2c3965abd5c601483680f220707f",
+      "git_sha": "90cde43b39f42379a4ae4f222b49e9886a492d16"
+    },
+    {
+      "name": "build.py",
+      "bytes": 4601,
+      "sha256": "18bfaed84ebee586c7aa886c6e128c22a13b973a6bd1f11f9f24e34c89798e66",
+      "git_sha": "33a1375db63ae082f2ef098bdfa2308fb3ca709e"
+    },
+    {
+      "name": "infer.py",
+      "bytes": 3555,
+      "sha256": "cfc8a185738808755ac0700c02b711d6ce8b3f355d16241bb81f48b9eb821b95",
+      "git_sha": "71f7e2ae920d79df7b2589d8fd786c98d2863e17"
+    },
+    {
+      "name": "normalize.py",
+      "bytes": 687,
+      "sha256": "672724b1ffc6e52b07665b7108565722003416ee72977f703f04411c6b396215",
+      "git_sha": "12411baadc163091800782390fe8cec8cfb12697"
+    },
+    {
+      "name": "atlas.py",
+      "bytes": 5231,
+      "sha256": "5fba5cc00789b90d20329bf48d0d7cea717d653bd734ace0883ebbeba8cc6942",
+      "git_sha": "edd48624712e98df78066ec6f827425d6efd613c"
+    },
+    {
+      "name": "marks.py",
+      "bytes": 1894,
+      "sha256": "80e06404d022c4021c5992b955b396a8545a5293e8badeefda65b6b6e87272bf",
+      "git_sha": "6e0dd2f834cc78a67c1f22ef003335c3fa2014e4"
+    },
+    {
+      "name": "localize_marks.py",
+      "bytes": 4134,
+      "sha256": "b7a4722dfa5636c7b6999399ab26aa275fea6c58d742f8ea87bf9aae5651a2d3",
+      "git_sha": "8129c5f6cd2006b6d8253cee8233358a3324accb"
+    },
+    {
+      "name": "verify.py",
+      "bytes": 1809,
+      "sha256": "6044bc3020857a1c0bec13932048201352c56ab246e6caa1ee1c04a869bff1da",
+      "git_sha": "5811787f8530436f43504dc866f82447d600ef55"
+    },
+    {
+      "name": "segment.py",
+      "bytes": 3654,
+      "sha256": "fca11fef34c5aa415b13bb7efdc020c9d3b4c97f4e949181731c3e8b33f09ba9",
+      "git_sha": "266b95343c6c7eda51599a76eb62a8e3c4834d5f"
+    },
+    {
+      "name": "mark_refine.py",
+      "bytes": 3360,
+      "sha256": "2cf3dd67585fb11512c6ea3504222c223930cdc8f80fc279f5641d3d1c16deb0",
+      "git_sha": "5481507321acb777e8cf9c7a1fb3d1b84a8754c4"
+    },
+    {
+      "name": "batch_review.py",
+      "bytes": 1315,
+      "sha256": "1b8e85af4a7da78a025d898494b5f7dc5bdf11b4794036c5fbf842ef80d32649",
+      "git_sha": "40f963bcc15c5fa65ddea573b48d24b952ad5d4a"
+    },
+    {
+      "name": "README.md",
+      "bytes": 4402,
+      "sha256": "117fb0a335e4fb4b3084d8de56f138681bfa4546d06f8e9e6b1dcd98ba4f4d97",
+      "git_sha": "dfcfa8d37ce9a890a5492ea8a8b59543d7322c00"
+    },
+    {
+      "name": "ATTRIBUTION.md",
+      "bytes": 1407,
+      "sha256": "414fbff033342280c5b273cfdbb99e600054cb4c8ed498cd5abe28eec2a93cb8",
+      "git_sha": "b58d96c3b1b04ddaee2da9dfa668535e560797fe"
+    },
+    {
+      "name": "full_v6_report.json",
+      "bytes": 9213,
+      "sha256": "9b30b44a5aec2ddfe9cb78ac5f8b7bc887a74d4cbf6bcb310f0a26b513ede90a",
+      "git_sha": "336fd0324f00ff1cd69fcd76b278d229dadf2bbe"
+    },
+    {
+      "name": "first_v6_report.json",
+      "bytes": 3078,
+      "sha256": "1742d40201a9b37d1e157bb9e4e39795f5e4a96af2eac641eb2c5d8cdcc30d72",
+      "git_sha": "2330cc7e6878034efcb25e303919acbeb09586c6"
+    },
+    {
+      "name": "initial_fit_v6.json",
+      "bytes": 584,
+      "sha256": "c2710b3a9d4fa18a8c8297217205c7ebed2c0c07a85d8d6a7adca6d67222a776",
+      "git_sha": "72941af7571bfb7a2cb803c5d3e03636bd63ab4c"
+    },
+    {
+      "name": "spatial_marks_ablation.json",
+      "bytes": 19132,
+      "sha256": "909f71a2009294f28924bb762694228117fb0725562f716bf2dca28896d19346",
+      "git_sha": "934e8ac7210697cd7ff2d6af39771b727c23814d"
+    },
+    {
+      "name": "spatial_marks_v6_fit.json",
+      "bytes": 1439,
+      "sha256": "6f02a9b391d0e1e134fa2b677ae7acde1e91f72cc1eb63d9f359ba0bc847418b",
+      "git_sha": "1a79e937276afbec1a6499325f10d397e145d766"
+    },
+    {
+      "name": "spatial_marks_G_predictions.json",
+      "bytes": 23061,
+      "sha256": "9c580bdd2da3c6047729e53f788ada1e3a5fd20f20b800663232cf64953ae544",
+      "git_sha": "e39431fba424a721112a90a08236ea2e8cd655d8"
+    },
+    {
+      "name": "sources.json",
+      "bytes": 2284,
+      "sha256": "212d5e3aef2f92bf7dd39c9ac430152af083caa0a5c2de6f9620932339d6b247",
+      "git_sha": "b298038f0c4f1115f4fb2eaff6323e424115fe18"
+    },
+    {
+      "name": "contrastive_marks.json",
+      "bytes": 17541,
+      "sha256": "459bd64e565b2aa90ede68ebccbd49bc7c11512f205786e38adec10532fef931",
+      "git_sha": "a47dd65d6cb4849c961f29a12d3517b0aa75cd4b"
+    },
+    {
+      "name": "smoke_advisory.json",
+      "bytes": 23396,
+      "sha256": "8400916dd6c3db16ca867d5106f68a2fbbed6daba693bbfaec41966010908f30",
+      "git_sha": "080d970ebcbb3a08e24ad2473d7156d8966ce4db"
+    }
+  ],
+  "archive": {
+    "filename": "syriac_v6_delta.zip",
+    "bytes": 18957206,
+    "sha256": "5f9a9eb80175c683606b9a61bb5cd54845d08a81d91dabdcf45217b817543bc6",
+    "parts": 19,
+    "parent": "versions/v5/archive"
+  },
+  "spatial_classifier": {
+    "anchors": 15022,
+    "positive": 1019,
+    "skipped_lines": 54,
+    "automatic": false
+  },
+  "atlas": {
+    "glyph_examples": 462,
+    "mark_candidates": 1144,
+    "mark_types": 17,
+    "contrastive_examples": 65
+  },
+  "blind_test": null
+}

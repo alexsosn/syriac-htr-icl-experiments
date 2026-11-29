@@ -1,27 +1,18 @@
 # ChatGPT — SMMJ 00036 HTR experiments
 
-Dedicated workspace for iterative Syriac HTR on manuscript SMMJ 00036. Current model: v5. Current correction method: v4.1 advisory CTC mark rescoring with visual LLM revision.
+Current production model: **v6**, 927 revealed MainZone lines from seven spreads A–G. Read [AGENTS.md](AGENTS.md) before the next experiment.
 
-Read [AGENTS.md](AGENTS.md) before the next experiment.
-
-## Current state
-- Six revealed spreads, 795 main-zone lines (A–F); production v5 trained on all six.
-- Latest blind test F: full hybrid CER 8.08%, WER 29.70% (page-level). Stripped metrics are diagnostics only.
-- v5 training fit: full CER 5.59%, WER 26.73%; not blind. No seventh-spread blind test yet.
-- Canonicalize U+0724 to U+0723 in all modes; preserve original XML.
-- Do not use any unrevealed ground truth or external biblical editions before freezing predictions.
+- Primary metrics: full diplomatic CER/WER with NFC, whitespace collapse and U+0724 → U+0723. Stripped metrics are sanity checks only.
+- Latest blind test G: full hybrid page CER 7.37%, WER 31.34%. Line CER 7.80%, WER 31.34%. [Frozen hypotheses and results](experiments/0105/).
+- v6 CTC selected on training fit: full line CER 5.58%, WER 25.80%; not blind. No eighth-spread blind test yet.
+- New spatial mark classifier: retrospective calibration on F improved full line CER 8.59% → 7.43%, but held G worsened 7.80% → 8.17%. **Advisory only**. Never automatically replace signs or apply grammar-based correction. Keep initial and visually reviewed hybrids separately frozen.
+- 462 selected glyph windows; 17 mark classes, 1,144 candidate mark windows, 65 contrastive examples, 38 red-ink candidates.
 
 ## Recovery
-- [Exact v5 source, reports and binary weights](versions/v5/code/).
-- [Complete archive](versions/v5/archive/), 13 verified binary parts; includes visual atlas, line crops, alignment metadata, 795 training references, v4 initializer and v5 weights.
-- Restore from this workspace root: `python versions/v5/archive/restore.py`, then unpack the verified ZIP. No retraining required.
-- [Manifest](versions/v5/manifest.json), [source attribution and license](versions/v5/archive/ATTRIBUTION.md), [sixth blind evaluation](experiments/0219/evaluation-summary.json).
-- [Historical checkpoint archive](artifacts/historical/): 9 verified binary parts, 13 previous checkpoint files, exact versioned code, atlas indices, and frozen experiment evidence. Restore via `python artifacts/historical/restore.py`. Historical raster sheets and duplicate crops are omitted; latest v5 visual atlas is complete.
+- [Exact v6 source, reports and four binary checkpoints](versions/v6/code/).
+- [v6 delta archive](versions/v6/archive/) contains all changed files, updated complete atlas and new training lines, and the frozen seventh experiment with evaluation. 19 binary parts verified against local Git object hashes. Reconstruct the full v6 folder using the verified v5 ZIP and v6 delta.
+- From the workspace root: `python versions/v5/archive/restore.py` (unless the original verified v5 ZIP is already present), then `python versions/v6/archive/restore.py --parent syriac_atlas_v5.zip --out syriac_atlas_v6`. The latter verifies every restored file SHA-256. No retraining required.
+- [v6 manifest](versions/v6/manifest.json), [method and usage](versions/v6/code/README.md), [source attribution and licensing](versions/v6/code/ATTRIBUTION.md).
+- Prior version archives remain intact: [v5](versions/v5/archive/), [historical v1–v4.1](artifacts/historical/). Use versioned code rather than old src copies.
 
-## Layout
-- `versions/`: immutable per-version models, code, documentation and recoverable archives.
-- `experiments/`: frozen predictions and evaluations.
-- `src/`: earlier reusable scripts; prefer the exact versioned code for reproducibility.
-- `artifacts/`: historical package manifests.
-
-Public repository: only distribute source images, PAGE XML and derived crops when the applicable rights are established; use source attribution and license terms. Never bundle fonts. No unrevealed test reference files.
+Public repository: only distribute source images, PAGE XML and derived crops when applicable rights are established; use source attribution and licensing terms. Never bundle fonts. No unrevealed ground truth or external biblical editions before freezing predictions. Current derivatives use the source CC BY-SA 4.0 terms with attribution; original local facsimiles were not independently byte-matched to upstream.
