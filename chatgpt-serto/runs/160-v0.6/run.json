@@ -1,0 +1,29 @@
+{
+  "id": "160-v0.6",
+  "target": "0318_00000333",
+  "target_sha256": "7e424f14ce0610a37e7e6f7e8e0a09678d9f250266c4328f1dc2051059465b71",
+  "hypothesis_sha256": "c755da212dd347c84489095bc7c056083f94774f86181ddcadc07b4bd5d52908",
+  "base_sha256": "7d0d5aaf675fbd81a4ddeeaa1703ab6b660841c55af2ed816f02862c37e6ef4b",
+  "atlas": "v0.6",
+  "atlas_sha256": "25073220370e8afd793ea1ce643664570fc57972e94ddf3a0eb1f7bf56453dbf",
+  "references": [
+    "0226_00000241",
+    "0085_00000100",
+    "0256_00000271",
+    "0135_00000150",
+    "0252_00000267",
+    "0159_00000174"
+  ],
+  "model": "GPT-6.2",
+  "primary_mode": "full",
+  "status": "frozen before reference reveal",
+  "lines": 17,
+  "mark_candidates": 723,
+  "transcribed_marks_and_punctuation": 32,
+  "genre": "probable colophon",
+  "limitations": [
+    "Low confidence especially lines 3–4 and 9–17; lexical conjectures.",
+    "Red frame interferes with color proposal detector; no validated per-letter component assignments.",
+    "Base saved locally before punctuation pass; independent anchors and component review ledger not completed. No external text sources."
+  ]
+}
