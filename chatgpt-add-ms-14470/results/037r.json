@@ -1,0 +1,1254 @@
+{
+  "summary": {
+    "id": 1,
+    "folio": "037r",
+    "modes": {
+      "full": {
+        "all": {
+          "lines": 86,
+          "characters": 1505,
+          "char_errors": 105,
+          "cer": 0.06976744186046512,
+          "words": 284,
+          "word_errors": 63,
+          "wer": 0.22183098591549297,
+          "exact_lines": 43
+        },
+        "right": {
+          "lines": 43,
+          "characters": 730,
+          "char_errors": 49,
+          "cer": 0.06712328767123288,
+          "words": 133,
+          "word_errors": 26,
+          "wer": 0.19548872180451127,
+          "exact_lines": 24
+        },
+        "left": {
+          "lines": 43,
+          "characters": 775,
+          "char_errors": 56,
+          "cer": 0.07225806451612904,
+          "words": 151,
+          "word_errors": 37,
+          "wer": 0.24503311258278146,
+          "exact_lines": 19
+        },
+        "without_unclear": {
+          "lines": 85,
+          "characters": 1490,
+          "char_errors": 103,
+          "cer": 0.0691275167785235,
+          "words": 281,
+          "word_errors": 61,
+          "wer": 0.21708185053380782,
+          "exact_lines": 43
+        }
+      },
+      "no_marks": {
+        "all": {
+          "lines": 86,
+          "characters": 1454,
+          "char_errors": 62,
+          "cer": 0.04264099037138927,
+          "words": 284,
+          "word_errors": 33,
+          "wer": 0.11619718309859155,
+          "exact_lines": 58
+        },
+        "right": {
+          "lines": 43,
+          "characters": 707,
+          "char_errors": 31,
+          "cer": 0.04384724186704385,
+          "words": 133,
+          "word_errors": 15,
+          "wer": 0.11278195488721804,
+          "exact_lines": 30
+        },
+        "left": {
+          "lines": 43,
+          "characters": 747,
+          "char_errors": 31,
+          "cer": 0.041499330655957165,
+          "words": 151,
+          "word_errors": 18,
+          "wer": 0.11920529801324503,
+          "exact_lines": 28
+        },
+        "without_unclear": {
+          "lines": 85,
+          "characters": 1439,
+          "char_errors": 60,
+          "cer": 0.04169562195969423,
+          "words": 281,
+          "word_errors": 31,
+          "wer": 0.1103202846975089,
+          "exact_lines": 58
+        }
+      },
+      "plain": {
+        "all": {
+          "lines": 86,
+          "characters": 1389,
+          "char_errors": 42,
+          "cer": 0.03023758099352052,
+          "words": 280,
+          "word_errors": 20,
+          "wer": 0.07142857142857142,
+          "exact_lines": 69
+        },
+        "right": {
+          "lines": 43,
+          "characters": 675,
+          "char_errors": 23,
+          "cer": 0.034074074074074076,
+          "words": 132,
+          "word_errors": 11,
+          "wer": 0.08333333333333333,
+          "exact_lines": 34
+        },
+        "left": {
+          "lines": 43,
+          "characters": 714,
+          "char_errors": 19,
+          "cer": 0.02661064425770308,
+          "words": 148,
+          "word_errors": 9,
+          "wer": 0.060810810810810814,
+          "exact_lines": 35
+        },
+        "without_unclear": {
+          "lines": 85,
+          "characters": 1374,
+          "char_errors": 40,
+          "cer": 0.02911208151382824,
+          "words": 277,
+          "word_errors": 18,
+          "wer": 0.06498194945848375,
+          "exact_lines": 69
+        }
+      }
+    }
+  },
+  "lines": [
+    {
+      "text": "ܝܫܘܥ ܕܝܢ ܐܡ̣ܪ ܠܗ.",
+      "id": "tr_2_tl_1",
+      "unclear": false,
+      "column": "R",
+      "line": 1,
+      "hyp": "ܝܫܘܥ ܕܝܢ ܐܡ̇ܪ ܠܗ.",
+      "errors": {
+        "full": 1,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܚܙܐ ܐܢܬ: ܗ̇ܠܝܢ ܒܢ̈ܝܢܐ",
+      "id": "tr_2_tl_2",
+      "unclear": false,
+      "column": "R",
+      "line": 2,
+      "hyp": "ܚܙ̇ܐ ܐܢܬ ܗܠܝܢ ܒܢ̈ܝܢܐ",
+      "errors": {
+        "full": 3,
+        "no_marks": 1,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܪܘܪ̈ܒܐ܆ ܠܐ ܡܫܬܒܩܐ",
+      "id": "tr_2_tl_3",
+      "unclear": false,
+      "column": "R",
+      "line": 3,
+      "hyp": "ܕܪܘܪ̈ܒܐ. ܠܐ ܡܫܬܒܩܐ",
+      "errors": {
+        "full": 2,
+        "no_marks": 2,
+        "plain": 1
+      }
+    },
+    {
+      "text": "ܗܪܟܐ ܟܐܦ ܥܠ ܟܐܦ",
+      "id": "tr_2_tl_4",
+      "unclear": false,
+      "column": "R",
+      "line": 4,
+      "hyp": "ܗܪܟܐ ܟܐܦ ܥܠ ܟܐܦ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܕܠܐ ܡܣܬܬܪܐ ܀",
+      "id": "tr_2_tl_5",
+      "unclear": false,
+      "column": "R",
+      "line": 5,
+      "hyp": "ܕܠܐ ܡܬܬܪܥܐ. ܀",
+      "errors": {
+        "full": 3,
+        "no_marks": 3,
+        "plain": 2
+      }
+    },
+    {
+      "text": "ܘܟܕ ܝܬ̣ܒ ܝܫܘܥ ܒܛܘܪܐ",
+      "id": "tr_2_tl_6",
+      "unclear": false,
+      "column": "R",
+      "line": 6,
+      "hyp": "ܘܟܕ ܝܬܒ ܝܫܘܥ ܒܛܘܪܐ",
+      "errors": {
+        "full": 1,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܕܙܝ̈ܬܐ ܠܘܩܒܠ ܗܝܟܠܐ.",
+      "id": "tr_2_tl_7",
+      "unclear": false,
+      "column": "R",
+      "line": 7,
+      "hyp": "ܕܙܝ̈ܬܐ ܠܘܩܒܠ ܗܝܟܠܐ.",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܫܐܠܘܗܝ ܟܐܦܐ",
+      "id": "merged_5cdb6be26fab4376",
+      "unclear": false,
+      "column": "R",
+      "line": 8,
+      "hyp": "ܫܐܠܘܗܝ ܟܐܦܐ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܘܝܥܩܘܒ ܘܝܘܚܢܢ",
+      "id": "merged_695c3f2871aead1b",
+      "unclear": false,
+      "column": "R",
+      "line": 9,
+      "hyp": "ܘܝܥܩܘܒ ܘܝܘܚܢܢ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܘܐܢܕܪܐܘܣ ܒܠܚܘܕܝܗܘܢ.",
+      "id": "tr_2_tl_12",
+      "unclear": false,
+      "column": "R",
+      "line": 10,
+      "hyp": "ܘܐܢܕܪܐܘܣ ܒܠܚܘܕܝܗܘܢ.",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܐܡܪ ܠܢ ܐܡܬܝ ܗܠܝܢ",
+      "id": "tr_2_tl_13",
+      "unclear": false,
+      "column": "R",
+      "line": 11,
+      "hyp": "ܐܡ̇ܪ ܠܢ ܐܡܬܝ ܗܠܝܢ",
+      "errors": {
+        "full": 1,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܢܗܘܝܢ. ܘܡܢܐ ܐܬܐ",
+      "id": "tr_2_tl_14",
+      "unclear": false,
+      "column": "R",
+      "line": 12,
+      "hyp": "ܢܗܘܝܢ. ܘܡܢܐ ܐܬܐ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܡܐ ܕܩܪܝܒܢ ܗ̇ܠܝܢ ܟܠܗܝܢ",
+      "id": "tr_2_tl_15",
+      "unclear": false,
+      "column": "R",
+      "line": 13,
+      "hyp": "ܡܐ ܕܡܛܝܢ ܗܠܝܢ ܟܠܗܝܢ",
+      "errors": {
+        "full": 4,
+        "no_marks": 3,
+        "plain": 3
+      }
+    },
+    {
+      "text": "ܠܡܫܬܠܡܘ. ܗ̣ܘ ܕܝܢ ܝܫܘܥ",
+      "id": "tr_2_tl_16",
+      "unclear": false,
+      "column": "R",
+      "line": 14,
+      "hyp": "ܠܡܫܬܠܡܘ. ܗ̣ܘ ܕܝܢ ܝܫܘܥ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܫܪܝ ܠܡܐܡܪ ܠܗܘܢ.",
+      "id": "tr_2_tl_17",
+      "unclear": false,
+      "column": "R",
+      "line": 15,
+      "hyp": "ܫܪܝ ܠܡܐܡܪ ܠܗܘܢ.",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܚܙܘ ܕܠܡܐ ܐܢܫ ܢܛܥܝܟܘܢ.",
+      "id": "tr_2_tl_18",
+      "unclear": false,
+      "column": "R",
+      "line": 16,
+      "hyp": "ܚܙܘ ܕܠܡܐ ܐܢܫ ܢܛܥܝܟܘܢ.",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܣܓ̈ܝܐܐ ܓܝܪ ܢܐܬܘܢ",
+      "id": "tr_2_tl_19",
+      "unclear": false,
+      "column": "R",
+      "line": 17,
+      "hyp": "ܣܓ̈ܝܐܐ ܓܝܪ ܢܐܬܘܢ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܒܫܡܝ: ܘܢܐܡܪܘܢ ܕܐܢܐ",
+      "id": "tr_2_tl_20",
+      "unclear": false,
+      "column": "R",
+      "line": 18,
+      "hyp": "ܒܫܡܝ. ܘܢܐܡܪܘܢ ܕܐܢܐ",
+      "errors": {
+        "full": 1,
+        "no_marks": 1,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܐܢܐ. ܘܠܣܓ̈ܝܐܐ ܢܛܥܘܢ.",
+      "id": "tr_2_tl_21",
+      "unclear": false,
+      "column": "R",
+      "line": 19,
+      "hyp": "ܐܢܐ. ܘܠܣܓ̈ܝܐܐ ܢܛܥܘܢ.",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܡܐ ܕܝܢ ܕܫܡܥܬܘܢ ܩܪܒܐ.",
+      "id": "tr_2_tl_22",
+      "unclear": false,
+      "column": "R",
+      "line": 20,
+      "hyp": "ܡܐ ܕܝܢ ܕܫܡܥܬܘܢ ܩ̈ܠܐ",
+      "errors": {
+        "full": 3,
+        "no_marks": 3,
+        "plain": 2
+      }
+    },
+    {
+      "text": "ܘܛ̣ܒܐ ܕܩܐܪ̈ܣܐ܇",
+      "id": "tr_2_tl_23",
+      "unclear": false,
+      "column": "R",
+      "line": 21,
+      "hyp": "ܕܩܪ̈ܒܐ ܘܕܡܐܪ̈ܣܐ",
+      "errors": {
+        "full": 7,
+        "no_marks": 6,
+        "plain": 5
+      }
+    },
+    {
+      "text": "ܠܐ ܬܕܚܠܘܢ. ܥܬܝܕ",
+      "id": "tr_2_tl_24",
+      "unclear": false,
+      "column": "R",
+      "line": 22,
+      "hyp": "ܠܐ ܬܕܚܠܘܢ. ܥܬܝܕ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܗ̣ܘ ܕܢܗܘܐ. ܐܠܐ ܠܐ",
+      "id": "tr_2_tl_25",
+      "unclear": false,
+      "column": "R",
+      "line": 23,
+      "hyp": "ܗ̣ܘ ܕܢܗܘܐ. ܐܠܐ ܠܐ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܥܕܟܝܠ ܚܪܬܐ. ܢܩܘܡ",
+      "id": "tr_2_tl_26",
+      "unclear": false,
+      "column": "R",
+      "line": 24,
+      "hyp": "ܥܕܟܝܠ ܫܘܠܡܐ. ܢܩܘܡ",
+      "errors": {
+        "full": 4,
+        "no_marks": 4,
+        "plain": 4
+      }
+    },
+    {
+      "text": "ܓܝܪ ܥܡܐ ܥܠ ܥܡܐ",
+      "id": "tr_2_tl_27",
+      "unclear": false,
+      "column": "R",
+      "line": 25,
+      "hyp": "ܓܝܪ ܥܡܐ ܥܠ ܥܡܐ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܘܡܠܟܘ ܥܠ ܡܠܟܘ.",
+      "id": "tr_2_tl_28",
+      "unclear": false,
+      "column": "R",
+      "line": 26,
+      "hyp": "ܘܡܠܟܐ ܥܠ ܡܠܟܐ.",
+      "errors": {
+        "full": 2,
+        "no_marks": 2,
+        "plain": 2
+      }
+    },
+    {
+      "text": "ܘܢܗܘܘܢ ܙܘܥ̈ܐ ܒܕܘܟܐ",
+      "id": "tr_2_tl_29",
+      "unclear": false,
+      "column": "R",
+      "line": 27,
+      "hyp": "ܘܢܗܘܘܢ ܙܘ̈ܥܐ ܒܕܘܟܐ",
+      "errors": {
+        "full": 2,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܕܘܟܐ. ܘܢܗܘܘܢ ܟܦܢ̈ܐ",
+      "id": "tr_2_tl_30",
+      "unclear": false,
+      "column": "R",
+      "line": 28,
+      "hyp": "ܕܘܟܐ. ܘܢܗܘܘܢ ܟܦ̈ܢܐ.",
+      "errors": {
+        "full": 3,
+        "no_marks": 1,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܘܫܓܘܫ̈ܝܐ. ܗ̇ܠܝܢ ܪܫܐ",
+      "id": "tr_2_tl_31",
+      "unclear": false,
+      "column": "R",
+      "line": 29,
+      "hyp": "ܘܫܓܘ̈ܫܝܐ. ܗܠܝܢ ܪܝܫܐ",
+      "errors": {
+        "full": 4,
+        "no_marks": 1,
+        "plain": 1
+      }
+    },
+    {
+      "text": "ܐܢܝܢ ܕܚܒܠ̈ܐ. ܚܙܘ ܕܝܢ",
+      "id": "tr_2_tl_32",
+      "unclear": false,
+      "column": "R",
+      "line": 30,
+      "hyp": "ܐܢܝܢ ܕܚܒ̈ܠܐ. ܚܙܘ ܕܝܢ",
+      "errors": {
+        "full": 2,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܐܢܬܘܢ ܢܦܫܟܘܢ.",
+      "id": "merged_08da467126f4bb8e",
+      "unclear": false,
+      "column": "R",
+      "line": 31,
+      "hyp": "ܐܢܬܘܢ ܢܦܫܟܘܢ.",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܢܫܠܡܘܢܟܘܢ ܓܝܪ ܠܕܝ̈ܢܐ.",
+      "id": "merged_3b74aaf4952a139b",
+      "unclear": false,
+      "column": "R",
+      "line": 32,
+      "hyp": "ܢܫܠܡܘܢܟܘܢ ܓܝܪ ܠܕܝ̈ܢܐ.",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܘܒܟܢܘ̈ܫܬܗܘܢ ܬܬܢܓܕܘܢ.",
+      "id": "tr_2_tl_37",
+      "unclear": false,
+      "column": "R",
+      "line": 33,
+      "hyp": "ܘܒܟܢܘ̈ܫܬܗܘܢ ܬܬܢܓܕܘܢ.",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܘܩܕܡ ܡܠܟ̈ܐ ܘܗܓܡܘ̈ܢܐ",
+      "id": "tr_2_tl_38",
+      "unclear": false,
+      "column": "R",
+      "line": 34,
+      "hyp": "ܘܩܕܡ ܡܠ̈ܟܐ ܘܗܓܡܘ̈ܢܐ",
+      "errors": {
+        "full": 2,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܬܩܘܡܘܢ ܡܛܠܬܝ.",
+      "id": "merged_e8c098bd67e92762",
+      "unclear": false,
+      "column": "R",
+      "line": 35,
+      "hyp": "ܬܩܘܡܘܢ ܡܛܠܬܝ",
+      "errors": {
+        "full": 1,
+        "no_marks": 1,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܠܣܗܕܘܬܗܘܢ. ܠܘܩܕܡ",
+      "id": "tr_2_tl_41",
+      "unclear": false,
+      "column": "R",
+      "line": 36,
+      "hyp": "ܠܣܗܕܘܬܗܘܢ. ܠܘܩܕܡ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܕܝܢ ܥܬܝܕܐ ܕܬܬܟܪܙ",
+      "id": "tr_2_tl_42",
+      "unclear": false,
+      "column": "R",
+      "line": 37,
+      "hyp": "ܕܝܢ ܥܬܝܕܐ ܕܬܬܟܪܙ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܣܒܪܬܝ ܒܟܠܗܘܢ ܥܡ̈ܡܐ.",
+      "id": "tr_2_tl_43",
+      "unclear": false,
+      "column": "R",
+      "line": 38,
+      "hyp": "ܣܒܪܬܝ ܒܟܠܗܘܢ ܥܡ̈ܡܐ.",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܡܐ ܕܡܩܪܒܝܢ ܠܟܘܢ",
+      "id": "tr_2_tl_44",
+      "unclear": false,
+      "column": "R",
+      "line": 39,
+      "hyp": "ܡܐ ܕܡܘܒܠܝܢ ܠܟܘܢ",
+      "errors": {
+        "full": 3,
+        "no_marks": 3,
+        "plain": 3
+      }
+    },
+    {
+      "text": "ܕܝܢ ܕܢܫܠܡܘܢܟܘܢ. ܠܐ",
+      "id": "tr_2_tl_45",
+      "unclear": false,
+      "column": "R",
+      "line": 40,
+      "hyp": "ܕܝܢ ܕܢܫܠܡܘܢܟܘܢ. ܠܐ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܬܩܕܡܘܢ ܬܐܨܦܘܢ ܡܢܐ",
+      "id": "tr_2_tl_46",
+      "unclear": false,
+      "column": "R",
+      "line": 41,
+      "hyp": "ܬܩܕܡܘܢ ܬܐܨܦܘܢ ܡܢܐ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܬܡܠܠܘܢ. ܘܠܐ ܬܪܢܘܢ.",
+      "id": "tr_2_tl_47",
+      "unclear": false,
+      "column": "R",
+      "line": 42,
+      "hyp": "ܬܡܠܠܘܢ. ܘܠܐ ܬܪܢܘܢ.",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܐܠܐ ܡܕܡ ܕܡܬܝܗܒ",
+      "id": "tr_2_tl_48",
+      "unclear": false,
+      "column": "R",
+      "line": 43,
+      "hyp": "ܐܠܐ ܡܕܡ ܕܡܬܝܗܒ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܠܟܘܢ ܒܗ̇ܝ ܫܥܬܐ ܗ̇ܘ",
+      "id": "tr_1_tl_1",
+      "unclear": false,
+      "column": "L",
+      "line": 1,
+      "hyp": "ܠܟܘܢ. ܒܗܝ ܫܥܬܐ ܗ̇ܘ",
+      "errors": {
+        "full": 2,
+        "no_marks": 1,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܡܠܠܘ. ܠܐ ܗܘܐ ܓܝܪ",
+      "id": "tr_1_tl_2",
+      "unclear": false,
+      "column": "L",
+      "line": 2,
+      "hyp": "ܡܠܠܘ. ܠܐ ܗܘܐ ܓܝܪ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܐܢܬܘܢ ܡܡܠܠܝܢ. ܐܠܐ",
+      "id": "tr_1_tl_3",
+      "unclear": false,
+      "column": "L",
+      "line": 3,
+      "hyp": "ܐܢܬܘܢ ܡܡܠܠܝܢ. ܐܠܐ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܪܘܚܐ ܕܩܘܕܫܐ. ܢܫܠܡ",
+      "id": "tr_1_tl_4",
+      "unclear": false,
+      "column": "L",
+      "line": 4,
+      "hyp": "ܪܘܚܐ ܕܩܘܕܫܐ. ܢܫܠܡ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܕܝܢ ܐܚܐ ܠܐܚܘܗܝ",
+      "id": "tr_1_tl_5",
+      "unclear": false,
+      "column": "L",
+      "line": 5,
+      "hyp": "ܕܝܢ ܐܚܐ ܠܐܚܘܗܝ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܠܡܘܬܐ ܘܐܒܐ ܠܒܪܗ.",
+      "id": "tr_1_tl_6",
+      "unclear": false,
+      "column": "L",
+      "line": 6,
+      "hyp": "ܠܡܘܬܐ ܘܐܒܐ ܠܒܪܗ.",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܘܢܩܘܡܘܢ ܒܢ̈ܝܐ ܥܠ",
+      "id": "tr_1_tl_7",
+      "unclear": false,
+      "column": "L",
+      "line": 7,
+      "hyp": "ܘܢܩܘܡܘܢ ܒܢ̈ܝܐ ܥܠ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܐܒ̈ܗܝܗܘܢ ܘܢܡܝܬܘܢ",
+      "id": "tr_1_tl_8",
+      "unclear": false,
+      "column": "L",
+      "line": 8,
+      "hyp": "ܐܒ̈ܗܝܗܘܢ ܘܢܡܝܬܘܢ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܐܢܘܢ. ܘܬܗܘܘܢ ܣܢܝܐܝܢ",
+      "id": "tr_1_tl_9",
+      "unclear": false,
+      "column": "L",
+      "line": 9,
+      "hyp": "ܐܢܘܢ. ܘܬܗܘܘܢ ܣܢܝ̈ܐܝܢ",
+      "errors": {
+        "full": 1,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܡܢ ܟܠܢܫ ܡܛܠ ܫܡܝ. ܡ̇ܢ",
+      "id": "tr_1_tl_10",
+      "unclear": false,
+      "column": "L",
+      "line": 10,
+      "hyp": "ܡܢ ܟܠܢܫ ܡܛܠ ܫܡܝ ܡܢ",
+      "errors": {
+        "full": 2,
+        "no_marks": 1,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܕܝܢ ܕܢܣܝܒܪ ܥܕܡܐ ܠܚܪܬܐ.",
+      "id": "tr_1_tl_11",
+      "unclear": false,
+      "column": "L",
+      "line": 11,
+      "hyp": "ܕܝܢ ܕܢܣܝܒܪ ܥܕܡܐ ܠܫܘܠܡܐ",
+      "errors": {
+        "full": 5,
+        "no_marks": 5,
+        "plain": 4
+      }
+    },
+    {
+      "text": "ܗ̣ܘ ܢܚܐ ܀ ܡܐ ܕܝܢ",
+      "id": "tr_1_tl_12",
+      "unclear": false,
+      "column": "L",
+      "line": 12,
+      "hyp": "ܗܘ ܚܝܐ. ܀ ܡܐ ܕܝܢ",
+      "errors": {
+        "full": 4,
+        "no_marks": 3,
+        "plain": 2
+      }
+    },
+    {
+      "text": "ܕܚܙܝܬܘܢ ܐܬܐ ܛܢܦܬܐ",
+      "id": "tr_1_tl_13",
+      "unclear": false,
+      "column": "L",
+      "line": 13,
+      "hyp": "ܕܚܙܝܬܘܢ ܐܬܐ ܛܢܦܬܐ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܕܚܘܪܒܐ. ܗ̇ܝ ܕܐܡܝܪܐ",
+      "id": "tr_1_tl_14",
+      "unclear": false,
+      "column": "L",
+      "line": 14,
+      "hyp": "ܕܚܘܪܒܐ. ܗܝ ܕܐܡܝܪܐ",
+      "errors": {
+        "full": 1,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܒܕܢܝܐܝܠ ܢܒܝܐ: ܕܩܝܡܐ",
+      "id": "tr_1_tl_15",
+      "unclear": false,
+      "column": "L",
+      "line": 15,
+      "hyp": "ܒܕܢܝܐܝܠ ܢܒܝܐ: ܕܩܝܡܐ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܐܝܟܐ ܕܠܐ ܘܠܐ. ܗ̣ܘ",
+      "id": "tr_1_tl_16",
+      "unclear": false,
+      "column": "L",
+      "line": 16,
+      "hyp": "ܐܝܟܐ ܕܠܐ ܘܠܐ. ܗ̣ܘ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܕܩܪܐ ܢܣܬܟܠ. ܗܝܕܝܢ",
+      "id": "tr_1_tl_17",
+      "unclear": false,
+      "column": "L",
+      "line": 17,
+      "hyp": "ܕܩ̇ܪܐ ܢܣܬܟܠ. ܗܝܕܝܢ",
+      "errors": {
+        "full": 1,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܐܝܠܝܢ ܕܒܝܗܘܕ ܐܢܘܢ.",
+      "id": "tr_1_tl_18",
+      "unclear": false,
+      "column": "L",
+      "line": 18,
+      "hyp": "ܐܝܠܝܢ ܕܒܝܗܘܕ. ܐܢܘܢ",
+      "errors": {
+        "full": 2,
+        "no_marks": 2,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܢܥܪܩܘܢ ܠܛܘܪ̈ܐ. ܘܡ̇ܢ",
+      "id": "tr_1_tl_19",
+      "unclear": false,
+      "column": "L",
+      "line": 19,
+      "hyp": "ܢܥܪܩܘܢ ܠܛܘܪܐ. ܘܡܢ",
+      "errors": {
+        "full": 2,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܕܒܐܓܪܐ ܗ̣ܘ. ܠܐ ܢܚܘܬ",
+      "id": "tr_1_tl_20",
+      "unclear": false,
+      "column": "L",
+      "line": 20,
+      "hyp": "ܕܒܐܓܪܐ ܗ̣ܘ. ܠܐ ܢܚܘܬ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܘܠܐ ܢܥܘܠ ܠܡܫܩܠ ܡܕܡ",
+      "id": "tr_1_tl_21",
+      "unclear": false,
+      "column": "L",
+      "line": 21,
+      "hyp": "ܘܠܐ ܢܥܘܠ ܠܡܫܩܠ ܡܕܡ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܡܢ ܒܝܬܗ. ܘܡ̇ܢ ܕܒܚܩܠܐ",
+      "id": "tr_1_tl_22",
+      "unclear": false,
+      "column": "L",
+      "line": 22,
+      "hyp": "ܡܢ ܒܝܬܗ. ܘܡܢ ܕܒܚܩܠܐ",
+      "errors": {
+        "full": 1,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܗ̣ܘ. ܠܐ ܢܬܗܦܟ ܠܒܣܬܪܗ",
+      "id": "tr_1_tl_23",
+      "unclear": false,
+      "column": "L",
+      "line": 23,
+      "hyp": "ܗ̣ܘ. ܠܐ ܢܬܗܦܟ ܠܒܣܬܪܗ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܕܢܫܩܘܠ ܠܒܫܗ ܀ ܘܝ ܕܝܢ",
+      "id": "tr_1_tl_24",
+      "unclear": false,
+      "column": "L",
+      "line": 24,
+      "hyp": "ܕܢܫܩܘܠ ܠܒܘܫܗ ܀ ܘܝ ܕܝܢ",
+      "errors": {
+        "full": 1,
+        "no_marks": 1,
+        "plain": 1
+      }
+    },
+    {
+      "text": "ܠܒܛܢ̈ܬܐ ܘܠܐܝܠܝܢ ܕܡܝܢܩܢ",
+      "id": "tr_1_tl_25",
+      "unclear": false,
+      "column": "L",
+      "line": 25,
+      "hyp": "ܠܒܛ̈ܢܬܐ ܘܠܐܝܠܝܢ ܕܡܝܢܩܢ",
+      "errors": {
+        "full": 2,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܒܗ̇ܢܘܢ ܝܘܡ̈ܬܐ. ܨܠܘ ܕܝܢ",
+      "id": "tr_1_tl_26",
+      "unclear": false,
+      "column": "L",
+      "line": 26,
+      "hyp": "ܒܗܢܘܢ ܝܘ̈ܡܬܐ. ܨܠܘ ܕܝܢ",
+      "errors": {
+        "full": 3,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܕܠܐ ܢܗܘܐ ܥܪܘܩܝܟܘܢ",
+      "id": "tr_1_tl_27",
+      "unclear": false,
+      "column": "L",
+      "line": 27,
+      "hyp": "ܕܠܐ ܢܗܘܐ ܥܪܘܩܟܘܢ",
+      "errors": {
+        "full": 1,
+        "no_marks": 1,
+        "plain": 1
+      }
+    },
+    {
+      "text": "ܒܣܬܘܐ. ܢܗܘܐ ܓܝܪ",
+      "id": "tr_1_tl_28",
+      "unclear": false,
+      "column": "L",
+      "line": 28,
+      "hyp": "ܒܣܬܘܐ. ܢܗܘܐ ܓܝܪ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܒܝܘܡ̈ܬܐ ܗ̇ܢܘܢ ܐܘܠܨܢܐ܆",
+      "id": "tr_1_tl_29",
+      "unclear": false,
+      "column": "L",
+      "line": 29,
+      "hyp": "ܒܝܘ̈ܡܬܐ ܗܢܘܢ ܐܘܠܨܢܐ.",
+      "errors": {
+        "full": 4,
+        "no_marks": 1,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܕܠܐ ܗܘܐ ܐܟܘܬܗ.",
+      "id": "tr_1_tl_30",
+      "unclear": false,
+      "column": "L",
+      "line": 30,
+      "hyp": "ܕܠܐ ܗܘܐ ܐܟܘܬܗ",
+      "errors": {
+        "full": 1,
+        "no_marks": 1,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܡܢ ܪܝܫ ܒܪܝܬܐ ܕܒ̣ܪܐ",
+      "id": "tr_1_tl_31",
+      "unclear": false,
+      "column": "L",
+      "line": 31,
+      "hyp": "ܡܢ ܪܝܫ ܒܪܝܬܐ ܕܒܪܐ",
+      "errors": {
+        "full": 1,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܐܠܗܐ ܥܕܡܐ ܠܗܫܐ.",
+      "id": "tr_1_tl_32",
+      "unclear": false,
+      "column": "L",
+      "line": 32,
+      "hyp": "ܐܠܗܐ ܥܕܡܐ ܠܗܫܐ",
+      "errors": {
+        "full": 1,
+        "no_marks": 1,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܘܠܐ ܢܗܘܐ. ܘܐܠܘ ܠܐ",
+      "id": "tr_1_tl_33",
+      "unclear": false,
+      "column": "L",
+      "line": 33,
+      "hyp": "ܘܠܐ ܢܗܘܐ. ܘܐܠܘ ܠܐ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܡܪܝܐ ܕܟܪܝ ܝܘܡ̈ܬܐ ܗ̇ܢܘܢ.",
+      "id": "tr_1_tl_34",
+      "unclear": false,
+      "column": "L",
+      "line": 34,
+      "hyp": "ܡܪܝܐ ܕܒܨܪ ܝܘ̈ܡܬܐ ܗܢܘܢ.",
+      "errors": {
+        "full": 6,
+        "no_marks": 3,
+        "plain": 3
+      }
+    },
+    {
+      "text": "ܠܐ ܚܝ̇ܐ ܗܘܐ ܟܠܒܣܪ.",
+      "id": "tr_1_tl_35",
+      "unclear": false,
+      "column": "L",
+      "line": 35,
+      "hyp": "ܠܐ ܚܝܐ ܗܘܐ ܟܠܒܣܪ.",
+      "errors": {
+        "full": 1,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܐܠܐ ܡܛܠ ܓܒ̈ܝܐ ܕܓܒܐ.",
+      "id": "tr_1_tl_36",
+      "unclear": false,
+      "column": "L",
+      "line": 36,
+      "hyp": "ܐܠܐ ܡܛܠ ܓܒ̈ܝܐ ܕܓܒܐ",
+      "errors": {
+        "full": 1,
+        "no_marks": 1,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܟܪܝ ܝܘܡ̈ܬܐ ܗ̇ܢܘܢ ܀",
+      "id": "tr_1_tl_37",
+      "unclear": false,
+      "column": "L",
+      "line": 37,
+      "hyp": "ܒܨܪ ܝܘ̈ܡܬܐ ܗܢܘܢ. ܀",
+      "errors": {
+        "full": 7,
+        "no_marks": 4,
+        "plain": 3
+      }
+    },
+    {
+      "text": "ܗܝܕܝܢ ܐܢ ܐܢܫ ܢܐܡܪ",
+      "id": "tr_1_tl_38",
+      "unclear": false,
+      "column": "L",
+      "line": 38,
+      "hyp": "ܗܝܕܝܢ ܐܢ ܐܢܫ ܢܐܡܪ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܠܟܘܢ. ܕܗܐ ܗܪܟܐ ܗ̣ܘ",
+      "id": "tr_1_tl_39",
+      "unclear": false,
+      "column": "L",
+      "line": 39,
+      "hyp": "ܠܟܘܢ. ܕܗܐ ܗܪܟܐ ܗ̣ܘ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܡܫܝܚܐ ܘܗܐ ܗܪܬܡܢ",
+      "id": "tr_1_tl_40",
+      "unclear": true,
+      "column": "L",
+      "line": 40,
+      "hyp": "ܡܫܝܚܐ ܘܗܐ ܗܘ ܬܡܢ",
+      "errors": {
+        "full": 2,
+        "no_marks": 2,
+        "plain": 2
+      }
+    },
+    {
+      "text": "ܠܐ ܬܗܝܡܢܘܢ. ܢܩܘܡܘܢ",
+      "id": "tr_1_tl_41",
+      "unclear": false,
+      "column": "L",
+      "line": 41,
+      "hyp": "ܠܐ ܬܗܝܡܢܘܢ. ܢܩܘܡܘܢ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܓܝܪ ܡܫܝ̈ܚܐ ܕܕܓܠܘܬܐ",
+      "id": "tr_1_tl_42",
+      "unclear": false,
+      "column": "L",
+      "line": 42,
+      "hyp": "ܓܝܪ ܡܫܝ̈ܚܐ ܕܕܓܠܘܬܐ",
+      "errors": {
+        "full": 0,
+        "no_marks": 0,
+        "plain": 0
+      }
+    },
+    {
+      "text": "ܘܢܒ̈ܝܐ ܕܟܕܒܘܬܐ ܘܢܬܠܘܢ",
+      "id": "tr_1_tl_43",
+      "unclear": false,
+      "column": "L",
+      "line": 43,
+      "hyp": "ܘܢܒ̈ܝܐ ܕܕܓܠܘܬܐ. ܘܢܬܠܘܢ",
+      "errors": {
+        "full": 4,
+        "no_marks": 4,
+        "plain": 3
+      }
+    }
+  ]
+}

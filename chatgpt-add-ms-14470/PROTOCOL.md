@@ -1,0 +1,11 @@
+# Procedure and continuation
+
+- Read manuscript visually, right column then left. One physical line per output line, no numbering in prediction file, one blank line between columns. Include only main text. Do not look up or copy a canonical biblical text.
+- Preserve exact manuscript spelling, including defective/plene variants, word boundaries and seyame placement. Encode dots with U+0307 above and U+0323 below, seyame with U+0308; distinguish punctuation including colon, full stop, Syriac punctuation U+0700–U+070D and repeated separators. Use earlier ground truth as convention examples; do not infer unreadable dots from grammar alone.
+- Use image crops locally if needed. No original or derived pixels may enter Git, even temporarily. Do not fetch restricted image links. Record preprocessing crop rectangles, scale, contrast and ordering going forward; historical settings unavailable. No atlas or trained weights existed in these historical runs.
+- Mark unreadable runs with […] (one literal marker); record uncertain line IDs separately. Freeze raw hypothesis before receiving target reference. Do not silently correct a prediction after seeing ground truth.
+- Record user prompt, model label and date, input image hash, prior example IDs/order, reference hash/status, exact output, evaluation code version, line alignment and all errors. Keep reference revisions separate.
+- Current completed order: 031r (zero shot), 037r (one shot), 004r (two shot). Next: SYR-HTR-003, three prior examples. Do not use the target reference until the prediction is frozen. If a target is repeated after reveal, mark it as training/reconstruction and exclude from independent evaluation.
+- Full CER/WER are primary; stripped scores are diagnostic. Do not silently equate alternative letters. Report the actual counts and provisional GT status.
+- Historical failure modes: language-model substitution of expected Peshitta readings, misplaced or missing seyame, absent/incorrect dots, punctuation and repeated separators, damaged parchment. Focus on visual evidence and distinguish recognition from reconstruction.
+- Stronger design: reserve a fixed disjoint evaluation set, independent sessions per condition, randomized order of training exemplars, repeated trials and matched page-level comparisons. No claim of causality from three different pages.

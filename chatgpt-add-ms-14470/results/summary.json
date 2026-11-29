@@ -1,0 +1,398 @@
+[
+  {
+    "id": 0,
+    "folio": "031r",
+    "modes": {
+      "full": {
+        "all": {
+          "lines": 86,
+          "characters": 1536,
+          "char_errors": 163,
+          "cer": 0.10611979166666667,
+          "words": 274,
+          "word_errors": 114,
+          "wer": 0.41605839416058393,
+          "exact_lines": 14
+        },
+        "right": {
+          "lines": 43,
+          "characters": 791,
+          "char_errors": 70,
+          "cer": 0.08849557522123894,
+          "words": 135,
+          "word_errors": 53,
+          "wer": 0.3925925925925926,
+          "exact_lines": 8
+        },
+        "left": {
+          "lines": 43,
+          "characters": 745,
+          "char_errors": 93,
+          "cer": 0.12483221476510067,
+          "words": 139,
+          "word_errors": 61,
+          "wer": 0.43884892086330934,
+          "exact_lines": 6
+        },
+        "without_unclear": {
+          "lines": 82,
+          "characters": 1461,
+          "char_errors": 154,
+          "cer": 0.1054072553045859,
+          "words": 261,
+          "word_errors": 106,
+          "wer": 0.4061302681992337,
+          "exact_lines": 14
+        }
+      },
+      "no_marks": {
+        "all": {
+          "lines": 86,
+          "characters": 1456,
+          "char_errors": 85,
+          "cer": 0.05837912087912088,
+          "words": 274,
+          "word_errors": 64,
+          "wer": 0.23357664233576642,
+          "exact_lines": 40
+        },
+        "right": {
+          "lines": 43,
+          "characters": 745,
+          "char_errors": 32,
+          "cer": 0.042953020134228186,
+          "words": 135,
+          "word_errors": 28,
+          "wer": 0.2074074074074074,
+          "exact_lines": 21
+        },
+        "left": {
+          "lines": 43,
+          "characters": 711,
+          "char_errors": 53,
+          "cer": 0.07454289732770746,
+          "words": 139,
+          "word_errors": 36,
+          "wer": 0.2589928057553957,
+          "exact_lines": 19
+        },
+        "without_unclear": {
+          "lines": 82,
+          "characters": 1384,
+          "char_errors": 77,
+          "cer": 0.05563583815028902,
+          "words": 261,
+          "word_errors": 57,
+          "wer": 0.21839080459770116,
+          "exact_lines": 40
+        }
+      },
+      "plain": {
+        "all": {
+          "lines": 86,
+          "characters": 1376,
+          "char_errors": 38,
+          "cer": 0.027616279069767442,
+          "words": 272,
+          "word_errors": 23,
+          "wer": 0.08455882352941177,
+          "exact_lines": 67
+        },
+        "right": {
+          "lines": 43,
+          "characters": 710,
+          "char_errors": 10,
+          "cer": 0.014084507042253521,
+          "words": 134,
+          "word_errors": 6,
+          "wer": 0.04477611940298507,
+          "exact_lines": 38
+        },
+        "left": {
+          "lines": 43,
+          "characters": 666,
+          "char_errors": 28,
+          "cer": 0.042042042042042045,
+          "words": 138,
+          "word_errors": 17,
+          "wer": 0.12318840579710146,
+          "exact_lines": 29
+        },
+        "without_unclear": {
+          "lines": 82,
+          "characters": 1307,
+          "char_errors": 36,
+          "cer": 0.02754399387911247,
+          "words": 260,
+          "word_errors": 22,
+          "wer": 0.08461538461538462,
+          "exact_lines": 64
+        }
+      }
+    }
+  },
+  {
+    "id": 1,
+    "folio": "037r",
+    "modes": {
+      "full": {
+        "all": {
+          "lines": 86,
+          "characters": 1505,
+          "char_errors": 105,
+          "cer": 0.06976744186046512,
+          "words": 284,
+          "word_errors": 63,
+          "wer": 0.22183098591549297,
+          "exact_lines": 43
+        },
+        "right": {
+          "lines": 43,
+          "characters": 730,
+          "char_errors": 49,
+          "cer": 0.06712328767123288,
+          "words": 133,
+          "word_errors": 26,
+          "wer": 0.19548872180451127,
+          "exact_lines": 24
+        },
+        "left": {
+          "lines": 43,
+          "characters": 775,
+          "char_errors": 56,
+          "cer": 0.07225806451612904,
+          "words": 151,
+          "word_errors": 37,
+          "wer": 0.24503311258278146,
+          "exact_lines": 19
+        },
+        "without_unclear": {
+          "lines": 85,
+          "characters": 1490,
+          "char_errors": 103,
+          "cer": 0.0691275167785235,
+          "words": 281,
+          "word_errors": 61,
+          "wer": 0.21708185053380782,
+          "exact_lines": 43
+        }
+      },
+      "no_marks": {
+        "all": {
+          "lines": 86,
+          "characters": 1454,
+          "char_errors": 62,
+          "cer": 0.04264099037138927,
+          "words": 284,
+          "word_errors": 33,
+          "wer": 0.11619718309859155,
+          "exact_lines": 58
+        },
+        "right": {
+          "lines": 43,
+          "characters": 707,
+          "char_errors": 31,
+          "cer": 0.04384724186704385,
+          "words": 133,
+          "word_errors": 15,
+          "wer": 0.11278195488721804,
+          "exact_lines": 30
+        },
+        "left": {
+          "lines": 43,
+          "characters": 747,
+          "char_errors": 31,
+          "cer": 0.041499330655957165,
+          "words": 151,
+          "word_errors": 18,
+          "wer": 0.11920529801324503,
+          "exact_lines": 28
+        },
+        "without_unclear": {
+          "lines": 85,
+          "characters": 1439,
+          "char_errors": 60,
+          "cer": 0.04169562195969423,
+          "words": 281,
+          "word_errors": 31,
+          "wer": 0.1103202846975089,
+          "exact_lines": 58
+        }
+      },
+      "plain": {
+        "all": {
+          "lines": 86,
+          "characters": 1389,
+          "char_errors": 42,
+          "cer": 0.03023758099352052,
+          "words": 280,
+          "word_errors": 20,
+          "wer": 0.07142857142857142,
+          "exact_lines": 69
+        },
+        "right": {
+          "lines": 43,
+          "characters": 675,
+          "char_errors": 23,
+          "cer": 0.034074074074074076,
+          "words": 132,
+          "word_errors": 11,
+          "wer": 0.08333333333333333,
+          "exact_lines": 34
+        },
+        "left": {
+          "lines": 43,
+          "characters": 714,
+          "char_errors": 19,
+          "cer": 0.02661064425770308,
+          "words": 148,
+          "word_errors": 9,
+          "wer": 0.060810810810810814,
+          "exact_lines": 35
+        },
+        "without_unclear": {
+          "lines": 85,
+          "characters": 1374,
+          "char_errors": 40,
+          "cer": 0.02911208151382824,
+          "words": 277,
+          "word_errors": 18,
+          "wer": 0.06498194945848375,
+          "exact_lines": 69
+        }
+      }
+    }
+  },
+  {
+    "id": 2,
+    "folio": "004r",
+    "modes": {
+      "full": {
+        "all": {
+          "lines": 93,
+          "characters": 1702,
+          "char_errors": 147,
+          "cer": 0.0863689776733255,
+          "words": 298,
+          "word_errors": 91,
+          "wer": 0.3053691275167785,
+          "exact_lines": 26
+        },
+        "right": {
+          "lines": 48,
+          "characters": 899,
+          "char_errors": 64,
+          "cer": 0.07119021134593993,
+          "words": 159,
+          "word_errors": 43,
+          "wer": 0.27044025157232704,
+          "exact_lines": 14
+        },
+        "left": {
+          "lines": 45,
+          "characters": 803,
+          "char_errors": 83,
+          "cer": 0.10336239103362391,
+          "words": 139,
+          "word_errors": 48,
+          "wer": 0.34532374100719426,
+          "exact_lines": 12
+        },
+        "without_unclear": {
+          "lines": 85,
+          "characters": 1565,
+          "char_errors": 114,
+          "cer": 0.07284345047923323,
+          "words": 271,
+          "word_errors": 80,
+          "wer": 0.2952029520295203,
+          "exact_lines": 24
+        }
+      },
+      "no_marks": {
+        "all": {
+          "lines": 93,
+          "characters": 1661,
+          "char_errors": 97,
+          "cer": 0.058398555087296806,
+          "words": 298,
+          "word_errors": 63,
+          "wer": 0.21140939597315436,
+          "exact_lines": 41
+        },
+        "right": {
+          "lines": 48,
+          "characters": 871,
+          "char_errors": 31,
+          "cer": 0.03559127439724455,
+          "words": 159,
+          "word_errors": 26,
+          "wer": 0.16352201257861634,
+          "exact_lines": 24
+        },
+        "left": {
+          "lines": 45,
+          "characters": 790,
+          "char_errors": 66,
+          "cer": 0.08354430379746836,
+          "words": 139,
+          "word_errors": 37,
+          "wer": 0.26618705035971224,
+          "exact_lines": 17
+        },
+        "without_unclear": {
+          "lines": 85,
+          "characters": 1525,
+          "char_errors": 64,
+          "cer": 0.0419672131147541,
+          "words": 271,
+          "word_errors": 52,
+          "wer": 0.1918819188191882,
+          "exact_lines": 39
+        }
+      },
+      "plain": {
+        "all": {
+          "lines": 93,
+          "characters": 1581,
+          "char_errors": 53,
+          "cer": 0.033523086654016446,
+          "words": 298,
+          "word_errors": 20,
+          "wer": 0.06711409395973154,
+          "exact_lines": 75
+        },
+        "right": {
+          "lines": 48,
+          "characters": 831,
+          "char_errors": 11,
+          "cer": 0.013237063778580024,
+          "words": 159,
+          "word_errors": 7,
+          "wer": 0.0440251572327044,
+          "exact_lines": 41
+        },
+        "left": {
+          "lines": 45,
+          "characters": 750,
+          "char_errors": 42,
+          "cer": 0.056,
+          "words": 139,
+          "word_errors": 13,
+          "wer": 0.09352517985611511,
+          "exact_lines": 34
+        },
+        "without_unclear": {
+          "lines": 85,
+          "characters": 1450,
+          "char_errors": 25,
+          "cer": 0.017241379310344827,
+          "words": 271,
+          "word_errors": 13,
+          "wer": 0.04797047970479705,
+          "exact_lines": 72
+        }
+      }
+    }
+  }
+]

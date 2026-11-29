@@ -1,0 +1,46 @@
+{
+  "warning": "Historical chat values only; not verified. Prefer recomputed results.",
+  "columns": [
+    "cer_pct",
+    "wer_pct",
+    "no_marks_cer_pct",
+    "no_marks_wer_pct",
+    "plain_cer_pct",
+    "plain_wer_pct"
+  ],
+  "rows": [
+    {
+      "folio": "031r",
+      "values": [
+        10.61,
+        41.61,
+        5.84,
+        23.36,
+        2.76,
+        8.46
+      ]
+    },
+    {
+      "folio": "037r",
+      "values": [
+        6.98,
+        22.18,
+        4.26,
+        11.62,
+        3.02,
+        7.14
+      ]
+    },
+    {
+      "folio": "004r",
+      "values": [
+        8.64,
+        30.54,
+        5.84,
+        21.14,
+        3.35,
+        6.71
+      ]
+    }
+  ]
+}

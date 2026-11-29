@@ -1,0 +1,61 @@
+[
+  {
+    "id": "SYR-HTR-000",
+    "folio": "031r",
+    "model": "GPT-6.2 (chat UI)",
+    "prior_examples": [],
+    "image": "add_ms_14470_f031r.png",
+    "image_sha256": "1ecad24438dc064ee8438a5a1d3e4bafe4356cb929e68f3b9a99c594f504bea6",
+    "original_xml": "58(1).xml",
+    "original_xml_sha256": "ba14ecb7201a3d55bf866b2c1422c2e2a6755d5e9e01bca221f02d7b4f018842",
+    "xml": "ground_truth/58.xml",
+    "prediction": "predictions/031r.txt",
+    "status": "DONE",
+    "lines": [
+      43,
+      43
+    ],
+    "prompt": "Проводим эксперимент по in-context learning Syriac HTR. Я даю тебе add_ms_14470_f031r.png (первая картинка) Ты должен ее транскрибировать."
+  },
+  {
+    "id": "SYR-HTR-001",
+    "folio": "037r",
+    "model": "GPT-6.2 (chat UI)",
+    "prior_examples": [
+      "031r"
+    ],
+    "image": "add_ms_14470_f037r(1).png",
+    "image_sha256": "edb1bb7d170eb74716b9e4a1c401e1448f533d9fefe235fccf9e726373595181",
+    "original_xml": "70.xml",
+    "original_xml_sha256": "d1c49fda0a9ed36db441e543243d0b283715fe946fda6cf0fa11f7d6b8fb03f5",
+    "xml": "ground_truth/70.xml",
+    "prediction": "predictions/037r.txt",
+    "status": "IN_PROGRESS",
+    "lines": [
+      43,
+      43
+    ],
+    "prompt": "теперь имея в контексте уже распознанную страницу и зная особенности почерка и ожидаемой разметки распознай другую страницу"
+  },
+  {
+    "id": "SYR-HTR-002",
+    "folio": "004r",
+    "model": "GPT-6.2 (chat UI)",
+    "prior_examples": [
+      "031r",
+      "037r"
+    ],
+    "image": "add_ms_14470_f004r.png",
+    "image_sha256": "e5bcc54ddf5e1a4c9d9457d74226a181671b20714572b4feae37c3b8afd9fdbd",
+    "original_xml": "4.xml",
+    "original_xml_sha256": "32807925552ab6c36ea2bbf8dc59bf03c1f239df4cdb040c82ae171d0a8daa9e",
+    "xml": "ground_truth/4.xml",
+    "prediction": "predictions/004r.txt",
+    "status": "IN_PROGRESS",
+    "lines": [
+      48,
+      45
+    ],
+    "prompt": "распознай следующую страницу"
+  }
+]
