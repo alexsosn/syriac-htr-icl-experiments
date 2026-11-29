@@ -1,0 +1,43 @@
+{
+  "spread": "0105_SMMJ_00036__110.JPG",
+  "stage": "blind predictions frozen before reference release",
+  "training_spreads": 6,
+  "training_lines": 795,
+  "columns": [
+    33,
+    33,
+    33,
+    33
+  ],
+  "primary_metrics": "full diplomatic CER/WER with NFC, whitespace collapse, U+0724 -> U+0723",
+  "beam": {
+    "width": 16,
+    "top_k": 5
+  },
+  "model_hashes": {
+    "full_v5.pt": "b14975d2ecb5caa6ce738797a750fafe9b8fa968c4028f3986de5664c2cf7f2e",
+    "base_v5.pt": "0f00ee9f19b73792ca7baf8d8da550d7cc57ea17809a94e2e76322241ced16dd"
+  },
+  "image_sha256": "30eb04eccbb3401772719a7efbb23c47d518b71e9a93b629acbc84aceb58496a",
+  "hashes": {
+    "ctc_base.json": "131db359e22289626d2b342e053a9d10e162ea71ee67e6f3d99c7bea4283607d",
+    "ctc_full.json": "4b26ac43abbc4b6d74089f032839bbc97642e6dceac2a7b54ab9f1584dee93ea",
+    "hybrid.json": "d090e666870e7243c2df510651a627b9726e320a7a2603aa493709bd8fd606ac",
+    "segmentation.json": "fb683f41f83b70ad13b607fb81cf04b05256f1416786026e5f7637cc7e8b1ee0",
+    "visual_scores.json": "55731c70e97be8f43443ecf8c198dc94540d001594c97ec9216a19e3bf8b9b29",
+    "corrections.tsv": "6b99a16af14d8d8643cc758a0a62bedec68661c2fffde91cba9c137fcb047175",
+    "ctc_base.txt": "4f8ae5646a51af5f52d987ec37072771fb9bb464eca3faf8128bf29f30487d43",
+    "ctc_full.txt": "35108eedec1317aa9dbe14e73303ff9ff1048625d90f758ab2e4b8c97a93a6ff",
+    "hybrid.txt": "d04a8711efef346fb1bac96a9f239ed0ff5f1203dd44be84ae8aff798459d155",
+    "segment.py": "fca11fef34c5aa415b13bb7efdc020c9d3b4c97f4e949181731c3e8b33f09ba9",
+    "predict.py": "1801a162cac886fe2f60baf1d675fa3ef790fc6feeb53a04ecbc24e174d9834c",
+    "score_hybrid.py": "f8217949f78f821605118637a0c6341772ae5b7d59523cc817417f4c4b9adc37"
+  },
+  "hybrid": {
+    "edited_vs_full_greedy": 98,
+    "outside_full_beam": 81,
+    "lower_than_beam1_ctc_score": 98,
+    "uncertain": 13
+  },
+  "limitations": "Manually bounded columns; projection segmentation, uncertain marginalia excluded; LLM contextual correction with color crops and raw predictions, no external texts; automated mark rescoring disabled. Contextual restoration can diverge from manuscript."
+}
