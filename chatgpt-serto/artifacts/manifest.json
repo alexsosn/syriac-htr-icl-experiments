@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "current_atlas": "v0.5",
+  "algorithm_commit": "a682fee45415d53d6a9ea7820aaf57eddf3344bf",
+  "archive_storage": "User's ChatGPT file Library (not publicly accessible from GitHub)",
+  "library_directory": "/Syriac HTR/chatgpt-serto",
+  "archives": [
+    {
+      "version": "v0.1",
+      "filename": "syriac_atlas.zip",
+      "size_bytes": 19107261,
+      "sha256": "598adb870e03a13de4f7f1ac991abdda8c60273fbc7288609a8d6362e7f6de99",
+      "reference_pages": 1,
+      "reference_lines": 19,
+      "backup_verified": "Library upload succeeded; archive SHA-256 computed locally before upload"
+    },
+    {
+      "version": "v0.2",
+      "filename": "syriac_atlas_v02.zip",
+      "size_bytes": 28276498,
+      "sha256": "cb736cd5706b65c1f36f74b2679fc5a648c455bba093d13dcf548e8767a2cf18",
+      "reference_pages": 2,
+      "reference_lines": 38,
+      "backup_verified": "Library upload succeeded; archive SHA-256 computed locally before upload"
+    },
+    {
+      "version": "v0.3",
+      "filename": "serto_atlas_v03.zip",
+      "size_bytes": 33892714,
+      "sha256": "ea5fb678ff2e77962cea3f8fe354f09c480940dfd1c06624799cf729b1264d96",
+      "reference_pages": 3,
+      "reference_lines": 55,
+      "backup_verified": "Library upload succeeded; archive SHA-256 computed locally before upload"
+    },
+    {
+      "version": "v0.4",
+      "filename": "serto_atlas_v04.zip",
+      "size_bytes": 60584662,
+      "sha256": "c082d2a7cca67386a1ca402224e8f33a4b4cd2b4d55330fa5608aae1b666257c",
+      "reference_pages": 4,
+      "reference_lines": 73,
+      "backup_verified": "Library upload succeeded; archive SHA-256 computed locally before upload"
+    },
+    {
+      "version": "v0.5",
+      "filename": "serto_atlas_v05.zip",
+      "size_bytes": 88354700,
+      "sha256": "580ea436d1379ee746adceb4189192ce53bb59929cb73558072374858ea4a899",
+      "reference_pages": 5,
+      "reference_lines": 91,
+      "backup_verified": "Library upload succeeded; archive SHA-256 computed locally before upload"
+    }
+  ]
+}
