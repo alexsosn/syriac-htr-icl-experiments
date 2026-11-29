@@ -1,0 +1,57 @@
+{
+  "spread": "0268_SMMJ_00036__273.JPG",
+  "stage": "frozen before reference release",
+  "training_spreads": 7,
+  "training_lines": 927,
+  "columns": [
+    33,
+    33,
+    33,
+    33
+  ],
+  "primary": "full diplomatic CER/WER",
+  "normalization": "NFC, whitespace collapse, U+0724 → U+0723",
+  "image_sha256": "45ceb16546cea836888d445ee7cee4035923080868425f74f247ef63fa5bcb05",
+  "models": {
+    "full_v6.pt": "c00a759bffae81ffce6c1242b912aa3b400e0263393a89591d82482f5e810d72",
+    "base_v6.pt": "5f33a3c88610689453a65e1a933e3498613c764e8e20b06fb7b2142bd1152cb9",
+    "spatial_marks_v6.pt": "0a830c861791ddc517c080cd64c8f6f7b1a8ecebb35678a7e8b5683ae7006ba6"
+  },
+  "files": {
+    "ctc_base.json": "be640733531e973476c65896546ca566ab946b7b23ef2d457ddc4d2ec85b9af2",
+    "ctc_full.json": "b2fe9f8d269f5ebb521866b881a7795f278d8752ecc0f20dd9c5de0547d75f0d",
+    "hybrid.json": "57606def46388ff65c6bdd98633368edf271e48cab5fb17acd90b8459ae561e7",
+    "hybrid_spatial.json": "741d85ca6fd10afc303489da554ef9e71716b930dba754d2e4bf6dece58f6a3a",
+    "spatial_advisory.json": "366ace584e37b16d2a7daa976e57baba0de524719ddae4b4d9e7c0e737f02bd2",
+    "spatial_review.json": "3c98113eb5e9ed3f91780e91e4826441abc4f71d802d410bebc20e8498b52c53",
+    "segmentation.json": "f40ca360452c051ee475f6467c8f1c03f3f9bd4451ac38695dd01983da4e9670",
+    "visual_scores.json": "e8b29a91ce1c3b7ce097aeeff2434bd4a9c71b88fe5918a9aa9fccb3f357ac5f",
+    "segment.py": "b846cee4b8b11a3446c902d7f2acf82c6733923b20be23b879722cc3e61f3c75",
+    "predict.py": "b70107dec31406f22516c0c798394bc6fa5a580be15b647cba2f5f124edc16f8",
+    "score_hybrid.py": "2926bbd9f71ebf6cadd8309f9a0140220d8798c0e79a33840a3925eca033ee46",
+    "ctc_base.txt": "e3a40667762b8b3fd65dc7b5221cd122866949a79e47879cca75af240f3a2471",
+    "ctc_full.txt": "f2d4ea28c65dc0188f09342486fe39488049abaa8067d6f99b07eba3fb02ac53",
+    "hybrid.txt": "6ac35bb10e63f59e25e7a1ab6c5cf5a1a7cf57d9c6c2361e2cea23fec51c5374",
+    "hybrid_spatial.txt": "db344a63542626985a66328625bce3e0e2be4ffad1371411504206d6e31cc25e"
+  },
+  "beam": {
+    "width": 16,
+    "top_k": 5
+  },
+  "segmentation": "manual column bounds, automatic projection; col3 peak 747.6 replaced with 738 and 758 (1488-wide coordinates) after visual inspection",
+  "hybrid": {
+    "edited_vs_full_greedy": 120,
+    "uncertain": 32,
+    "outside_beam": 113
+  },
+  "spatial": {
+    "threshold": 0.5,
+    "margin": 0.5,
+    "proposals": 38,
+    "proposed_lines": 33,
+    "accepted": 4,
+    "changed_lines": 3,
+    "automatic_application": false
+  },
+  "limitations": "Damaged folios, approximate anchors, linguistic restoration and seyame placement uncertain; no external editions or test reference used. Marginalia excluded."
+}
