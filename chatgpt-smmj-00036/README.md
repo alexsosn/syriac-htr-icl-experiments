@@ -16,7 +16,7 @@ Read [AGENTS.md](AGENTS.md) before the next experiment.
 - [Complete archive](versions/v5/archive/), 13 verified binary parts; includes visual atlas, line crops, alignment metadata, 795 training references, v4 initializer and v5 weights.
 - Restore from this workspace root: `python versions/v5/archive/restore.py`, then unpack the verified ZIP. No retraining required.
 - [Manifest](versions/v5/manifest.json), [source attribution and license](versions/v5/archive/ATTRIBUTION.md), [sixth blind evaluation](experiments/0219/evaluation-summary.json).
-- Older documentation and reports remain under `versions/`; historical binary archives not fully migrated yet.
+- [Historical checkpoint archive](artifacts/historical/): 9 verified binary parts, 13 previous checkpoint files, exact versioned code, atlas indices, and frozen experiment evidence. Restore via `python artifacts/historical/restore.py`. Historical raster sheets and duplicate crops are omitted; latest v5 visual atlas is complete.
 
 ## Layout
 - `versions/`: immutable per-version models, code, documentation and recoverable archives.
