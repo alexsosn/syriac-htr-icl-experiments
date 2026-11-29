@@ -1,0 +1,167 @@
+[
+  {
+    "epoch": 1,
+    "loss": 0.37110720662509694,
+    "metrics": {
+      "full": {
+        "CER": 0.07622803872355682,
+        "WER": 0.3356617647058823,
+        "chars": 13945,
+        "words": 2720,
+        "char_errors": 1063,
+        "word_errors": 913,
+        "exact_lines": 252
+      },
+      "no_marks": {
+        "CER": 0.05152657647667628,
+        "WER": 0.23455882352941176,
+        "chars": 13527,
+        "words": 2720,
+        "char_errors": 697,
+        "word_errors": 638,
+        "exact_lines": 393
+      },
+      "letters": {
+        "CER": 0.037300177619893425,
+        "WER": 0.17572124391157737,
+        "chars": 12949,
+        "words": 2669,
+        "char_errors": 483,
+        "word_errors": 469,
+        "exact_lines": 499
+      }
+    }
+  },
+  {
+    "epoch": 3,
+    "loss": 0.3087906315922737,
+    "metrics": {
+      "full": {
+        "CER": 0.06482610254571532,
+        "WER": 0.2893382352941177,
+        "chars": 13945,
+        "words": 2720,
+        "char_errors": 904,
+        "word_errors": 787,
+        "exact_lines": 305
+      },
+      "no_marks": {
+        "CER": 0.0427293561026096,
+        "WER": 0.19705882352941176,
+        "chars": 13527,
+        "words": 2720,
+        "char_errors": 578,
+        "word_errors": 536,
+        "exact_lines": 447
+      },
+      "letters": {
+        "CER": 0.029500347517182793,
+        "WER": 0.1438741101536156,
+        "chars": 12949,
+        "words": 2669,
+        "char_errors": 382,
+        "word_errors": 384,
+        "exact_lines": 553
+      }
+    }
+  },
+  {
+    "epoch": 6,
+    "loss": 0.28932876972591176,
+    "metrics": {
+      "full": {
+        "CER": 0.06776622445320904,
+        "WER": 0.3029411764705882,
+        "chars": 13945,
+        "words": 2720,
+        "char_errors": 945,
+        "word_errors": 824,
+        "exact_lines": 288
+      },
+      "no_marks": {
+        "CER": 0.045316773859688034,
+        "WER": 0.2099264705882353,
+        "chars": 13527,
+        "words": 2720,
+        "char_errors": 613,
+        "word_errors": 571,
+        "exact_lines": 414
+      },
+      "letters": {
+        "CER": 0.02957757355780369,
+        "WER": 0.1434994379917572,
+        "chars": 12949,
+        "words": 2669,
+        "char_errors": 383,
+        "word_errors": 383,
+        "exact_lines": 539
+      }
+    }
+  },
+  {
+    "epoch": 9,
+    "loss": 0.26561326445902095,
+    "metrics": {
+      "full": {
+        "CER": 0.062244532090354965,
+        "WER": 0.28198529411764706,
+        "chars": 13945,
+        "words": 2720,
+        "char_errors": 868,
+        "word_errors": 767,
+        "exact_lines": 300
+      },
+      "no_marks": {
+        "CER": 0.038219856583130034,
+        "WER": 0.18198529411764705,
+        "chars": 13527,
+        "words": 2720,
+        "char_errors": 517,
+        "word_errors": 495,
+        "exact_lines": 451
+      },
+      "letters": {
+        "CER": 0.025098463201791644,
+        "WER": 0.1236418134132634,
+        "chars": 12949,
+        "words": 2669,
+        "char_errors": 325,
+        "word_errors": 330,
+        "exact_lines": 567
+      }
+    }
+  },
+  {
+    "epoch": 12,
+    "loss": 0.2494259932461907,
+    "metrics": {
+      "full": {
+        "CER": 0.055862316242380784,
+        "WER": 0.2672794117647059,
+        "chars": 13945,
+        "words": 2720,
+        "char_errors": 779,
+        "word_errors": 727,
+        "exact_lines": 324
+      },
+      "no_marks": {
+        "CER": 0.034597471723220224,
+        "WER": 0.17830882352941177,
+        "chars": 13527,
+        "words": 2720,
+        "char_errors": 468,
+        "word_errors": 485,
+        "exact_lines": 460
+      },
+      "letters": {
+        "CER": 0.023013360105027414,
+        "WER": 0.12439115773698015,
+        "chars": 12949,
+        "words": 2669,
+        "char_errors": 298,
+        "word_errors": 332,
+        "exact_lines": 571
+      }
+    }
+  }
+]

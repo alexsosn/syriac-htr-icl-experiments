@@ -1,0 +1,29 @@
+{
+  "full": {
+    "CER": 0.08031552527787737,
+    "WER": 0.34558823529411764,
+    "chars": 13945,
+    "words": 2720,
+    "char_errors": 1120,
+    "word_errors": 940,
+    "exact_lines": 247
+  },
+  "no_marks": {
+    "CER": 0.05729282176387965,
+    "WER": 0.2514705882352941,
+    "chars": 13527,
+    "words": 2720,
+    "char_errors": 775,
+    "word_errors": 684,
+    "exact_lines": 373
+  },
+  "letters": {
+    "CER": 0.045254459803845855,
+    "WER": 0.20044960659423006,
+    "chars": 12949,
+    "words": 2669,
+    "char_errors": 586,
+    "word_errors": 535,
+    "exact_lines": 464
+  }
+}

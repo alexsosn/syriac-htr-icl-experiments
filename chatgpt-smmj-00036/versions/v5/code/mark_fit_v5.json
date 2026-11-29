@@ -1,0 +1,95 @@
+{
+  "scope": "in-sample; equal runs of Levenshtein alignment, approximate positional match; not independent mark classifier",
+  "marks": {
+    "U+002E": {
+      "name": "FULL STOP",
+      "ref": 363,
+      "hyp": 388,
+      "match": 325
+    },
+    "U+003A": {
+      "name": "COLON",
+      "ref": 20,
+      "hyp": 12,
+      "match": 10
+    },
+    "U+0307": {
+      "name": "COMBINING DOT ABOVE",
+      "ref": 132,
+      "hyp": 57,
+      "match": 45
+    },
+    "U+0308": {
+      "name": "COMBINING DIAERESIS",
+      "ref": 198,
+      "hyp": 107,
+      "match": 88
+    },
+    "U+0323": {
+      "name": "COMBINING DOT BELOW",
+      "ref": 81,
+      "hyp": 2,
+      "match": 2
+    },
+    "U+0324": {
+      "name": "COMBINING DIAERESIS BELOW",
+      "ref": 1,
+      "hyp": 0,
+      "match": 0
+    },
+    "U+0700": {
+      "name": "SYRIAC END OF PARAGRAPH",
+      "ref": 57,
+      "hyp": 46,
+      "match": 41
+    },
+    "U+0706": {
+      "name": "SYRIAC COLON SKEWED LEFT",
+      "ref": 60,
+      "hyp": 40,
+      "match": 29
+    },
+    "U+0707": {
+      "name": "SYRIAC COLON SKEWED RIGHT",
+      "ref": 18,
+      "hyp": 9,
+      "match": 8
+    },
+    "U+0709": {
+      "name": "SYRIAC SUBLINEAR COLON SKEWED RIGHT",
+      "ref": 3,
+      "hyp": 0,
+      "match": 0
+    },
+    "U+070F": {
+      "name": "SYRIAC ABBREVIATION MARK",
+      "ref": 7,
+      "hyp": 0,
+      "match": 0
+    },
+    "U+073F": {
+      "name": "SYRIAC RWAHA",
+      "ref": 1,
+      "hyp": 0,
+      "match": 0
+    },
+    "U+0740": {
+      "name": "SYRIAC FEMININE DOT",
+      "ref": 2,
+      "hyp": 0,
+      "match": 0
+    },
+    "U+0741": {
+      "name": "SYRIAC QUSHSHAYA",
+      "ref": 2,
+      "hyp": 0,
+      "match": 0
+    },
+    "U+0742": {
+      "name": "SYRIAC RUKKAKHA",
+      "ref": 1,
+      "hyp": 0,
+      "match": 0
+    }
+  }
+}
