@@ -1,0 +1,3 @@
+# Historical checkpoints and experimental evidence
+
+All nine archive parts are actual binary Git files. Restore with `python artifacts/historical/restore.py` from the SMMJ workspace root. SHA-256 and ZIP CRC are checked. The package preserves 124 entries, including 13 checkpoint files, original v1–v4.1 code and atlas metadata, and frozen predictions and evaluations for D–F. Historical raster sheets and duplicate line crops are not included; the complete latest atlas and its training crops are in `versions/v5/archive/`. Refer to the upstream [attribution and license](../../versions/v5/archive/ATTRIBUTION.md). No future reference data is included.
