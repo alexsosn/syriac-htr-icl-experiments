@@ -1,22 +1,27 @@
 # ChatGPT — SMMJ 00036 HTR experiments
 
-Dedicated workspace for iterative Syriac HTR on manuscript SMMJ 00036. Current method: v4.1 (CNN–CTC with auxiliary base-letter head, beam search, glyph/mark atlas, visual LLM correction, advisory CTC mark rescoring).
+Dedicated workspace for iterative Syriac HTR on manuscript SMMJ 00036. Current model: v5. Current correction method: v4.1 advisory CTC mark rescoring with visual LLM revision.
 
 Read [AGENTS.md](AGENTS.md) before the next experiment.
 
 ## Current state
-- Five revealed spreads, 663 main-zone lines (A–E). Production checkpoint v4 was trained on all five.
-- Latest blind test E: full hybrid CER 7.36%, WER 28.13% (page-level); stripped CER 2.23%, WER 6.38% is a sanity check.
-- v4 fit metrics are in-sample, not blind. No sixth-spread blind test yet.
-- v4.1 mark rescoring failed to improve held-column results and is advisory only.
-- Canonicalize U+0724 to U+0723 in all metrics, atlas and training. Preserve original XML.
+- Six revealed spreads, 795 main-zone lines (A–F); production v5 trained on all six.
+- Latest blind test F: full hybrid CER 8.08%, WER 29.70% (page-level). Stripped metrics are diagnostics only.
+- v5 training fit: full CER 5.59%, WER 26.73%; not blind. No seventh-spread blind test yet.
+- Canonicalize U+0724 to U+0723 in all modes; preserve original XML.
+- Do not use any unrevealed ground truth or external biblical editions before freezing predictions.
+
+## Recovery
+- [Exact v5 source, reports and binary weights](versions/v5/code/).
+- [Complete archive](versions/v5/archive/), 13 verified binary parts; includes visual atlas, line crops, alignment metadata, 795 training references, v4 initializer and v5 weights.
+- Restore from this workspace root: `python versions/v5/archive/restore.py`, then unpack the verified ZIP. No retraining required.
+- [Manifest](versions/v5/manifest.json), [source attribution and license](versions/v5/archive/ATTRIBUTION.md), [sixth blind evaluation](experiments/0219/evaluation-summary.json).
+- Older documentation and reports remain under `versions/`; historical binary archives not fully migrated yet.
 
 ## Layout
-- `versions/`: historical documentation and reports.
-- `experiments/`: frozen predictions and evaluations, when available.
-- `src/`: reusable scripts.
-- `artifacts/`: manifests for model and atlas packages. Binary packages are not present until actually uploaded.
+- `versions/`: immutable per-version models, code, documentation and recoverable archives.
+- `experiments/`: frozen predictions and evaluations.
+- `src/`: earlier reusable scripts; prefer the exact versioned code for reproducibility.
+- `artifacts/`: historical package manifests.
 
-Public repository: do not redistribute manuscript images, source XML, or derived image crops without established rights. Never bundle fonts. Keep unrevealed ground truth out of the recognition context. Store only approved data in public Git.
-
-The initial migration is partial: the original local archives contain the full models, code, crops and atlas; their hashes are recorded separately. Do not assume a manifest means the binary has been uploaded.
+Public repository: only distribute source images, PAGE XML and derived crops when the applicable rights are established; use source attribution and license terms. Never bundle fonts. No unrevealed test reference files.
