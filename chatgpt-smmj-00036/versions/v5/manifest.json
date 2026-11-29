@@ -1,6 +1,6 @@
 {
   "version": "v5",
-  "status": "trained locally; binary archives not uploaded to GitHub",
+  "status": "trained; exact v5 model files, original source, reports and complete atlas archive committed and verified in Git",
   "training_spreads": "ABCDEF",
   "training_lines": 795,
   "epochs": 12,
@@ -48,5 +48,16 @@
       "exact_lines": 571
     }
   },
-  "blind_test": null
+  "blind_test": null,
+  "repository": {
+    "code": "code/",
+    "full_model": "code/full_v5.pt",
+    "base_model": "code/base_v5.pt",
+    "archive_parts": "archive/parts.json",
+    "restore": "archive/restore.py",
+    "archive_bytes": 15206481,
+    "archive_parts_count": 13,
+    "verified_git_blobs": true,
+    "attribution": "archive/ATTRIBUTION.md"
+  }
 }
