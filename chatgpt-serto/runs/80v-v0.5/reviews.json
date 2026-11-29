@@ -1,0 +1,482 @@
+[
+  {
+    "line": 1,
+    "token": 2,
+    "letter": 3,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L01.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 1,
+    "token": 8,
+    "letter": 4,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L01.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 2,
+    "token": 2,
+    "letter": 3,
+    "codepoint": "U+0323",
+    "placement": "after",
+    "evidence": [
+      "L02.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 2,
+    "token": 2,
+    "letter": 5,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L02.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 3,
+    "token": 1,
+    "letter": 1,
+    "codepoint": "U+0308",
+    "placement": "after",
+    "evidence": [
+      "L03.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 3,
+    "token": 1,
+    "letter": 5,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L03.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 3,
+    "token": 7,
+    "letter": 1,
+    "codepoint": "U+0308",
+    "placement": "after",
+    "evidence": [
+      "L03.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 4,
+    "token": 1,
+    "letter": 4,
+    "codepoint": "U+0307",
+    "placement": "after",
+    "evidence": [
+      "L04.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 4,
+    "token": 1,
+    "letter": 4,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L04.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 4,
+    "token": 2,
+    "letter": 3,
+    "codepoint": "U+0323",
+    "placement": "after",
+    "evidence": [
+      "L04.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 4,
+    "token": 3,
+    "letter": 1,
+    "codepoint": "U+0308",
+    "placement": "after",
+    "evidence": [
+      "L04.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 4,
+    "token": 4,
+    "letter": 1,
+    "codepoint": "U+0307",
+    "placement": "after",
+    "evidence": [
+      "L04.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 4,
+    "token": 4,
+    "letter": 4,
+    "codepoint": "U+003A",
+    "placement": "after",
+    "evidence": [
+      "L04.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 5,
+    "token": 1,
+    "letter": 5,
+    "codepoint": "U+003A",
+    "placement": "after",
+    "evidence": [
+      "L05.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 5,
+    "token": 5,
+    "letter": 3,
+    "codepoint": "U+0323",
+    "placement": "after",
+    "evidence": [
+      "L05.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 5,
+    "token": 5,
+    "letter": 5,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L05.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 5,
+    "token": 8,
+    "letter": 5,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L05.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 6,
+    "token": 4,
+    "letter": 3,
+    "codepoint": "U+0308",
+    "placement": "after",
+    "evidence": [
+      "L06.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 6,
+    "token": 6,
+    "letter": 4,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L06.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 7,
+    "token": 1,
+    "letter": 4,
+    "codepoint": "U+003A",
+    "placement": "after",
+    "evidence": [
+      "L07.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 7,
+    "token": 7,
+    "letter": 5,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L07.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 8,
+    "token": 2,
+    "letter": 3,
+    "codepoint": "U+0308",
+    "placement": "after",
+    "evidence": [
+      "L08.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 8,
+    "token": 6,
+    "letter": 5,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L08.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 9,
+    "token": 5,
+    "letter": 4,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L09.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 10,
+    "token": 3,
+    "letter": 5,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L10.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 10,
+    "token": 7,
+    "letter": 5,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L10.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 11,
+    "token": 3,
+    "letter": 5,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L11.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 12,
+    "token": 2,
+    "letter": 5,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L12.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 12,
+    "token": 4,
+    "letter": 6,
+    "codepoint": "U+0308",
+    "placement": "after",
+    "evidence": [
+      "L12.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 12,
+    "token": 6,
+    "letter": 2,
+    "codepoint": "U+0308",
+    "placement": "after",
+    "evidence": [
+      "L12.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 12,
+    "token": 7,
+    "letter": 2,
+    "codepoint": "U+0308",
+    "placement": "after",
+    "evidence": [
+      "L12.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 13,
+    "token": 1,
+    "letter": 5,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L13.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 13,
+    "token": 6,
+    "letter": 7,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L13.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 14,
+    "token": 1,
+    "letter": 5,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L14.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 14,
+    "token": 6,
+    "letter": 5,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L14.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 15,
+    "token": 2,
+    "letter": 6,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L15.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 15,
+    "token": 7,
+    "letter": 5,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L15.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 16,
+    "token": 9,
+    "letter": 4,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L16.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 17,
+    "token": 3,
+    "letter": 5,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L17.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 17,
+    "token": 6,
+    "letter": 2,
+    "codepoint": "U+0323",
+    "placement": "after",
+    "evidence": [
+      "L17.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 17,
+    "token": 9,
+    "letter": 6,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L17.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 18,
+    "token": 4,
+    "letter": 3,
+    "codepoint": "U+0308",
+    "placement": "after",
+    "evidence": [
+      "L18.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 18,
+    "token": 6,
+    "letter": 4,
+    "codepoint": "U+003A",
+    "placement": "after",
+    "evidence": [
+      "L18.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 19,
+    "token": 3,
+    "letter": 6,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L19.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 19,
+    "token": 6,
+    "letter": 2,
+    "codepoint": "U+0308",
+    "placement": "after",
+    "evidence": [
+      "L19.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 19,
+    "token": 6,
+    "letter": 6,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L19.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 20,
+    "token": 2,
+    "letter": 3,
+    "codepoint": "U+0323",
+    "placement": "after",
+    "evidence": [
+      "L20.png (line-level visual reading; no verified component ID)"
+    ]
+  },
+  {
+    "line": 20,
+    "token": 2,
+    "letter": 4,
+    "codepoint": "U+002E",
+    "placement": "after",
+    "evidence": [
+      "L20.png (line-level visual reading; no verified component ID)"
+    ]
+  }
+]
