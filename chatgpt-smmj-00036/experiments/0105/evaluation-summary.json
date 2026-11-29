@@ -1,0 +1,193 @@
+{
+  "spread": "0105_SMMJ_00036__110",
+  "reference_sha256": "db4483c5e8df4672b4db67d9b2356a2078f41b56583b519a0ef9f00bc2a5efe0",
+  "freeze_verified": true,
+  "files_verified": 12,
+  "lines": 132,
+  "columns": [
+    33,
+    33,
+    33,
+    33
+  ],
+  "excluded_margin_lines": 2,
+  "primary": "full",
+  "normalization": "NFC, whitespace collapse, U+0724 -> U+0723",
+  "page_denominators": {
+    "full": {
+      "chars": 2592,
+      "words": 485
+    },
+    "no_marks": {
+      "chars": 2495,
+      "words": 485
+    },
+    "letters": {
+      "chars": 2391,
+      "words": 482
+    }
+  },
+  "page_errors": {
+    "ctc_base": {
+      "full": [
+        417,
+        316
+      ],
+      "no_marks": [
+        324,
+        263
+      ],
+      "letters": [
+        225,
+        208
+      ]
+    },
+    "ctc_full": {
+      "full": [
+        369,
+        281
+      ],
+      "no_marks": [
+        283,
+        230
+      ],
+      "letters": [
+        233,
+        207
+      ]
+    },
+    "hybrid": {
+      "full": [
+        191,
+        152
+      ],
+      "no_marks": [
+        99,
+        79
+      ],
+      "letters": [
+        54,
+        37
+      ]
+    }
+  },
+  "line_full": {
+    "denominators": {
+      "chars": 2461,
+      "words": 485
+    },
+    "ctc_base": {
+      "greedy": [
+        417,
+        318
+      ],
+      "beam_top1": [
+        410,
+        315
+      ],
+      "oracle5": [
+        337,
+        270
+      ]
+    },
+    "ctc_full": {
+      "greedy": [
+        369,
+        283
+      ],
+      "beam_top1": [
+        358,
+        280
+      ],
+      "oracle5": [
+        274,
+        228
+      ]
+    },
+    "hybrid": {
+      "errors": [
+        192,
+        152
+      ],
+      "exact_lines": 47
+    }
+  },
+  "visual_review": {
+    "changed_vs_beam1_lower_likelihood": 98,
+    "better": 86,
+    "worse": 7,
+    "same": 5,
+    "net_character_errors_removed": 166
+  },
+  "marks": {
+    "U+0307": {
+      "reference": 47,
+      "full": 4,
+      "full_matched": 4,
+      "hybrid": 4,
+      "hybrid_matched": 4
+    },
+    "U+0308": {
+      "reference": 29,
+      "full": 8,
+      "full_matched": 5,
+      "hybrid": 21,
+      "hybrid_matched": 13
+    },
+    "U+002E": {
+      "reference": 78,
+      "full": 68,
+      "full_matched": 54,
+      "hybrid": 73,
+      "hybrid_matched": 60
+    },
+    "U+003A": {
+      "reference": 5,
+      "full": 0,
+      "hybrid": 0
+    },
+    "U+0323": {
+      "reference": 17,
+      "full": 0,
+      "hybrid": 0
+    },
+    "U+0700": {
+      "reference": 7,
+      "full": 4,
+      "full_matched": 2,
+      "hybrid": 6,
+      "hybrid_matched": 5
+    },
+    "U+0706": {
+      "reference": 9,
+      "full": 0,
+      "hybrid": 0
+    },
+    "U+0741": {
+      "reference": 2,
+      "full": 0,
+      "hybrid": 0
+    },
+    "U+0742": {
+      "reference": 1,
+      "full": 0,
+      "hybrid": 0
+    },
+    "U+070F": {
+      "reference": 1,
+      "full": 0,
+      "hybrid": 0
+    },
+    "U+0748": {
+      "reference": 1,
+      "full": 0,
+      "hybrid": 0
+    },
+    "U+0736": {
+      "reference": 1,
+      "full": 0,
+      "hybrid": 0
+    }
+  },
+  "note": "Error arrays are [character errors, word errors]. Oracle minimizes CER and WER independently. Mark matches are equal code points in one minimum-edit alignment, not manually verified glyph positions. No training update yet."
+}
