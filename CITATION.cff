@@ -8,6 +8,7 @@ authors:
     given-names: Oleksandr
     orcid: "https://orcid.org/0009-0004-3846-8829"
 repository-code: "https://github.com/alexsosn/syriac-htr-icl-experiments"
+license: MIT
 keywords:
   - "Syriac"
   - "handwritten text recognition"
